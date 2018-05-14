@@ -1,3 +1,4 @@
 Welcome to the ext-memory wiki!
 
-[[Neurobiology|Neurobiology]]
+* [[Neurobiology|Neurobiology]]
+* [[Circuits|Circuits]]
