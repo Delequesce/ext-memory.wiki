@@ -1,1 +1,2 @@
-[[Temperature Sensors | Temperature Sensors]]
+* [[Temperature Sensors | Temperature Sensors]] 
+* [[Chemical Sensors | Chemical Sensors]]
