@@ -14,10 +14,9 @@ Calculations:
 * Axoplasmic Resistance
 ![](https://latex.codecogs.com/png.latex?R_m&space;=&space;r_a\Delta&space;x)
 
-
 Using these values, you can use Kirchoff's current law to produce the cable equation:
 
-![](https://github.com/Delequesce/ext-memory/tree/master/Images/CableEquation.png)
+![](https://github.com/Delequesce/ext-memory/blob/master/Images/CableEquation.png)
 
 A short length constant will allow the voltage to decay very rapidly across space, whereas a short time constant will allow a rapid decay across time. Both of these will limit the ability of multiple pulses to sum and produce larger responses. Because the axoplasmic resistance varies inversely with the axon diameter squared, the length constant will depend on the size of the axon, whereas the time constant will not. This means that voltage decays more rapidly across space for a smaller axon. This is part of why the squid giant axon is so long: without myelination, the large size prevents massive voltage decay across such a large nervous system. 
 ## Action Potentials
@@ -38,7 +37,7 @@ GHK:
 #### Resting Potential 
 At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At rest, the membrane is moderately permeable to potassium and chloride, which sets the membrane potential in between the Nernst Potentials for these two ions according to the [GHK](#nernst-equation-and-ghk). 
 
-![Ionic Potentials](https://github.com/Delequesce/ext-memory/tree/master/Images/IonicPotentials.png)
+![Ionic Potentials](https://github.com/Delequesce/ext-memory/blob/master/Images/IonicPotentials.PNG)
 
 ### Potentiation
 
@@ -47,9 +46,9 @@ When the presynaptic neuron is fired, it causes the release of glutamate from it
 ## Bioelectric Cells
 #### Glia
 1. Oligodendrocytes: CNS Neuron that wraps around axons, producing myelination. Due to the color of these cells, these myelinated axons are called "white matter". Oligodendrocytes send out projections that wrap around axon sections, meaning that a single cell can myelinate multiple axons. Each sheath is roughly 1um thick.  
-![Oligodendrocyte](https://github.com/Delequesce/ext-memory/tree/master/Images/Oligodendrocyte.svg)   
+![Oligodendrocyte](https://github.com/Delequesce/ext-memory/blob/master/Images/Oligodendrocyte.svg)   
 2. Schwann Cells: PNS Neuron that wraps multiple times around an axon, producing multiple layers of myelin. There are separate cells for each internode of the axon, and the nucleus of each cell is found within the outermost myelin layer.   
-![Schwann Cell](https://github.com/Delequesce/ext-memory/tree/master/Images/SchwannCell.jpg)  
+![Schwann Cell](https://github.com/Delequesce/ext-memory/blob/master/Images/SchwannCell.jpg)  
 3. Astrocytes: CNS Neuron that helps support and regulate the extracellular space of the neuron. They help maintain ion balances, provide nutrients, are important in the inflammatory and repair processes, and also help to maintain the blood-brain barrier. They have many projections that can synapse and connect to many axons, cell bodies, capillaries, etc. Their ability to regulate ionic balance is due to their permeability to potassium, which helps clear the increased extracellular potassium released following an action potential. If this is impaired, this concentration will rise and interfere with the normal electrochemical gradient, which can lead to epileptic activity (due to a depolarization of the cell at rest and a reduction in the rectifying current at the peak of the action potential).
 
 Glia outnumber neurons around 2-10:1. 
