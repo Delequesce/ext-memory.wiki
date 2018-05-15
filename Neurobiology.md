@@ -1,7 +1,26 @@
 ## Action Potentials
 
+#### Nernst Equation and GHK
+
+Nernst:  
+
+![Nernst Equation](https://latex.codecogs.com/png.latex?E_{ion}&space;=&space;\frac{RT}{zF}ln\bigg(\frac{[ion_{out}]}{[ion_{in}]}\bigg))
+
+GHK:  
+
+![GHK](https://latex.codecogs.com/png.latex?V_m&space;=&space;\frac{RT}{F}ln\bigg(\frac{\sum&space;P_{ion}[ion_{out}]}{\sum&space;P_{ion}[ion_{in}]}\bigg))
+
+* The RT/F term is generally simplified to 61.5mV. 
+* If there are negative ions, the position of the inside and outside concentrations are simply flipped. 
+ 
+
+
 #### Resting Potential 
 At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At this point, even if the permeability of all ion channels is dropped to zero, the membrane voltage will not change, as the charge separation has already been established. Ionic permeability only matters for changing the membrane potential. 
+
+![Ionic Potentials](https://github.com/Delequesce/ext-memory/tree/master/Images/IonicPotentials.png)
+
+
 
 ## Bioelectric Cells
 #### Glia
