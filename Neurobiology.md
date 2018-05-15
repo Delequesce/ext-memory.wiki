@@ -1,3 +1,25 @@
+## Axonal Modelling
+
+A compartmental model can be constructed for a section of an axon, where the membrane is modelled by a capacitor and channels are modelled by a resistor. 
+
+Known Values:
+* Specific Membrane Resistance:
+![](https://latex.codecogs.com/png.latex?r_m&space;=&space;\frac{1}{g_m&space;D_{ch}&space;\pi&space;d_a})
+* Specific Axoplasmic Resistance: 
+![](https://latex.codecogs.com/png.latex?R_m&space;=&space;\frac{2\rho_a}{\pi&space;d_a^2})
+
+Calculations:
+* Membrane Resistance: 
+![](https://latex.codecogs.com/png.latex?R_m&space;=&space;\frac{r_m}{\Delta&space;x})
+* Axoplasmic Resistance
+![](https://latex.codecogs.com/png.latex?R_m&space;=&space;r_a\Delta&space;x)
+
+
+Using these values, you can use Kirchoff's current law to produce the cable equation:
+
+![](https://github.com/Delequesce/ext-memory/tree/master/Images/CableEquation.png)
+
+A short length constant will allow the voltage to decay very rapidly across space, whereas a short time constant will allow a rapid decay across time. Both of these will limit the ability of multiple pulses to sum and produce larger responses. Because the axoplasmic resistance varies inversely with the axon diameter squared, the length constant will depend on the size of the axon, whereas the time constant will not. This means that voltage decays more rapidly across space for a smaller axon. This is part of why the squid giant axon is so long: without myelination, the large size prevents massive voltage decay across such a large nervous system. 
 ## Action Potentials
 
 #### Nernst Equation and GHK
@@ -56,3 +78,13 @@ Chemical synaptic transmission occurs when depolarizing wave reaches the end ter
 2. Must have excitatory action on the post-synaptic cell
 3. Must function if applied exogneously
 4. Must have a mechanism for clearance from the synaptic cleft
+
+## Channels 
+
+#### Regulation
+
+Antagonist molecules may impede normal channel function either through **competitive** or **non-competitive** binding.
+* Competitive: Antagonist binds to same site as agonist, blocking binding and normal function.
+* Non-competitive: Antagosist binds to an alternate site and regulates through **allosteric regulation**. Non-competitive antagonists can also technically bind to the active site, but act to reduce the maximum response of the channel rather than just inhibit it (meaning no amount of agonist can counter the effect of a non-competitive antagonist). 
+
+
