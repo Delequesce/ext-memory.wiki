@@ -1,8 +1,7 @@
 ## Action Potentials
 
 #### Resting Potential 
-At rest, the [membrane](#cell-transport) potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At this point, even if the permeability of all ion channels is dropped to zero, the membrane voltage will not change, as the charge separation has already been established. Ionic permeability only matters for changing the membrane potential. 
-
+At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At this point, even if the permeability of all ion channels is dropped to zero, the membrane voltage will not change, as the charge separation has already been established. Ionic permeability only matters for changing the membrane potential. 
 
 ## Bioelectric Cells
 #### Glia
@@ -11,6 +10,8 @@ At rest, the [membrane](#cell-transport) potential exists due to the concentrati
 2. Schwann Cells: PNS Neuron that wraps multiple times around an axon, producing multiple layers of myelin. There are separate cells for each internode of the axon, and the nucleus of each cell is found within the outermost myelin layer.   
 ![Schwann Cell](https://github.com/Delequesce/ext-memory/tree/master/Images/SchwannCell.jpg)  
 3. Astrocytes: CNS Neuron that helps support and regulate the extracellular space of the neuron. They help maintain ion balances, provide nutrients, are important in the inflammatory and repair processes, and also help to maintain the blood-brain barrier. They have many projections that can synapse and connect to many axons, cell bodies, capillaries, etc. Their ability to regulate ionic balance is due to their permeability to potassium, which helps clear the increased extracellular potassium released following an action potential. If this is impaired, this concentration will rise and interfere with the normal electrochemical gradient, which can lead to epileptic activity (due to a depolarization of the cell at rest and a reduction in the rectifying current at the peak of the action potential).
+
+Glia outnumber neurons around 2-10:1. 
 
 #### Types of Neural Cells
 1. Unipolar: Invertebrates, cell body at one end and dendrites at the other (a basic neuron without the dendrites)
@@ -30,3 +31,9 @@ If the cell body is cut, a cell dies. If the axon is cut, the point unconnected 
 2. Chemical Synapses: Slower chemical transmission using neurotransmitters that allows for modulation and amplification, as well as sending a wide variety of signals throughout the body. Information across these is unidirectional.
 
 Chemical synaptic transmission occurs when depolarizing wave reaches the end terminus, causing the opening of calcium ion channels. This calcium causes vesicles to fuse to the cell membrane and exocytose, releasing their stored neurotransmitters. These transmitters then generally bind to sodium or other ionic channels on the post-synaptic cell surface, which then allows for ligand-gated opening of these channels to produce current flow into the post-synaptic cell.  
+
+##### Requirements for Being a Neurotransmitter
+1. Must be produced presynaptically
+2. Must have excitatory action on the post-synaptic cell
+3. Must function if applied exogneously
+4. Must have a mechanism for clearance from the synaptic cleft
