@@ -12,15 +12,15 @@ GHK:
 
 * The RT/F term is generally simplified to 61.5mV. 
 * If there are negative ions, the position of the inside and outside concentrations are simply flipped. 
- 
-
 
 #### Resting Potential 
-At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At this point, even if the permeability of all ion channels is dropped to zero, the membrane voltage will not change, as the charge separation has already been established. Ionic permeability only matters for changing the membrane potential. 
+At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At rest, the membrane is moderately permeable to potassium and chloride, which sets the membrane potential in between the Nernst Potentials for these two ions according to the [GHK](#nernst-equation-and-ghk). 
 
 ![Ionic Potentials](https://github.com/Delequesce/ext-memory/tree/master/Images/IonicPotentials.png)
 
+### Potentiation
 
+When the presynaptic neuron is fired, it causes the release of glutamate from its synaptic terminal. This then binds to AMPA and NMDA channels, which act to depolarize the postsynaptic neuron. However, binding of glutamate to NMDA channels is very limited due to the presence of extracellular magnesium, which blocks the channel from passing calcium. When the postsynaptic neuron is excited, the depolarization leads to a relief of the magnesium block, which then allows for calcium flow into the postsynaptic cell. This leads to a buildup of calcium which then helps recruit more AMPA channels to the postsynaptic membrane surface, thereby increasing the conductance of the synapse. This allows for later presynaptic firing to more strongly depolarize the postsynaptic neuron and induce reciprocal firing. This means that the two neurons must be fired within a certain time period of one another in order for the magnesium block to be removed and allow for calcium build-up and channel up-regulation. 
 
 ## Bioelectric Cells
 #### Glia
