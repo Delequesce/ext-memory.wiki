@@ -1,1 +1,14 @@
-# Action Potentials
+## Action Potentials
+
+### Resting Potential 
+At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At this point, even if the permeability of all ion channels is dropped to zero, the membrane voltage will not change, as the charge separation has already been established. Ionic permeability only matters for changing the membrane potential. 
+
+
+## Bioelectric Cells
+1. Glia
+   1. Oligodendrocytes: CNS Neuron that wraps around axons, producing myelination. Due to the color of these cells, these myelinated axons are called "white matter". Oligodendrocytes send out projections that wrap around axon sections, meaning that a single cell can myelinate multiple axons. Each sheath is roughly 1um thick. 
+![Oligodendrocyte](https://github.com/Delequesce/ext-memory/tree/master/Images/Oligodendrocyte.svg)   
+   2. Schwann Cells: PNS Neuron that wraps multiple times around an axon, producing multiple layers of myelin. There are separate cells for each internode of the axon, and the nucleus of each cell is found within the outermost myelin layer. 
+![Schwann Cell](https://github.com/Delequesce/ext-memory/tree/master/Images/SchwannCell.jpg)
+   3. Astrocytes: CNS Neuron that helps support and regulate the extracellular space of the neuron. They help maintain ion balances, provide nutrients, are important in the inflammatory and repair processes, and also help to maintain the blood-brain barrier. They have many projections that can synapse and connect to many axons, cell bodies, capillaries, etc. Their ability to regulate ionic balance is due to their permeability to potassium, which helps clear the increased extracellular potassium released following an action potential. If this is impaired, this concentration will rise and interfere with the normal electrochemical gradient, which can lead to epileptic activity (due to a depolarization of the cell at rest and a reduction in the rectifying current at the peak of the action potential).
+
