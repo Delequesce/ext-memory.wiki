@@ -6,9 +6,25 @@ At rest, the membrane potential exists due to the concentration gradient of mult
 
 ## Bioelectric Cells
 1. Glia
-   1. Oligodendrocytes: CNS Neuron that wraps around axons, producing myelination. Due to the color of these cells, these myelinated axons are called "white matter". Oligodendrocytes send out projections that wrap around axon sections, meaning that a single cell can myelinate multiple axons. Each sheath is roughly 1um thick. 
-![Oligodendrocyte](https://github.com/Delequesce/ext-memory/tree/master/Images/Oligodendrocyte.svg)   
-   2. Schwann Cells: PNS Neuron that wraps multiple times around an axon, producing multiple layers of myelin. There are separate cells for each internode of the axon, and the nucleus of each cell is found within the outermost myelin layer. 
-![Schwann Cell](https://github.com/Delequesce/ext-memory/tree/master/Images/SchwannCell.jpg)
+   1. Oligodendrocytes: CNS Neuron that wraps around axons, producing myelination. Due to the color of these cells, these myelinated axons are called "white matter". Oligodendrocytes send out projections that wrap around axon sections, meaning that a single cell can myelinate multiple axons. Each sheath is roughly 1um thick.  
+![Oligodendrocyte](https://github.com/Delequesce/ext-memory/tree/master/Images/Oligodendrocyte.svg)  
+   2. Schwann Cells: PNS Neuron that wraps multiple times around an axon, producing multiple layers of myelin. There are separate cells for each internode of the axon, and the nucleus of each cell is found within the outermost myelin layer.   
+![Schwann Cell](https://github.com/Delequesce/ext-memory/tree/master/Images/SchwannCell.jpg)  
    3. Astrocytes: CNS Neuron that helps support and regulate the extracellular space of the neuron. They help maintain ion balances, provide nutrients, are important in the inflammatory and repair processes, and also help to maintain the blood-brain barrier. They have many projections that can synapse and connect to many axons, cell bodies, capillaries, etc. Their ability to regulate ionic balance is due to their permeability to potassium, which helps clear the increased extracellular potassium released following an action potential. If this is impaired, this concentration will rise and interfere with the normal electrochemical gradient, which can lead to epileptic activity (due to a depolarization of the cell at rest and a reduction in the rectifying current at the peak of the action potential).
+2. Neuron
+   1. Motor
+   2. Sensory: Input comes in through a transducer (e.g. Pacinian Corpuscle), which then flows proximally. The cell body generally lies along the path as opposed to at either end. 
+   3. Interneuron
 
+#### Types of Neural Cells
+1. Unipolar: Invertebrates, cell body at one end and dendrites at the other (a basic neuron without the dendrites)
+2. Bipolar: Cell body lies directly along the axon path (retinal cells). 
+3. Pseudo-unipolar: Similar to bipolar, but the cell body lies off the axon rather than right along it (Sensory Neuron).
+4. Motor Neuron: Lots of dendrites (input) surrounding a cell body (integrate), which sends signals along an axon (conductive) to the end terminus (output). These neurons can synapse with multiple muscle cells to produce contractive force. 
+5. Pyramidal Cell: Has apical and basal dendrites that allow for thousands of connections, all of this information passes through the cell body and then through multiple axons to other cells. 
+6. Purkinje Cells: Has a huge dendritic tree that all feeds into the cell body to be integrated and distributed through multiple axons. 
+#### Cell Transport
+1. Fast transport (400mm/day) goes in both directions and transports components (like neurotransmitters) between the cell body/nucleus and the synaptic terminal.
+2. Slow transport goes is only anterograde and transports components relevant to cytoskeletal structure (e.g. actin).
+
+If the cell body is cut, a cell dies. If the axon is cut, the point unconnected to the cell body dies away (**Wallerian Degeneration**), and the remaining section will extend pseudopodia (1mm/day) until some kind of barrier is reached (e.g scar tissue, muscle, other neurons). These projections can also grow back onto the host neuron, producing a **neuroma**. These neuromas are partially responsible for phantom pain. 
