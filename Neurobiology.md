@@ -4,9 +4,12 @@ A compartmental model can be constructed for a section of an axon, where the mem
 
 Known Values:
 * Specific Membrane Resistance:
-![](https://latex.codecogs.com/png.latex?r_m&space;=&space;\frac{1}{g_m&space;D_{ch}&space;\pi&space;d_a})
+![](https://latex.codecogs.com/png.latex?r_m&space;=&space;\frac{1}{g_m&space;D_{ch}&space;\pi&space;d_a})  
+Membrane resistance normally has units of ohm-cm, which is because it is the reciprocal of conductance per cm. 
 * Specific Axoplasmic Resistance: 
 ![](https://latex.codecogs.com/png.latex?R_m&space;=&space;\frac{2\rho_a}{\pi&space;d_a^2})
+* Specific Membrane Capacitance  
+Specific capacitance is reported in units of F/cm. 
 
 Calculations:
 * Membrane Resistance: 
