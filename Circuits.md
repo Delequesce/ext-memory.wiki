@@ -3,5 +3,17 @@
 Kirchhoff's Current Law: Sum of currents at a node is 0.  
 Kirchoff's Voltage Law: Sum of voltages about a loop is 0. 
 
+## DSP
+
+The cutoff frequency of a filter depends on the radial distance between a pole and the origin. Any poles placed along a circle at a certain radius away from the center of the real-imaginary axis will produce the same cutoff frequency. Increasing the cutoff frequency means moving the poles further away from the origin. 
+
+Moving poles closer to the imaginary axis causes the impact of that pole on any given frequency to increase. Thus, the frequency response will spike more at the cutoff frequency, with the amplitude spiking towards infinite if the pole is placed directly on the y-axis. This is why the region of convergence does not allow for poles in the right hand side of the plane or on the y-axis. 
+
+![Pole Effects](https://github.com/Delequesce/ext-memory/blob/master/Images/PoleEffects.png)
+
+#### Total System Response
+
+Finding the Total System Response (TSR) involves finding the **Zero Input Response (ZIR)** and the **Zero State Response (ZSR)**. First, you use [Kirchoff's Current Law](#basics) to find the output voltage V<sub>0</sub> with respect to the input source. Then, you can solve for the ZSR and ZIR by solving the differential equation for either V<sub>s</sub> = 0 (ZIR) or V<sub>s</sub> = V<sub>s</sub> (ZIR) where V<sub>0</sub>(0) = 0. 
+
 * [[Temperature Sensors | Temperature Sensors]] 
 * [[Chemical Sensors | Chemical Sensors]]
