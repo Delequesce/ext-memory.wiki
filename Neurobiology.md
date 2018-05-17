@@ -34,6 +34,15 @@ $\hat{g_{ion}} = \bar{g_{ion}}\Delta x$
 
 Then, the actual conductance is $G_{ion} = \bar{g_{ion}}P(ch = Open)$, where the probability of a channel being open is equal to the gate variables ($n^4$ for Potassium and $m^3h$ for sodium). In these equations, n, m, and h are individual probabilities for a gate being open, and the multiplication of these variables is the probability of all channels being open given that they are independent random events. 
 
+The channel dynamics can be modeled by the differential equation: 
+
+$\frac{dn/dt} = \alpha_n (n-1) - \beta_n n$, where alpha and beta are just rate variables for this kinetic equation (which takes the same form as any sort of M-M chemical rate kinetics). Both the alpha and beta parameters depend on the membrane voltage, which determines ultimately how the ion conductances change for each channel for a changing membrane voltage. Because the membrane voltage determines the rate kinetics that control the channel conductances that affect the membrane voltage, this system serves as a control loop to regulate the voltage. 
+
+Given that the current through an individual channel can be modeled as $I_{ion} = G_{ion}(V_m-E_{ion})$, we can use Kirchoff's current law to write the equation:
+
+$C\frac{dV_m}{dt} + G_L(V_m-E_L) + G_{Na^+}(V_m-E_{Na^+})+G_{K^+}(V_m-E_{K^+}) = 0$
+
+
 
 ## Action Potentials
 
@@ -51,7 +60,7 @@ GHK:
 * If there are negative ions, the position of the inside and outside concentrations are simply flipped. 
 
 #### Resting Potential 
-At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At rest, the membrane is moderately permeable to potassium and chloride, which sets the membrane potential in between the Nernst Potentials for these two ions according to the [GHK](#nernst-equation-and-ghk). 
+At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At rest, the membrane is highly permeable to potassium and chloride, which sets the membrane potential in between the Nernst Potentials for these two ions according to the [GHK](#nernst-equation-and-ghk). 
 
 ![Ionic Potentials](https://github.com/Delequesce/ext-memory/blob/master/Images/IonicPotentials.PNG)
 
