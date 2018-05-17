@@ -45,7 +45,7 @@ $C\frac{dV_m}{dt} + G_L(V_m-E_L) + G_{Na^+}(V_m-E_{Na^+})+G_{K^+}(V_m-E_{K^+}) =
 This whole circuit can then be used to replace the simple single channel circuit from the passive membrane. 
 
 #### Other Parameters
-Myelinated axons are comprised of **Nodes of Ranvier** that have length of around 1um and internodal regions of around 100 times the diameter of the axon. Active ion channels are only found at the nodes, whereas the internodal regions are modeled as a passive cable. The myelination of the internodal regions allows for a higher length constant and time constant (due to a higher membrane resistance), which allows for minimal current loss across longer regions of axon and faster charging of the membrane (lower capacitance due to increased membrane thickness). This results in **saltatory conduction**, which is the sporadic *hopping* of the current along the axon. 
+Myelinated axons are comprised of **Nodes of Ranvier** that have length of around 1um and internodal regions of around 100 times the diameter of the axon. This is because larger axons have lower axoplasmic resistance, which increases the length constant independent of myelination, and thus less current will decay between nodes, meaning that they can be placed farther apart. Active ion channels are only found at the nodes, whereas the internodal regions are modeled as a passive cable. The myelination of the internodal regions allows for a higher length constant and time constant (due to a higher membrane resistance), which allows for minimal current loss across longer regions of axon and faster charging of the membrane (lower capacitance due to increased membrane thickness). This results in **saltatory conduction**, which is the sporadic *hopping* of the current along the axon. 
 
 ## Action Potentials
 
@@ -112,6 +112,14 @@ Chemical synaptic transmission occurs when depolarizing wave reaches the end ter
 4. Must have a mechanism for clearance from the synaptic cleft
 
 ## Channels 
+
+#### Receptor Types
+
+1. Ligand-Gated: Ionotropic. 
+
+2. G-Protein Coupled: Metabotropic. 
+   1. cAMP Pathway:
+   2. Phosphotidylinositol: 
 
 #### Regulation
 
