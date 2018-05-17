@@ -64,6 +64,11 @@ At rest, the membrane potential exists due to the concentration gradient of mult
 
 ![Ionic Potentials](https://github.com/Delequesce/ext-memory/blob/master/Images/IonicPotentials.PNG)
 
+#### Other Conductances
+
+Fast Potassium: has a single activation gate (opens due to hyperpolarization) and a single inactivation gate (closes due to depolarization). Thus, this channel being open in a hyperpolarized cell will act against depolarizing current, meaning that it will take much more time for the membrane to charge up and for threshold to be reached. Once an action potential does eventually fire, then the rate of fire gradually speeds up due to the inactivation gate turning off. This is useful for modulating stimuli that are okay over short time periods, but after a while need to be responded to. Being open at rest, these channels also contribute to the resting membrane potential. 
+
+
 ### Potentiation
 
 When the presynaptic neuron is fired, it causes the release of glutamate from its synaptic terminal. This then binds to AMPA and NMDA channels, which act to depolarize the postsynaptic neuron. However, binding of glutamate to NMDA channels is very limited due to the presence of extracellular magnesium, which blocks the channel from passing calcium. When the postsynaptic neuron is excited, the depolarization leads to a relief of the magnesium block, which then allows for calcium flow into the postsynaptic cell. This leads to a buildup of calcium which then helps recruit more AMPA channels to the postsynaptic membrane surface, thereby increasing the conductance of the synapse. This allows for later presynaptic firing to more strongly depolarize the postsynaptic neuron and induce reciprocal firing. This means that the two neurons must be fired within a certain time period of one another in order for the magnesium block to be removed and allow for calcium build-up and channel up-regulation. 
