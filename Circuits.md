@@ -21,5 +21,11 @@ Bessel Filters: Maximize linearity of the phase delay of the system, which helps
 
 Gaussian Filters: These filters have zero overshoot in their step response, which makes them slightly more ideal than Bessel filters for preserving time domain data. They have the impulse response: $h(t) = \frac{1}{\sigma \sqrt{2\pi}}e^{\frac{t^2}{2\sigma^2}}$, which is just a Gaussian Function. These are considered the optimal time-domain filters, and using them to filter data is known as the **Weierstrass Transform**. 
 
+#### Phase and Group Delay
+
+Phase delay represents the delay of individual frequencies within a signal, whereas the group delay represents the delay of the main envelope. Thus, a filter with zero group delay but a high phase delay at a particular frequency would keep the envelopes of the functions lined up, but would shift the individual components within the envelope. 
+
+[Further Explanation](http://dspillustrations.com/pages/posts/misc/group-delay-and-phase-delay-example.html)
+
 * [[Temperature Sensors | Temperature Sensors]] 
 * [[Chemical Sensors | Chemical Sensors]]
