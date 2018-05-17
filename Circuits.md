@@ -15,5 +15,9 @@ Moving poles closer to the imaginary axis causes the impact of that pole on any 
 
 Finding the Total System Response (TSR) involves finding the **Zero Input Response (ZIR)** and the **Zero State Response (ZSR)**. First, you use [Kirchoff's Current Law](#basics) to find the output voltage V<sub>0</sub> with respect to the input source. Then, you can solve for the ZSR and ZIR by solving the differential equation for either V<sub>s</sub> = 0 (ZIR) or V<sub>s</sub> = V<sub>s</sub> (ZIR) where V<sub>0</sub>(0) = 0. 
 
+#### Filters
+
+Bessel Filters: Maximize linearity of the phase delay of the system, which helps best preserve the shape of the time domain data and minimize ringing artifacts. 
+
 * [[Temperature Sensors | Temperature Sensors]] 
 * [[Chemical Sensors | Chemical Sensors]]
