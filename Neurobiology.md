@@ -8,7 +8,7 @@ Known Values:
 Membrane resistance normally has units of ohm-cm, which is because it is the reciprocal of conductance per cm. 
 * Specific Axoplasmic Resistance: 
 ![](https://latex.codecogs.com/png.latex?R_m&space;=&space;\frac{2\rho_a}{\pi&space;d_a^2})
-Specific resistance (resistivity) is reported in units of $\Ohm cm$. $R = \frac{\rho L}{A}$, so the resistance per length is just the specific resistance divided by $\pi r^2$.  
+Specific resistance (resistivity) is reported in units of $$\Ohm cm$$. $R = \frac{\rho L}{A}$, so the resistance per length is just the specific resistance divided by $\pi r^2$.  
 * Specific Membrane Capacitance  
 Specific capacitance is reported in units of F/cm^2. Given the capacitor equation $C = \frac{\epsilon A}{th}$, the capacitance of the membrane is just the specific capacitance multiplied by the area. For a cable, the area is $\Delta x \cdot 2\pi a$. Dividing by $\Delta x$ gives you the capacitance per unit length. 
 
