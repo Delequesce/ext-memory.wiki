@@ -25,6 +25,8 @@ Gaussian Filters: These filters have zero overshoot in their step response, whic
 
 Phase delay represents the delay of individual frequencies within a signal, whereas the group delay represents the delay of the main envelope. Thus, a filter with zero group delay but a high phase delay at a particular frequency would keep the envelopes of the functions lined up, but would shift the individual components within the envelope. 
 
+A linear phase preserves the structure of the signal by shifting every frequency component by the same absolute time amount (group delay is constant), which means shifting each frequency by a linearly higher fraction of its period (linear phase delay). 
+
 [Further Explanation](http://dspillustrations.com/pages/posts/misc/group-delay-and-phase-delay-example.html)
 
 * [[Temperature Sensors | Temperature Sensors]] 
