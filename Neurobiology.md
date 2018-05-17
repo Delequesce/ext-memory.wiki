@@ -32,7 +32,7 @@ which we write for convenience as:
 
 $\hat{g_{ion}} = \bar{g_{ion}}\Delta x$
 
-Then, the actual conductance is $G_{ion} = \bar{g_{ion}}P(ch = Open)$.
+Then, the actual conductance is $G_{ion} = \bar{g_{ion}}P(ch = Open)$, where the probability of a channel being open is equal to the gate variables ($n^4$ for Potassium and $m^3h$ for sodium). In these equations, n, m, and h are individual probabilities for a gate being open, and the multiplication of these variables is the probability of all channels being open given that they are independent random events. 
 
 
 ## Action Potentials
