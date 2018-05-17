@@ -19,5 +19,7 @@ Finding the Total System Response (TSR) involves finding the **Zero Input Respon
 
 Bessel Filters: Maximize linearity of the phase delay of the system, which helps best preserve the shape of the time domain data and minimize ringing artifacts. 
 
+Gaussian Filters: These filters have zero overshoot in their step response, which makes them slightly more ideal than Bessel filters for preserving time domain data. They have the impulse response: $h(t) = \frac{1}{\sigma \sqrt{2\pi}}e^{\frac{t^2}{2\sigma^2}}$, which is just a Gaussian Function. These are considered the optimal time-domain filters, and using them to filter data is known as the **Weierstrass Transform**. 
+
 * [[Temperature Sensors | Temperature Sensors]] 
 * [[Chemical Sensors | Chemical Sensors]]
