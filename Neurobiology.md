@@ -18,11 +18,23 @@ Calculations:
 * Axoplasmic Resistance
 ![](https://latex.codecogs.com/png.latex?R_m&space;=&space;r_a\Delta&space;x)
 
-Using these values, you can use Kirchoff's current law to produce the cable equation:
+Using these values, you can use Kirchoff's current law to produce the passive cable equation:
 
 ![Cable Equation]
 
 A short length constant will allow the voltage to decay very rapidly across space, whereas a short time constant will allow a rapid decay across time. Both of these will limit the ability of multiple pulses to sum and produce larger responses. Because the axoplasmic resistance varies inversely with the axon diameter squared, the length constant will depend on the size of the axon, whereas the time constant will not. This means that voltage decays more rapidly across space for a smaller axon. This is part of why the squid giant axon is so long: without myelination, the large size prevents massive voltage decay across such a large nervous system. 
+
+For an active channel, the model now includes Nernst Potentials and conductances for many different ions (normally potassium, sodium, and chlorine/leak). The max conductance for a given ion can be written as:  
+
+$\bar{g_{ion}} = g_{ion}D_{ch}A$  
+
+which we write for convenience as:
+
+$\hat{g_{ion}} = \bar{g_{ion}}\Delta x$
+
+Then, the actual conductance is $G_{ion} = \bar{g_{ion}}P(ch = Open)$.
+
+
 ## Action Potentials
 
 #### Nernst Equation and GHK
