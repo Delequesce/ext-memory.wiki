@@ -2,3 +2,5 @@ Welcome to the ext-memory wiki!
 
 * [[Neurobiology|Neurobiology]]
 * [[Circuits|Circuits]]
+
+<math>\frac{1}{2}</math>
