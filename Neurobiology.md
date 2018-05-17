@@ -36,13 +36,16 @@ Then, the actual conductance is $G_{ion} = \bar{g_{ion}}P(ch = Open)$, where the
 
 The channel dynamics can be modeled by the differential equation: 
 
-$\frac{dn/dt} = \alpha_n (n-1) - \beta_n n$, where alpha and beta are just rate variables for this kinetic equation (which takes the same form as any sort of M-M chemical rate kinetics). Both the alpha and beta parameters depend on the membrane voltage, which determines ultimately how the ion conductances change for each channel for a changing membrane voltage. Because the membrane voltage determines the rate kinetics that control the channel conductances that affect the membrane voltage, this system serves as a control loop to regulate the voltage. 
+$\frac{dn}{dt} = \alpha_n (n-1) - \beta_n n$, where alpha and beta are just rate variables for this kinetic equation (which takes the same form as any sort of M-M chemical rate kinetics). Both the alpha and beta parameters depend on the membrane voltage, which determines ultimately how the ion conductances change for each channel for a changing membrane voltage. Because the membrane voltage determines the rate kinetics that control the channel conductances that affect the membrane voltage, this system serves as a control loop to regulate the voltage. 
 
 Given that the current through an individual channel can be modeled as $I_{ion} = G_{ion}(V_m-E_{ion})$, we can use Kirchoff's current law to write the equation:
 
 $C\frac{dV_m}{dt} + G_L(V_m-E_L) + G_{Na^+}(V_m-E_{Na^+})+G_{K^+}(V_m-E_{K^+}) = 0$
 
+This whole circuit can then be used to replace the simple single channel circuit from the passive membrane. 
 
+#### Other Parameters
+Myelinated axons are comprised of **Nodes of Ranvier** that have length of around 1um and internodal regions of around 100 times the diameter of the axon. Active ion channels are only found at the nodes, whereas the internodal regions are modeled as a passive cable. The myelination of the internodal regions allows for a higher length constant and time constant (due to a higher membrane resistance), which allows for minimal current loss across longer regions of axon and faster charging of the membrane (lower capacitance due to increased membrane thickness). This results in **saltatory conduction**, which is the sporadic *hopping* of the current along the axon. 
 
 ## Action Potentials
 
@@ -66,7 +69,7 @@ At rest, the membrane potential exists due to the concentration gradient of mult
 
 #### Other Conductances
 
-Fast Potassium: has a single activation gate (opens due to hyperpolarization) and a single inactivation gate (closes due to depolarization). Thus, this channel being open in a hyperpolarized cell will act against depolarizing current, meaning that it will take much more time for the membrane to charge up and for threshold to be reached. Once an action potential does eventually fire, then the rate of fire gradually speeds up due to the inactivation gate turning off. This is useful for modulating stimuli that are okay over short time periods, but after a while need to be responded to. Being open at rest, these channels also contribute to the resting membrane potential. 
+Fast Potassium: has a single activation gate (opens due to hyperpolarization) and a single inactivation gate (closes due to depolarization). Thus, this channel being open in a hyperpolarized cell will act against depolarizing current, meaning that it will take much more time for the membrane to charge up and for threshold to be reached. Once an action potential does eventually fire, then the rate of fire gradually speeds up due to the inactivation gate turning off. This is useful for modulating stimuli that are okay over short time periods, but after a while need to be responded to. Being open at rest, these channels also contribute to the resting membrane potential. It helps to filter out weak, transient stimuli in favor of stronger or more prolonged stimuli, while also allowing for more dynamic control for firing speed. 
 
 
 ### Potentiation
