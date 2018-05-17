@@ -4,11 +4,11 @@ A compartmental model can be constructed for a section of an axon, where the mem
 
 Known Values:
 * Specific Membrane Resistance:
-![](https://latex.codecogs.com/png.latex?r_m&space;=&space;\frac{1}{g_m&space;D_{ch}&space;\pi&space;d_a})  
+$\frac{1}{g_m D_{ch} \pi d_a}$  
 Membrane resistance normally has units of ohm-cm, which is because it is the reciprocal of conductance per cm. 
 * Specific Axoplasmic Resistance: 
-![](https://latex.codecogs.com/png.latex?R_m&space;=&space;\frac{2\rho_a}{\pi&space;d_a^2})
-Specific resistance (resistivity) is reported in units of $\Ohm cm$. $R = \frac{\rho L}{A}$, so the resistance per length is just the specific resistance divided by $\pi r^2$.  
+$\frac{2\rho_a}{\pi d_a^2}$  
+Specific resistance (resistivity) is reported in units of $\Omega cm$. $R = \frac{\rho L}{A}$, so the resistance per length is just the specific resistance divided by $\pi r^2$.  
 * Specific Membrane Capacitance  
 Specific capacitance is reported in units of F/cm^2. Given the capacitor equation $C = \frac{\epsilon A}{th}$, the capacitance of the membrane is just the specific capacitance multiplied by the area. For a cable, the area is $\Delta x \cdot 2\pi a$. Dividing by $\Delta x$ gives you the capacitance per unit length. 
 
