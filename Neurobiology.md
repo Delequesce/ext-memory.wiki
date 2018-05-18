@@ -1,3 +1,28 @@
+## Sensory System
+There are five main classes of sensory receptors:
+1. Mechanoreceptors
+2. Thermoreceptors
+3. Electromagnetic Receptors
+4. Nociceptors
+5. Chemoreceptors
+
+The largest and fastest fibers ($A\alpha /\beta$) are generally for things such as motor function (skeletal muscle) and proprioception (GTO, muscle spindle). The slowest fibers (small myelinated and unmyelinated C fibers), generally conduct sensations such as pain, temperature, and sympathetic activity (autonomic). 
+
+#### Visual System
+
+1. Cones: There are 3 types of cones that sense different portions of this spectrum, S, M, and L cones for short, medium, and long wavelengths.  Our eyes are only attuned to waves within the visible EM spectrum, which ranges from around 400-700nm. The highest density of cones is found in the fovea, which is where visual acuity (sharpness) is highest. They have very fast integration speeds, meaning they can respond very quickly to changes in incoming photons. 
+2. Rods: Highly sensitive to light due to the higher amount of photopigment (rhodopsin) in its discs. They have a high amplification and a high integration speed, meaning that they are slow to respond to changes in light intensity. There are many more rods than cones. The individual discs contain the transmembrane G-protein receptor (rhodopsin), which is just the opsin protein with retinal attached. When light hits this protein, the retinal changes from a cis to a trans isomer, which triggers a second messenger cascade. 
+
+In the dark, sodium channels on the rod outer membrane are open, allowing sodium to flow in and depolarize the cell. (This is important for setting the cell at a more moderate level for greater range). When light hits the rhodopsin protein, it triggers a second messenger cascade whereby the rate of conversion of cGMP to GMP is increased. Since cGMP is crucial for keeping the sodium channels open, this conversion causes less sodium to flow into the rod, which reduces glutamate output at the end terminus. Additionally, calcium can flow through the sodium channel, which in the dark, acts to increase the sensitivity of rhodopsin and elements of the cascade to respond more strongly to small amounts of incoming light. When the channel is closed in bright light, this calcium flow is stopped and the sensitivity goes down. 
+
+These structures are located at the very back of the retina, which keeps them close to the blood supply. There is also a darkly pigmented layer right behind them to prevent back-scattering. 
+
+![Rods Cones Chart](https://github.com/Delequesce/ext-memory/blob/master/Images/RodsvConesChart.png)
+
+![Rods and Cones](https://github.com/Delequesce/ext-memory/blob/master/Images/RodsCones.png)
+
+
+
 ## Axonal Modelling
 
 A compartmental model can be constructed for a section of an axon, where the membrane is modelled by a capacitor and channels are modelled by a resistor. 
