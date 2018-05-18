@@ -8,7 +8,7 @@ There are five main classes of sensory receptors:
 
 The largest and fastest fibers ($A\alpha /\beta$) are generally for things such as motor function (skeletal muscle) and proprioception (GTO, muscle spindle). The slowest fibers (small myelinated and unmyelinated C fibers), generally conduct sensations such as pain, temperature, and sympathetic activity (autonomic). 
 
-### Visual System
+[[Visual System | Visual System ]]
 
 
 ## Axonal Modelling
