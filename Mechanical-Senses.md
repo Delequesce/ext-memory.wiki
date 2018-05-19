@@ -35,3 +35,11 @@ When a mechanical pressure wave (sound) enters the ear, it pushes against the **
 Within the inner ear, there are 3 fluid-filled **semicircular canals** in each of the 3 planes of motion that help orient the position of the head. Rotation of the head in space will cause different levels of fluid movement within each of these canals that conveys positional information to the brain. Within each canal is a region called the **ampulla** which contains a membrane called the **cupula**. The cupula contains hair cells that modulate action potential firing in response to the fluid movement. 
 
 Linear motion is sensed by the **Otolith organs** known as the **Utricle** and **Satricle**. 
+
+## Muscular Proprioception
+
+Two main elements:
+1. Golgi Tendon Organ (GTO): 
+2. Muscle Spindle: Short, intrafusal muscle fibers that connect to the muscular fascia at various locations. They consist of bag and chain fibers, which when stretched, send signals through type Ia and II afferents. To reset the state of the spindle to respond to new stretch, gamma motor neurons also can vary the level of contraction in the spindle.  
+
+![Muscle Spindle](http://github/Delequesce/ext-memory/blob/master/Images/MuscleSpindle.png)
