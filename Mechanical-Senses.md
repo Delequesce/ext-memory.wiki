@@ -42,4 +42,4 @@ Two main elements:
 1. Golgi Tendon Organ (GTO): 
 2. Muscle Spindle: Short, intrafusal muscle fibers that connect to the muscular fascia at various locations. They consist of bag and chain fibers, which when stretched, send signals through type Ia and II afferents. To reset the state of the spindle to respond to new stretch, gamma motor neurons also can vary the level of contraction in the spindle.  
 
-![Muscle Spindle](http://github/Delequesce/ext-memory/blob/master/Images/MuscleSpindle.png)
+![Muscle Spindle](https://github.com/Delequesce/ext-memory/blob/master/Images/MuscleSpindle.png)
