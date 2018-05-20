@@ -70,3 +70,5 @@ Other considerations include the rotation of the joint center as the limb rotate
  effects, bi-articulate muscles, changing pennation angles, etc. 
 
 In modelling, simplifications can be made such as massless muscles modeled as linear actuators, eliminating very small effects such as those mentioned above, and implementing range of motion constraints through artificial boundaries. 
+
+[[Reflexes and Neural Control | Reflexes and Neural Control]]
