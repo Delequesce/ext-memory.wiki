@@ -1,4 +1,10 @@
-## Nervous Systems
+
+## Neurobiology
+
+### The Bioelectric Cell
+[[Bioelectric Cells | Bioelectric Cells]]
+
+### Nervous Systems
 
 * [[Central | Central Nervous System]]
 * [[Peripheral | Peripheral Nervous System]]
