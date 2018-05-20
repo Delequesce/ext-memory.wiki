@@ -1,3 +1,6 @@
+## Motor System
+[[Motor System | Motor System]]
+
 ## Sensory System
 There are five main classes of sensory receptors:
 1. Mechanoreceptors
