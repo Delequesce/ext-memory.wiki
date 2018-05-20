@@ -34,5 +34,7 @@ A linear phase preserves the structure of the signal by shifting every frequency
 #### Force Sensors
 6-axis force transducers are often composed of a wheel like structure with several bars/spokes, that are joined together at either end by strain gauges to form a cylindrical structure. When a moment is applied to the device, these sensors bend and twist, changing their resistances. This information is then fed into a processing circuit in the center of the device to produce a moment output. 
 
+Capacitive force sensors can also be created with metal plates that move in relation to one another to change the current generated across it by an applied AC voltage source. 
+
 * [[Temperature Sensors | Temperature Sensors]] 
 * [[Chemical Sensors | Chemical Sensors]]
