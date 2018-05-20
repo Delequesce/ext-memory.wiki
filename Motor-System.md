@@ -53,3 +53,7 @@ Generally, pennation limits the range of motion of the muscle, as when a fiber c
 The **architectural gear ratio** (ratio of total muscle contraction velocity to individual fiber contraction velocity) is basically 1 for parallel muscles, but is higher for pennate muscles. This is counter-intuitive, as placing fibers at a higher angle should cause the muscle to shorten less quickly than each individual sarcomere. However, because the connective tissue (**aponeurosis**) resists inward motion and the muscle can only move in one direction, the shortening fibers simply swivel about their insertion point, which necessarily causes the muscle the shorten at a faster velocity. This rotational property of pennate muscle completely counters the expected low AGR. 
 
 Resistance training has been shown to increase pennation angle, resulting in larger and stronger muscles. 
+
+#### Force Velocity Curve
+
+The force velocity curve can be understood in terms of the myosin heads trying to latch onto the actin filaments as they move past. If they are moving too quickly, not all of the heads will be able to hold on to it and force production will decrease. Similarly, when moving eccentrically, a high velocity will produce large amounts of tension in the bound myosin heads which will not be ratcheting but rather just holding on. 
