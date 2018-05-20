@@ -84,7 +84,3 @@ Antagonist molecules may impede normal channel function either through **competi
 * Non-competitive: Antagosist binds to an alternate site and regulates through **allosteric regulation**. Non-competitive antagonists can also technically bind to the active site, but act to reduce the maximum response of the channel rather than just inhibit it (meaning no amount of agonist can counter the effect of a non-competitive antagonist). 
 
 
-
-
-
-[Cable Equation]: https://latex.codecogs.com/png.latex?V_m%20&plus;%20%5Ctau_m%5Cfrac%7BdV_m%7D%7Bdt%7D%20-%20%5Clambda%5E2%5Cfrac%7Bd%5E2V_m%7D%7Bdx%5E2%7D%20-%20i_%7Binj%7D%20%3D%20%5Cfrac%7Bd%5E2V_e%7D%7Bdx%5E2%7D
