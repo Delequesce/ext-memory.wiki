@@ -5,13 +5,11 @@
 There are five main classes of sensory receptors:
 1. Mechanoreceptors
 2. Thermoreceptors
-3. Electromagnetic Receptors
+3. [[Electromagnetic Receptors | Visual System]]
 4. [[Nociceptors|Nociception]]
-5. Chemoreceptors
+5. [[Chemoreceptors | Smell and Taste]]
 
 The largest and fastest fibers ($A\alpha /\beta$) are generally for things such as motor function (skeletal muscle) and proprioception (GTO, muscle spindle). The slowest fibers (small myelinated and unmyelinated C fibers), generally conduct sensations such as pain, temperature, and sympathetic activity (autonomic). 
-
-[[Visual System | Visual System ]]
 
 [[Axonal Modelling| Axonal Modelling]]
 
