@@ -19,6 +19,7 @@ Calculations:
 Using these values, you can use Kirchoff's current law to produce the passive cable equation:
 
 ![Cable Equation]
+
 [Cable Equation]: https://latex.codecogs.com/png.latex?V_m%20&plus;%20%5Ctau_m%5Cfrac%7BdV_m%7D%7Bdt%7D%20-%20%5Clambda%5E2%5Cfrac%7Bd%5E2V_m%7D%7Bdx%5E2%7D%20-%20i_%7Binj%7D%20%3D%20%5Cfrac%7Bd%5E2V_e%7D%7Bdx%5E2%7D
 
 A short length constant will allow the voltage to decay very rapidly across space, whereas a short time constant will allow a rapid decay across time. Both of these will limit the ability of multiple pulses to sum and produce larger responses. Because the axoplasmic resistance varies inversely with the axon diameter squared, the length constant will depend on the size of the axon, whereas the time constant will not. This means that voltage decays more rapidly across space for a smaller axon. This is part of why the squid giant axon is so long: without myelination, the large size prevents massive voltage decay across such a large nervous system. 
