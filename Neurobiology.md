@@ -3,7 +3,7 @@
 
 ## Sensory System
 There are five main classes of sensory receptors:
-1. Mechanoreceptors
+1. [[Mechanoreceptors| Mechanical Senses]]
 2. Thermoreceptors
 3. [[Electromagnetic Receptors | Visual System]]
 4. [[Nociceptors|Nociception]]
