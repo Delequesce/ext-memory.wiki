@@ -29,5 +29,10 @@ A linear phase preserves the structure of the signal by shifting every frequency
 
 [Further Explanation](http://dspillustrations.com/pages/posts/misc/group-delay-and-phase-delay-example.html)
 
+### Sensors/Transducers
+
+#### Force Sensors
+6-axis force transducers are often composed of a wheel like structure with several bars/spokes, that are joined together at either end by strain gauges to form a cylindrical structure. When a moment is applied to the device, these sensors bend and twist, changing their resistances. This information is then fed into a processing circuit in the center of the device to produce a moment output. 
+
 * [[Temperature Sensors | Temperature Sensors]] 
 * [[Chemical Sensors | Chemical Sensors]]
