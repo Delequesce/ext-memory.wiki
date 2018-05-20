@@ -1,5 +1,5 @@
 [[Home|Home]]
-1. [[Neurobiology|Neurobiology]]
+1. [[Biology|Biology]]
    1. [[Central Nervous System|Central Nervous System]]
    2. [[Peripheral Nervous System| Peripheral Nervous System]]
    3. [[Bioelectric Cells| Bioelectric Cells]]
