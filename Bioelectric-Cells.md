@@ -1,1 +1,90 @@
-filler
+## Axonal Modeling
+[[Axonal Modeling| Axonal Modeling]]
+
+## Action Potentials
+
+#### Nernst Equation and GHK
+
+Nernst:  
+
+![Nernst Equation](https://latex.codecogs.com/png.latex?E_{ion}&space;=&space;\frac{RT}{zF}ln\bigg(\frac{[ion_{out}]}{[ion_{in}]}\bigg))
+
+GHK:  
+
+![GHK](https://latex.codecogs.com/png.latex?V_m&space;=&space;\frac{RT}{F}ln\bigg(\frac{\sum&space;P_{ion}[ion_{out}]}{\sum&space;P_{ion}[ion_{in}]}\bigg))
+
+* The RT/F term is generally simplified to 61.5mV. 
+* If there are negative ions, the position of the inside and outside concentrations are simply flipped. 
+
+#### Resting Potential 
+At rest, the membrane potential exists due to the concentration gradient of multiple ions across the membrane. To take potassium as an example, as it tries to move from inside to out, the flow of positive ions to the outside of the cell causes a charge separation across the membrane. This electric field grows in magnitude to resist the further flow of the positive ions until there is no net flow and a dynamic equilibrium has formed (at the Nernst Potential). At rest, the membrane is highly permeable to potassium and chloride, which sets the membrane potential in between the Nernst Potentials for these two ions according to the [GHK](#nernst-equation-and-ghk). 
+
+![Ionic Potentials](https://github.com/Delequesce/ext-memory/blob/master/Images/IonicPotentials.PNG)
+
+#### Other Conductances
+
+Fast Potassium: has a single activation gate (opens due to hyperpolarization) and a single inactivation gate (closes due to depolarization). Thus, this channel being open in a hyperpolarized cell will act against depolarizing current, meaning that it will take much more time for the membrane to charge up and for threshold to be reached. Once an action potential does eventually fire, then the rate of fire gradually speeds up due to the inactivation gate turning off. This is useful for modulating stimuli that are okay over short time periods, but after a while need to be responded to. Being open at rest, these channels also contribute to the resting membrane potential. It helps to filter out weak, transient stimuli in favor of stronger or more prolonged stimuli, while also allowing for more dynamic control for firing speed. 
+
+
+### Potentiation
+
+When the presynaptic neuron is fired, it causes the release of glutamate from its synaptic terminal. This then binds to AMPA and NMDA channels, which act to depolarize the postsynaptic neuron. However, binding of glutamate to NMDA channels is very limited due to the presence of extracellular magnesium, which blocks the channel from passing calcium. When the postsynaptic neuron is excited, the depolarization leads to a relief of the magnesium block, which then allows for calcium flow into the postsynaptic cell. This leads to a buildup of calcium which then helps recruit more AMPA channels to the postsynaptic membrane surface, thereby increasing the conductance of the synapse. This allows for later presynaptic firing to more strongly depolarize the postsynaptic neuron and induce reciprocal firing. This means that the two neurons must be fired within a certain time period of one another in order for the magnesium block to be removed and allow for calcium build-up and channel up-regulation. 
+
+## Bioelectric Cells
+#### Glia
+1. Oligodendrocytes: CNS Neuron that wraps around axons, producing myelination. Due to the color of these cells, these myelinated axons are called "white matter". Oligodendrocytes send out projections that wrap around axon sections, meaning that a single cell can myelinate multiple axons. Each sheath is roughly 1um thick.  
+![Oligodendrocyte](https://github.com/Delequesce/ext-memory/blob/master/Images/Oligodendrocyte.svg)   
+2. Schwann Cells: PNS Neuron that wraps multiple times around an axon, producing multiple layers of myelin. There are separate cells for each internode of the axon, and the nucleus of each cell is found within the outermost myelin layer.   
+![Schwann Cell](https://github.com/Delequesce/ext-memory/blob/master/Images/SchwannCell.jpg)  
+3. Astrocytes: CNS Neuron that helps support and regulate the extracellular space of the neuron. They help maintain ion balances, provide nutrients, are important in the inflammatory and repair processes, and also help to maintain the blood-brain barrier. They have many projections that can synapse and connect to many axons, cell bodies, capillaries, etc. Their ability to regulate ionic balance is due to their permeability to potassium, which helps clear the increased extracellular potassium released following an action potential. If this is impaired, this concentration will rise and interfere with the normal electrochemical gradient, which can lead to epileptic activity (due to a depolarization of the cell at rest and a reduction in the rectifying current at the peak of the action potential).
+
+Glia outnumber neurons around 2-10:1. 
+
+#### Types of Neural Cells
+1. Unipolar: Invertebrates, cell body at one end and dendrites at the other (a basic neuron without the dendrites)
+2. Bipolar: Cell body lies directly along the axon path (retinal cells). 
+3. Pseudo-unipolar: Similar to bipolar, but the cell body lies off the axon rather than right along it (Sensory Neuron).
+4. Motor Neuron: Lots of dendrites (input) surrounding a cell body (integrate), which sends signals along an axon (conductive) to the end terminus (output). These neurons can synapse with multiple muscle cells to produce contractive force. 
+5. Pyramidal Cell: Has apical and basal dendrites that allow for thousands of connections, all of this information passes through the cell body and then through multiple axons to other cells. 
+6. Purkinje Cells: Has a huge dendritic tree that all feeds into the cell body to be integrated and distributed through multiple axons. 
+#### Cell Transport
+1. Fast transport (400mm/day) goes in both directions and transports components (like neurotransmitters) between the cell body/nucleus and the synaptic terminal.
+2. Slow transport goes is only anterograde and transports components relevant to cytoskeletal structure (e.g. actin).
+
+If the cell body is cut, a cell dies. If the axon is cut, the point unconnected to the cell body dies away (**Wallerian Degeneration**), and the remaining section will extend pseudopodia (1mm/day) until some kind of barrier is reached (e.g scar tissue, muscle, other neurons). These projections can also grow back onto the host neuron, producing a **neuroma**. These neuromas are partially responsible for phantom pain. 
+
+#### Synapses
+1. Gap Junctions: Very fast electrical transmission between cells for coordinating activity (cardiac cells). These are bidirectional, but unmodulated, meaning there is less flexibility or amplification. 
+2. Chemical Synapses: Slower chemical transmission using neurotransmitters that allows for modulation and amplification, as well as sending a wide variety of signals throughout the body. Information across these is unidirectional.
+
+Chemical synaptic transmission occurs when depolarizing wave reaches the end terminus, causing the opening of calcium ion channels. This calcium causes vesicles to fuse to the cell membrane and exocytose, releasing their stored neurotransmitters. These transmitters then generally bind to sodium or other ionic channels on the post-synaptic cell surface, which then allows for ligand-gated opening of these channels to produce current flow into the post-synaptic cell.  
+
+##### Requirements for Being a Neurotransmitter
+1. Must be produced presynaptically
+2. Must have excitatory action on the post-synaptic cell
+3. Must function if applied exogneously
+4. Must have a mechanism for clearance from the synaptic cleft
+
+## Channels 
+
+#### Receptor Types
+
+1. Ligand-Gated: Ionotropic. 
+
+2. G-Protein Coupled: Metabotropic. 
+   1. cAMP Pathway:
+   2. Phosphotidylinositol: When the receptor is activated by a specific molecule, a conformational change occurs, allowing the GPCR to act as a guanine nucleotide exchange factor and convert the GDP to GTP on the nearby G-protein. This then allows the alpha subunit to activate PLC, which converts membrane-bound **PIP<sub>2</sub>** to **IP<sub>3</sub>** and **Diaglycerol**. The Diaglycerol partially activates **Protein  Kinase C (PKC)**, and IP<sub>3</sub> triggers the release of calcium from the smooth ER, which fully activates PKC. This PKC can then go on to perform myriad tasks (e.g. opening TRPV1 channels in BK signalling). 
+
+![PLC Signalling](https://github.com/Delequesce/ext-memory/blob/master/Images/PLCSignalling.jpg)   
+
+#### Regulation
+
+Antagonist molecules may impede normal channel function either through **competitive** or **non-competitive** binding.
+* Competitive: Antagonist binds to same site as agonist, blocking binding and normal function.
+* Non-competitive: Antagosist binds to an alternate site and regulates through **allosteric regulation**. Non-competitive antagonists can also technically bind to the active site, but act to reduce the maximum response of the channel rather than just inhibit it (meaning no amount of agonist can counter the effect of a non-competitive antagonist). 
+
+
+
+
+
+[Cable Equation]: https://latex.codecogs.com/png.latex?V_m%20&plus;%20%5Ctau_m%5Cfrac%7BdV_m%7D%7Bdt%7D%20-%20%5Clambda%5E2%5Cfrac%7Bd%5E2V_m%7D%7Bdx%5E2%7D%20-%20i_%7Binj%7D%20%3D%20%5Cfrac%7Bd%5E2V_e%7D%7Bdx%5E2%7D
