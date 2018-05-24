@@ -12,6 +12,7 @@ Bipolar Stimulation:
 Monopolar Stimulation: In a monopolar configuration, the current source and sink are provided by a single electrode, but at different times. An initial, depolarizing pulse is applied for the specified pulse width (0-255us), followed by a charge balanced, hyperpolarizing current that lasts until the end of the inter-stimulus interval (ISI), which is set by the simulator (usually 50ms for 20Hz stim). 
 
 
-#### Selectivity 
+### Selectivity Considerations
 
+#### Pre-pulsing
 Prepulsing is a technique wherein a low, sustained depolarizing current pulse is applied to the nerve, which inactivates a higher proportion of fast sodium channel h gates. This has the effect of desensitizing the axons to a depolarizing pulse. This technique takes advantage of the fact that large, thickly myelinated fibers will be more easily activated by an incoming pulse (higher membrane resistance), which generally causes a reversal of the standard recruitment pattern and activation of primarily fast fatigable fibers. Pre-pulsing will therefore cause a greater desensitization of the larger fibers and thus allow the smaller fibers to be recruited at lower relative thresholds.  
