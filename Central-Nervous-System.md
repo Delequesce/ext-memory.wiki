@@ -35,3 +35,6 @@ The **Dorsal Root Ganglion (DRG)**, which is where the sensory nerve cell bodies
 
 #### Central Pattern Generators
 Basic cyclic tasks are controlled by coordination of motor units in a certain pattern across spinal sections, but not much else is known. 
+
+### Brain
+
