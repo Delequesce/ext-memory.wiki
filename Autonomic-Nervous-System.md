@@ -27,4 +27,13 @@ Blood pressure in the carotid sinus is monitored by the cranial nerves and sent 
 #### Micturition Reflex
 At rest, sympathetic tone maintains constriction of the sphincter and relaxation of the destrusor muscle. When the bladder is stretched, signals are sent to the sacral spinal cord that then synapse on parasympathetic pathways to contract the bladder and release the sphincter. The bladder stretch signal is also sent through ascending pathways through the pontine micturition center, which communicates with the cortex about whether or not urination is appropriate. Descending pathways then can travel down to increase the signal to either the sympathetic or parasympathetic system for controlling bladder activity. If these higher level systems are damaged, urination upon stretching of the bladder will be involuntary. 
 
+#### Autonomic Dysreflexia
+In SCI subjects, a noxious stimulus can cause a sympathetic response (that cause unnoticed by the subject, lacking sensation) that is not properly regulated by the parasympathetic system. This can cause runaway sympathetic activity that can be extremely dangerous if left untreated. 
+
 ## Enteric Nervous System
+The enteric system is almost entirely involuntary, and controls digestion. 
+
+#### Intestine 
+![Intestinal Structure](https://github.com/Delequesce/ext-memory/blob/master/Images/Intestine.jpg)
+
+The basic structure of the intestine consists of the **mucosa**, which has many intestinal villi protruding outwards that increase the surface area of the gut. Receptors within them sense nutrients and control absorption and motility. Motility is generated partially by contraction of outer longitudinal and circular muscle. 
