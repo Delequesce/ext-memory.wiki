@@ -11,6 +11,8 @@ Bipolar Stimulation:
 
 Monopolar Stimulation: In a monopolar configuration, the current source and sink are provided by a single electrode, but at different times. An initial, depolarizing pulse is applied for the specified pulse width (0-255us), followed by a charge balanced, hyperpolarizing current that lasts until the end of the inter-stimulus interval (ISI), which is set by the simulator (usually 50ms for 20Hz stim). 
 
+The basics of operation are that an action potential is generated under the cathode, and travels along the external membrane to both edges of the cuff. Since the real anode is distant, the current then flows outward away from the nerve, which creates a **virtual annode**, which hyperpolarizes the membrane and prevents action potential flow. However, the action potential is able to conduct in the escape direction due to some configuration of the cuff. Because the current has to travel such a far distance to the annode, the biphasic nature of the pulse is able to draw the current back in through the same electrode very slowly, preventing large current draw through the tissue. 
+
 
 ### Selectivity Considerations
 
