@@ -54,6 +54,8 @@ Within each column are a number of interneurons:
 4. Double Bouquet Cells: Coordinate information between basket cells (both small and large). (axio-dendritic)
 4. Neurogliaform Cells: Regulate Spiny Non-pyramidal cells. 
 
+**Brodmann's Areas** are areas that have distinct cortical structures that are used to identify different brain regions. Of note, regions 1-3 represent the primary somatosensory cortex, 4 is the motor cortex, 17 is the primary visual cortex, and 41-42 are the primary auditory cortex. There are about 51 different areas. 
+
 ## Deeper Structures
 
 ![Deep Brain Structures](https://github.com/Delequesce/ext-memory/blob/master/Images/DeepBrainStructs.png)
