@@ -36,6 +36,24 @@ There are 4 main lobes:
 #### Homunculi 
 The motor cortex is right in front of the central suclus, and the sensory cortext is right behind it. Within each of these regions, there is a somatotopic organization, where information going to and from specific areas of the body is processed. These areas are larger for areas that require more control/greater sensation. In general, the areas for the face and hands are the largest. 
 
+#### Cortical Layers
+There are 6 cortical layers that exists in each **cortical column**.
+1. Molecular Layer: Absence of cell bodies, consists of apical dendrites from pyramidal cells that functions as part of the cortex's internal feedback/feedforward mechanism.
+2. External Granule Cell Layer: Small pyramidal neurons and stellate cells
+3. External Pyramidal Cell Layer: Pyramidal neurons that form local connections and extend their apical connections up through the higher layers (feedback), as well as down into lower layers (feedforward), often of neighboring columns.
+4. Internal Granule Cell Layer: Main target of thalamocortical inputs. 
+5. Internal Pyramidal Cell Layer: Main output layer consisting of large pyramidal neurons with projections up through the top layers and down to subcortical structures like the basal ganglia. They also form feedback connections between cortical columns, with projections up to the supragranular layers. 
+6. Multiform Layer: Mainly forms corticothalamic connections. 
+
+Within each column are a number of interneurons:
+1. Chandelier Cells: Found in the upper layers, has an extensive dendritic tree, forms axio-axonal connections to regulate pyramidal cell output. 
+2. Basket Cells
+   1. Small: Found in the upper layers, these project to pyramidal cell bodies *locally* to regulate information integration (axio-somatic)
+   2. Large: Found in the lower layers, these project to pyramidal cell bodies more broadly to regulate information integration. 
+3. Spiny Non-pyramidal: Form axio-dendritic connections to regulate information input to pyramidal cells. They also form projections to the double bouquet cells. (axio-somatic)
+4. Double Bouquet Cells: Coordinate information between basket cells (both small and large). (axio-dendritic)
+4. Neurogliaform Cells: Regulate Spiny Non-pyramidal cells. 
+
 ## Deeper Structures
 
 ![Deep Brain Structures](https://github.com/Delequesce/ext-memory/blob/master/Images/DeepBrainStructs.png)
