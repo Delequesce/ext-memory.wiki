@@ -74,6 +74,10 @@ There are 4 main lobes:
 3. Temporal Lobe-Semantic, factual knowledge, language, and hearing
 4. Occipital Lobe-Visual Information
 
+
+#### Homunculi 
+The motor cortex is right in front of the central suclus, and the sensory cortext is right behind it. Within each of these regions, there is a somatotopic organization, where information going to and from specific areas of the body is processed. These areas are larger for areas that require more control/greater sensation. In general, the areas for the face and hands are the largest. 
+
 ### Deeper Structures
 
 ![Deep Brain Structures](https://github.com/Delequesce/ext-memory/blob/master/Images/DeepBrainStructs.png)
