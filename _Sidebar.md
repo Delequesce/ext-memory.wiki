@@ -1,6 +1,8 @@
 [[Home|Home]]
 1. [[Biology|Biology]]
    1. [[Central Nervous System|Central Nervous System]]
+      1. [[Brain | Brain]]
+      2. [[Spinal Cord | Spinal Cord]]
    2. [[Peripheral Nervous System| Peripheral Nervous System]]
    3. [[Bioelectric Cells| Bioelectric Cells]]
    4. [[Axonal Modeling| Axonal Modeling]]
