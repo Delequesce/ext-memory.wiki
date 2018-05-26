@@ -24,5 +24,7 @@ Almost all of the pre-ganglionic and post-ganglionic parasympathetic neurons are
 #### Baroreceptor Reflex
 Blood pressure in the carotid sinus is monitored by the cranial nerves and sent to the SN. These neurons then synapse on inhibitory interneurons, which synapse on the descending pathways that act on the arteries and heart through paravertebral sympathetic ganglia. Thus, when blood pressure in the corotid sinus is increased above normal, it increases the activity of the inhibitory interneurons, which then opposes the resting innervation of the heart and vessels through descending pathways. This then dilates blood vessels and slows the heart beat, which lowers blood pressure. 
 
+#### Micturition Reflex
+At rest, sympathetic tone maintains constriction of the sphincter and relaxation of the destrusor muscle. When the bladder is stretched, signals are sent to the sacral spinal cord that then synapse on parasympathetic pathways to contract the bladder and release the sphincter. The bladder stretch signal is also sent through ascending pathways through the pontine micturition center, which communicates with the cortex about whether or not urination is appropriate. Descending pathways then can travel down to increase the signal to either the sympathetic or parasympathetic system for controlling bladder activity. If these higher level systems are damaged, urination upon stretching of the bladder will be involuntary. 
 
 ## Enteric Nervous System
