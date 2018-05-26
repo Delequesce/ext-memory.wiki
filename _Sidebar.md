@@ -6,7 +6,6 @@
    2. [[Peripheral Nervous System| Peripheral Nervous System]]
       1. [[Somatic | Somatic Nervous System]]
       2. [[Autonomic | Autonomic Nervous System]]
-      3. [[Enteric | Enteric Nervous System]]
    3. [[Bioelectric Cells| Bioelectric Cells]]
    4. [[Axonal Modeling| Axonal Modeling]]
 2. [[Circuits|Circuits]]
