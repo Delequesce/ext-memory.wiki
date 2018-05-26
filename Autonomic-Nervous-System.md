@@ -3,8 +3,26 @@ The autonomic nervous system coordinates the activity of the internal organs, an
 2. [Parasympathetic](#parasympathetic-nervous-system)
 3. [Enteric](#enteric-nervous-system)
 
-## Sympathetic Nervous System
+The sympathetic and the parasympathetic often tonically control visceral organs to keep their levels at an elevated resting state for better dynamic range and control. 
 
-## Parasympathetic Nervous System
+### Sympathetic Nervous System
+
+The fight or flight system, it upregulates blood flow to the muscles, lungs, and heart, while downregulating it to the gut. This means that blood vessels dilate in the muscles and constrict in the digestive tract and non-essential areas. This is why average blood pressure goes up in exercise even though the vessels in the muscles dilate. Norepinephrine from sympathetic ganglia causes vasoconstriction through alpha-1 receptors, but this is counter balanced in the muscles by beta-2 activation by epinephrine (from the adrenal gland). 
+
+Unlike in the somatic system, autonomic activity is regulated through **pre-ganglionic neurons** (in the spinal cord and brain stem) that send signals to **ganglion cells**, which then project to the target organs. Sympathetic activity is coordinated through the **sympathetic chain**, which is a long chain of **para-vertebral ganglia** just outside the spinal cord. Information travels out from neurons in the spinal cord bundled with the regular nerve root until the **ramus communicantes**, where these fibers project out from the nerve root and synapse on the sympathetic chain. These then integrate information and synapse either directly on the target organ (heart, lungs) or through **prevertebral ganglia** (liver, digestive system, reproductive organs). Unlike the other organs, the adrenal gland does not receive innervation through ganglia, but directly from the spinal neurons. 
+
+Most post-ganglionic sympathetic neurons are adrenergic, meaning they act through norepinephrine. 
+
+### Parasympathetic Nervous System
+
+In the parasympathetic system, ganglion cells are located just outside the effector organ, instead of in a long chain. For all of the organs besides the digestive and reproductive organs, parasympathetic activity is regulated by cranial nerves, with the Vagus Nerve (Cranial Nerve X) responsible for controlling the remaining organs outside of the face (lungs, heart, pancreas, small intestine). The **solitary nucleus (SN)** is a place in the brainstem that acts as an integrative relay station for functions of the cranial nerve. The pelvic nerve is the only non-cranial nerve in the system, which communicates with the bladder and reproductive systems. 
+
+Almost all of the pre-ganglionic and post-ganglionic parasympathetic neurons are cholinergic, meaning they act through ACh.  
+
+### Reflexes
+
+#### Baroreceptor Reflex
+Blood pressure in the carotid sinus is monitored by the cranial nerves and sent to the SN. These neurons then synapse on inhibitory interneurons, which synapse on the descending pathways that act on the arteries and heart through paravertebral sympathetic ganglia. Thus, when blood pressure in the corotid sinus is increased above normal, it increases the activity of the inhibitory interneurons, which then opposes the resting innervation of the heart and vessels through descending pathways. This then dilates blood vessels and slows the heart beat, which lowers blood pressure. 
+
 
 ## Enteric Nervous System
