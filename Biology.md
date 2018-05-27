@@ -5,6 +5,9 @@ Rostral and caudal refer to the direction the brain and spinal cord. Thus, rostr
 
 Sagittal separates the body into left and right, coronal separates the body into front and back, and horizontal refers to the plane parallel with the ground that cuts the body into top and bottom. 
 
+### Cell Biology
+[[Cell Biology| Cell Biology]]
+
 ## Neurobiology
 
 ### The Bioelectric Cell
