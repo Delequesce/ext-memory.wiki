@@ -1,0 +1,3 @@
+![Skin Layers](https://github.com/Delequesce/ext-memory/blob/Master/Images/Skin.jpg)
+
+During a surgical procedure, the skin has to be bored through, causing disruption of the dermal and fatty tissue layers. Since there are free nerve endings and blood vessels in the lower dermal layer, care must be taken not to overly disrupt the skin, although bleeding will occur. If only very small vessels are ruptured, they will generally clot on their own and regrow. 
