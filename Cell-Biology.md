@@ -1,0 +1,39 @@
+## Cell Membrane
+The cell membrane and that of most organelles are composed of a **phospholipid bilayer**. Phospholipids have a choline-phosphate-glycerol head that is hydrophillic, which is attached to two fatty acid tails that are hydrophobic. The dual nature of this molecule makes it **amphipathic**. Whereas conical phospholipids will form spherical **micelles** in water, the dual-tailed phospholipids arrange to form a bilayer. Lipids can rotate and diffuse laterally, but will not generally flip from top to bottom. Negatively charged amino acids and lipids will always face the cytosol, meaning the inside of the membrane will be more negative than the outside. 
+
+**Lipid rafts** are regions with a high density of **sphingolipids**, cholesterol, and GPI anchored proteins. Due to the more saturated tails of the sphingolipids, these rafts are thicker, and the cholesterol makes them more rigid. 
+
+#### Cholesterol
+Cholesterol is a molecule with a polar head group attached to a rigid, steroid ring structure, attached to a nonpolar tail. It makes up anywhere from 0% to 25% of the cell membrane, and serves to stiffen the cell membrane by nestling in between phospholipids.  
+
+![Cholesterol](https://github.com/Delequesce/ext-memory/blob/master/Images/Cholesterol.png)
+
+Instead of forming bonds with water, insoluble lipids will be surrounded by a hydrous shell. These are denoted **annular lipids**. 
+
+### Membrane Proteins
+
+Membrane proteins can take on a variety of forms, with the most common being alpha-helical transmembrane proteins. These protein must have their amino acids arranged such that non-polar amino acids are on the inside and polar amino acids are on the outside. 
+
+#### Solublizing Membrane Proteins
+Detergents such as Triton X-100 can be added to a membrane containing sample to break up the membrane and form water soluble lipid-protein-detergent complexes. They also help to seal up the loose ends of the membrane by arranging themselves around the edges. These detergent molecules are also phospholipids, and thus when enough of them are added, they begin to form micelles. 
+
+Upon removing the protein from the bilayer and having access to newly formed lipid-detergent micelles, an artificial cell can be constructed with a working protein inorporated into it once the detergent is removed. This allows for isolated study of a protein in a somewhat natural environment. 
+
+#### Lateral Diffusion
+Proteins will laterally diffuse through the membrane to create a more even concentration. There are several techniques to study the rate at which this occurs:
+1. Fluorescence Recovery After Photobleaching (FRAP): Antibodies against a specific membrane protein are labelled with a fluorescent molecule and a laser beam bleaches a specific patch of membrane. The fluorescence intensity in this region is then monitored over a period of time to determine the recovery rate. 
+2. Fluorescence Loss In Photobleaching (FLIP): Same basic technique as above, only here, the measurement area is adjacent to the bleached area, and the rate of fluorescence loss is measured as proteins migrate to fill the gap. 
+
+Proteins will not diffuse across tight junctions, which helps maintain apical vs basolateral protein concentrations. Lateral mobility can also be restricted if the proteins form complexes with internal molecules (second messenger systems) or external molecules, cells, or the ECM. 
+
+### Membrane Transport
+Diffusion of molecules across the membrane can either be done actively, passively, or transporter-assisted passively. The rate of transport for simple diffusion increases linearly with concentration, but forms a logarithmic curve for transported-mediated (M-M kinetics). 
+
+Transport can either be **uniport** (one molecule travels in one direction), **symport** (molecules move in same direction), or **antiport** (molecules move in opposite directions). An example of this is in glucose movement across intestinal cells, where intestinal sodium travels down its concentration gradient into the endothelial cell, causing symport transfer of glucose. Glucose then diffuses down its concentration gradient across the basolateral membrane in uniport transfer. Lastly, antiport sodium potassium exchangers help restore the electrochemical gradient by exchanging three sodium ions for two potassium ions in an active process. 
+
+#### Ion Channels
+Ion channels will often have a **selectivity filter**, where the proteins that make up the channel will have highly polarized regions that attract the ion of interest while repelling oppositely charged ions. This idea can be extended to channels that have polar heads or water molecules arranged such that the ion must have the right electron shell radius in order to correctly bond with all of the projections of the channel. This is how channels can differentiate between potassium and sodium, for example. This is also how ion pores can constrict or dilate to allow ions to flow or not. 
+
+#### Recording Techniques
+
+**Patch clamp** recording is when a small amount of suction is applied to a section of membrane to isolate a small number (or even a single) ion channel. This suction forms a tight seal, which allows dissociation of the channel from the rest of the membrane. This channel can then be inserted into an artificial membrane for closer examination. 
