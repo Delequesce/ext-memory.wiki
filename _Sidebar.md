@@ -6,7 +6,7 @@
    2. [[Peripheral Nervous System| Peripheral Nervous System]]
       1. [[Somatic | Somatic Nervous System]]
       2. [[Autonomic | Autonomic Nervous System]]
-   3. [[Cardiac Physiology|[Cardiac Physiology]]
+   3. [[Cardiac Physiology|Cardiac Physiology]]
    4. [[Bioelectric Cells| Bioelectric Cells]]
    5. [[Axonal Modeling| Axonal Modeling]]
 2. [[Circuits|Circuits]]
