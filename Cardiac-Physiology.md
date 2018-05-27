@@ -13,3 +13,21 @@ When the action potential travels down the T-tubule, it triggers the opening of 
 
 ![Ryanodine Receptors](https://github.com/Delequesce/ext-memory/blob/Master/Images/Ryanodine.png)
 
+### Heart Structure
+![Heart Chambers](https://github.com/Delequesce/ext-memory/blob/Master/Images/HeartChambers.png)
+
+Deoxygenated blood flowing from the extremities comes into the right atrium through the **superior and inferior vena cava**. Blood then flows between the right atrium and the ventricle through the **tricuspid valve**. From here, blood travels to the lungs through the pulmonary artery, first passing through the **pulmonary valve**. After being reoxygenated by the lungs, it returns to the heart via the **pumonary vein**, which empties blood into the left atrium. Blood then flows to the left ventricle through the **mitral valve** before passing through the aortic valve to move through the aorta and be distributed to the rest of the body. 
+
+#### Valves
+The heart valves operate through **papillary muscle**, which contracts simultaneously with the chamber where the blood is stored. This will then cause a rapid closing of the valve, which prevents backflow. When contraction is over, the papillary muscle relaxes and blood can flow normally.   
+
+### Layers
+Cardiac muscle, also known as the **myocardium** is surrounded by a thick fibrous layer called the **pericardium**, which protects the heart. On the other side sits the **endocardium**.
+
+At the outer layer, muscle fibers are oriented in a left-handed helical shape. In the interior, muscle fibers are oriented circumferentially, and in the inner layer, muscle fibers are oriented in a right-handed helix. This gives the heart a property called **ventricular torsion**, where the apical and basal membranes will rotate in opposite directions during contraction. This somehow adds to the efficiency of contraction. 
+
+### Blood Supply
+The heart has its own blood supply in the coronary arteries, of which there are 3 major ones:
+1. Right Coronary Artery (RCA)-supplies the right ventricle
+2. Left Anterior Descending Artery (LAD)-supplies the left ventricle (anterior)
+3. Circumflex-supplies the left ventricle (posterior)
