@@ -42,12 +42,32 @@ When this blood supply is blocked in some way, cardiac myocytes will stop contra
 
 When the ventricles contract, the pressure inside rapidly increases (**isovolumic contraction**), closing the mitral and tricuspid valves. This marks the beginning of **systole**. At a certain ventricle pressure, the pulmonary and aortic valves open, which allows for ventricular blood volume to rapidly decrease and aortic pressure to rise. As the ventricle is rapidly emptied, the pressure begins to drop, which closes the aortic valve. There is then a period of **isovoumetric relaxation**, which ends with the opening of the mitral and tricuspid valves, marking the beginning of **diastole**. There is then a period of steady filling of the ventricles before the cycle repeats at the next contraction. The opening and closing of the valves during the contraction and relaxation phases are what produce the characteristic heartbeat (two quick beats followed by a quiet interval during ventricular filling).
 
+The pressure and volume changes in the ventricles can also be displayed in a **PV Loop**, shown below:
+
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/PVLoop.png" alt="PV Loop" width = "400"/>
+
+The slope of the lines for filling and emptying (**EDPVR and ESPVR**) demonstrate the stiffness of the cardiac tissue, with highly compliant tissue able to expand and contract without large changes in pressure. 
+
 #### Important Parameters
 * Stroke Volume: **SV  = LVEDV-LVESV**
-  * The amount of blood ejected during a single contraction, the left ventricle end diastolic volume minus the left ventricle end systolic volume.
+  * The amount of blood ejected during a single contraction, the left ventricle end diastolic volume (**preload**) minus the left ventricle end systolic volume.
 * Ejection Fraction: **EF = SV/LVEDV**
-  * Percentage of blood ejected by the left ventricle, which is the stroke volume divided by the left ventricle end diastolic volume. It indicates the extent of fiber shortening and is normally above 50%. 
-* 
+  * Percentage of blood ejected by the left ventricle, which is the stroke volume divided by the left ventricle end diastolic volume. It indicates the extent of fiber shortening and is normally above 55%. 
+* Cardiac Output: **CO = SV * Heart Rate**
+  * Total volume output per unit time
+* Preload: The amount of blood in the ventricle right before contraction (LVEDV). It also identifies the level of cardiac myocyte tension before contraction. It can also be determined by the venous return. 
+  * An increased preload will increase the stroke volume (**Frank Starling Law**). This is a result of the increased stretch of the muscle causing the sarcomeres to shift towards a more optimum length, which allows for greater force generation upon contraction. 
+  * Increasing preload will expand the PV loop to the right, as the stroke volume is now larger. 
+* Afterload: This is the load against which the heart contracts, which can be represented as either the arterial pressure or the total resistance of the circulatory system. 
+  * It is often measured as ventricular **wall stress**, **Wall Stress = Pressure x Radius / 2 x Wall Thickness**. Cardiac hypertrophy is sometimes employed to reduce wall stress by increasing wall thickness. 
+  * An increase in this is commonly caused by hypertension, which decreases shortening velocity in the same way the force-velocity curve for skeletal muscle would suggest. 
+  * This will expand the PV loop up and contract it to the right, as the maximum pressure must be higher but the decreased shortening velocity will decrease stroke volume. 
+* Ionotropy: Cardiac Contractility. 
+  * 
+
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/PreloadPV.png" alt="Preload PV Loop" width = "400"/>
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/AfterloadPV.png" alt="Afterload PV Loop" width = "400"/>
+
 
 ### Electrophysiology
 
