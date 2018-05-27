@@ -19,8 +19,10 @@ While the cross sectional area and velocities of blood are different for the dif
 
 Blood flow through a vessel is equal to the pressure gradient divided by the vascular resistance. However, since there is no way to measure vascular resistance directly, blood flow and pressure measurements are used to calculate this, recorded in terms of **Peripheral Resistance Units (PRUs)**, which is equal to 1mmHg/ml/sec. This is because cardiac output is around 100mL/sec (6L/min), and the total pressure gradient is about 100mmHg. The normal range runs from 0.2 to 4 PRUs for contracting and dilating vessels. 
 
+As right atrial pressure increases, venous return will decrease, while cardiac output will increase due to the Frank-Starling mechanism. Since venous return and cardiac output must be equal, these parameters follow an inverse relationship. The pressure at which these two are equal is called the **equilibrium point**. 
+
 #### Poiseuille's Law
-Poiseuille's Law describes a blood flow profile for laminar flow, with blood close to the walls of the vessel flowing more slowly due to increased resistance and adherence to the wall. From this, total blood flow can be related to the vessel diameter by the following law: $F = \frac{\pi \Delta P r_0^4}{8\eta l}$, where $\eta$ is the viscosity of the blood.  
+Poiseuille's Law describes a blood flow profile for incompressible laminar flow, with blood close to the walls of the vessel flowing more slowly due to increased resistance and adherence to the wall. From this, total blood flow can be related to the vessel diameter by the following law: $F = \frac{\pi \Delta P r_0^4}{8\eta l}$, where $\eta$ is the viscosity of the blood.  
 
 <img src="https://github.com/Delequesce/ext-memory/blob/master/Images/PoiseuilleBlood.png" alt="Poiseuilles Law" width = "500"/>
 
