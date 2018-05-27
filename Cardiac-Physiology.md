@@ -1,4 +1,4 @@
-![Full Circulatory System](https://github.com/Delequesce/ext-memory/blob/master/Images/BloodSystem.png)
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/BloodSystem.png" alt="Full Circulatory System" width = "800"/>
 
 Exchange of oxygen, glucose, and other metabolites occurs at the capillary level. 
 
@@ -13,10 +13,10 @@ When the action potential travels down the T-tubule, it triggers the opening of 
 1. Calcium ATPase on the surface of the SR allows for active calcium reuptake. The activity of this channel is mediated by **phospholambin**. Stored calcium remains bound to **calsequestrin** until it is to be released again. 
 2. The **sodium-calcium exchanger** on the cell membrane exchanges 1 calcium for three sodium, which helps remove the calcium that came in through the L-type calcium channels. However, due to the charge imbalance, this does act to partially depolarize the membrane, which could potentially trigger a new action potential, or at least make it easier for incoming action potentials to trigger. 
 
-![Ryanodine Receptors](https://github.com/Delequesce/ext-memory/blob/master/Images/Ryanodine.png)
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/Ryanodine.png" alt="Ryanodine Receptors" width = "800"/>
 
 ### Chambers
-![Heart Chambers](https://github.com/Delequesce/ext-memory/blob/Master/Images/HeartChambers.png)
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/HeartChambers.png" alt="Heart Chambers" width = "400"/>
 
 Deoxygenated blood flowing from the extremities comes into the right atrium through the **superior and inferior vena cava**. Blood then flows between the right atrium and the ventricle through the **tricuspid valve**. From here, blood travels to the lungs through the pulmonary artery, first passing through the **pulmonary valve**. After being reoxygenated by the lungs, it returns to the heart via the **pumonary vein**, which empties blood into the left atrium. Blood then flows to the left ventricle through the **mitral valve** before passing through the aortic valve to move through the aorta and be distributed to the rest of the body. 
 
@@ -37,6 +37,21 @@ The heart has its own blood supply in the coronary arteries, of which there are 
 When this blood supply is blocked in some way, cardiac myocytes will stop contracting, which is the cause of heart attacks. 
 
 ## Cardiac Cycle
-When the ventricles contract, this marks the beginning of **systole**, which closes the mitral and tricuspid valves and opens the pulmonary and aortic valves due to the pressure increase in the ventricles. As the muscles relax and the pressure in the ventricles drops lower than that of the atria, the previously open valves close, and the mitral and tricuspid valves open to allow ventricular filling. This marks the beginning of **diastole**. 
 
 ![Cardiac Cycle](https://github.com/Delequesce/ext-memory/blob/master/Images/CardiacCycle.png)
+
+When the ventricles contract, the pressure inside rapidly increases (**isovolumic contraction**), closing the mitral and tricuspid valves. This marks the beginning of **systole**. At a certain ventricle pressure, the pulmonary and aortic valves open, which allows for ventricular blood volume to rapidly decrease and aortic pressure to rise. As the ventricle is rapidly emptied, the pressure begins to drop, which closes the aortic valve. There is then a period of **isovoumetric relaxation**, which ends with the opening of the mitral and tricuspid valves, marking the beginning of **diastole**. There is then a period of steady filling of the ventricles before the cycle repeats at the next contraction. The opening and closing of the valves during the contraction and relaxation phases are what produce the characteristic heartbeat (two quick beats followed by a quiet interval during ventricular filling).
+
+#### Important Parameters
+* Stroke Volume: **SV  = LVEDV-LVESV**
+  * The amount of blood ejected during a single contraction, the left ventricle end diastolic volume minus the left ventricle end systolic volume.
+* Ejection Fraction: **EF = SV/LVEDV**
+  * Percentage of blood ejected by the left ventricle, which is the stroke volume divided by the left ventricle end diastolic volume. It indicates the extent of fiber shortening and is normally above 50%. 
+* 
+
+### Electrophysiology
+
+There are three main components of an EKG signal:
+* P-wave: Marks the beginning of atrial contraction, where more blood is squeezed into the ventricle.
+* QRS Complex: Leads ventricular contraction.
+* T-wave: Marks 
