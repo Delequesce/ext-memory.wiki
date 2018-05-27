@@ -37,3 +37,8 @@ Ion channels will often have a **selectivity filter**, where the proteins that m
 #### Recording Techniques
 
 **Patch clamp** recording is when a small amount of suction is applied to a section of membrane to isolate a small number (or even a single) ion channel. This suction forms a tight seal, which allows dissociation of the channel from the rest of the membrane. This channel can then be inserted into an artificial membrane for closer examination. 
+
+## Junctions and Connections
+
+#### Gap Junctions
+Gap junctions are formed through a cylindrical arrangement of 12 **connexin** monomers (6 per side) to make a **connexon**, and can dilate or constrict to open or close. They generally remain open however, which allows free flow of ions and other molecules between neighboring cells. They are found throughout cardiac myocytes. 
