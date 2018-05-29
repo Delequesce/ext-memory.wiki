@@ -197,5 +197,6 @@ Cardiac muscle can increase its contractility through increases in intracellular
 
 ### Summary
 <img src="https://github.com/Delequesce/ext-memory/blob/master/Images/CardiacSummaryGraph.png" alt="Cardiac Summary Graph" width = "500"/>
+
 The above graph shows how changes in blood volume and inotropy can independently regulate cardiac function. As blood volume increases, the venous return will increase for a given atrial pressure. As atrial pressure goes up, naturally the pressure gradient across the system is reduced, and so venous return drops. Cardiac output increases with increasing end diastolic volume, as there is more blood to pump and force output is enhanced via the Frank-Starling Mechanism. Additionally, as inotropy increases, the cardiac output is greater for a given pressure, as the atrium can expand more without producing huge pressure changes. At steady-state, cardiac output and venous return are equal. However, increases in vascular resistance will shift both curves (and thus the working point of the heart) downwards. 
 
