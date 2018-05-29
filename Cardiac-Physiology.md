@@ -26,6 +26,14 @@ Poiseuille's Law describes a blood flow profile for incompressible laminar flow,
 
 <img src="https://github.com/Delequesce/ext-memory/blob/master/Images/PoiseuilleBlood.png" alt="Poiseuilles Law" width = "500"/>
 
+#### Blood Flow Regulation
+Based on Poiseuille's Law, the major way in which the body regulates blood flow to the various tissues is through changes in vessel diameter, which increases vessel resistance. If the vessel resistance is increased, then blood will be shunted away from that vessel. These changes in smooth muscle contraction are accomplished by autonomic regulation. When there is a decrease in arterial oxygen concentration in a specific vessel, that vessel will dilate to allow increased blood flow and oxygen perfusion to compensate. Metabolic byproducts of working cells can act as vasoconstrictors or vasodilators. 
+* Adenosine: Formed from AMP, which is derived from ATP hydrolysis, vasodilates. 
+* Lactate: Vasodilator, majorly through pH effect. 
+* Inorganic phosphate: Released through ATP hydrolysis, vasodilates. 
+* Potassium: Repeated action potentials will cause an accumulation of extracellular potassium. 
+* C02: Causes vasodilation by rapidly diffusing from parenchymal cells, where it is produced through oxidative metabolism. 
+* Hydrogen ions: Increase due to anaerobic metabolism, which dilates blood vessels. 
 
 ## Heart Structure
 
@@ -164,4 +172,7 @@ There are 3 main ways to affect cardiac output:
 ### Autonomic Regulation
 Sympathetic and parasympathetic activity regulates heart rate by increasing or decreasing the rate of spontaneous depolarization (phase 4) of pacemaker action potentials. It does this through a [GPCRs](./Cell-Biology/#g-protein-coupled-receptors) mechanism wherein PKA activation triggers the opening of persistent sodium and T-type calcium channels (sympathetic). Parasympathetic activity is also regulated by a GPCR pathway, in which two g-proteins are activated, one having an excitatory effect on potassium channels and another having an inhibitory effect on T-type calcium channels. 
 
+#### Inotropy Changes
 During exercise, both heart rate and arterial pressure increase. This will decrease the time for blood ejection and diastolic filling (lower EDV and preload). The afterload will also increase due to the arterial pressure increase. Inotropy increases during exercise can offset this by allowing for greater contractile force to overcome the increased afterload and quickly eject more blood, lowering ESV to maintain/increase stroke volume. 
+
+Cardiac muscle can increase its contractility through increases in intracellular calcium, with force increasing with calcium concentration in a logistic fashion. The sensitivity of troponin to calcium can also be increased to achieve the same result. These changes are accomplished through sympathetic regulation involving PKA activation of L-type calcium channels and the ryanodine receptor (increased calcium influx), phospholambin (fast calcium reuptake), and troponin (fast calcium dissociation and increased sensitivity). This allows for both faster contraction and faster relaxation (**Lusitropy**). 
