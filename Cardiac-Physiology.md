@@ -106,9 +106,24 @@ The slope of the lines for filling and emptying (**EDPVR and ESPVR**) demonstrat
 ### Electrophysiology
 
 There are three main components of an EKG signal:
-* P-wave: Marks the beginning of atrial contraction, where more blood is squeezed into the ventricle.
-* QRS Complex: Atrial diastole and ventricular excitation.
-* T-wave: Marks the beginning of ventricular systole. 
+* P-wave: Atrial depolarization. 
+* QRS Complex: Ventricular depolarization, occurs after a period of time where the signal travels through the bundle of His.
+* T-wave: Ventricular repolarization. 
+
+EKG signals are measured along a section of muscle (relatively speaking), where a depolarization under one recording electrode will create a positive differential signal. In the case of a cardiac action potential, the QRS-complex is the result of rapid depolarization in one section of the heart that rapidly spreads to the next section, leading to a signal that spikes upwards and rapidly spikes to the other direction as the second section depolarizes. After the QRS-complex, there is a relatively flat period in the EKG signal due to the very gradual, repolarization of both recording sections. The T-wave is a result of the more rapid depolarization of the ventricular fibers than the atrial fibers, producing a reverse moving hyperpolarization wave that generates a positive differential voltage. There is also an atrial T-wave that occurs due to the repolarization of the atria, but this moves in the standard direction from SA to AV node, and thus produces a negative recording. This T-wave occurs almost simultaneously with the QRS-complex though, so it is mostly obscured. 
+
+If the PR interval is too long, this indicates an AV conduction block. 
+
+#### Setup
+By convention, the right arm serves as the negative node and the left leg serves as the positive node. Lead I runs from RA to LA, Lead II runs from RA to LL, and Lead III runs from LA to LL. Thus, Lead I + Lead III = Lead II.  For a normal QRS-complex, lead II produces the largest vector, as the mean vector is about 59 degrees. Augmented leads are also used at different angles (to form a six-lead system) to allow measurement along every axis spaced 30 degrees apart. By looking at which lead has the largest magnitude signal (either positive or negative), one can determine in what direction the depolarization wave is spreading. 
+
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/EKGLeadAngles.png" alt="EKG Lead Angles" width = "800"/>
+
+When depolarization spreads down the heart, it creates an electric field that can be picked up by electrodes placed across the body. The **instantaneous mean vector** describes the average direction of current flow. Depolarization spreads from endocardium to epicardium. 
+
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/EKGRecording.png" alt="EKG Recording" width = "800"/>
+
+If cardiac hypertrophy occurs, the mean vector will shift towards the effected ventricle because it will produce slower but stronger depolarizations that create larger fields. The normal ventricle will depolarize much quicker than the abnormal one, producing a stronger vector (**left or right axis deviation**). 
 
 #### Cardiac Action Potential
 <img src="https://github.com/Delequesce/ext-memory/blob/master/Images/CardiacAP.png" alt="Cardiac Action Potential" width = "800"/>
