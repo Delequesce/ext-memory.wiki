@@ -38,7 +38,27 @@ Ion channels will often have a **selectivity filter**, where the proteins that m
 
 **Patch clamp** recording is when a small amount of suction is applied to a section of membrane to isolate a small number (or even a single) ion channel. This suction forms a tight seal, which allows dissociation of the channel from the rest of the membrane. This channel can then be inserted into an artificial membrane for closer examination. 
 
-## Junctions and Connections
+## Channels 
+
+
+#### Ligand-Gated
+Ionotropic
+
+#### G-Protein Coupled Receptors
+The general format is that a GPCR has an alpha subunit directly attached, which is in turn attached to beta and gamma subunits bound to the cell membrane's internal surface. At rest, GDP is bound to the alpha subunit, but activation of the GPCR allows for conversion to GTP, which allows dissociation of the alpha subunit for further signalling, although it still remains bound to the membrane. GPCRs are inherently **metabotropic**. 
+
+There are two major GPCR pathways: 
+   1. cAMP Pathway: The activated alpha subunit activates **andenylyl cyclase**, which converts ATP into cAMP. cAMP is a **second messenger** that can regulate activity such as sympathetic output. 
+   2. Phosphotidylinositol: When the receptor is activated by a specific molecule, a conformational change occurs, allowing the GPCR to act as a guanine nucleotide exchange factor and convert the GDP to GTP on the nearby G-protein. This then allows the alpha subunit to activate PLC, which converts membrane-bound **PIP<sub>2</sub>** to **IP<sub>3</sub>** and **Diaglycerol**. The Diaglycerol partially activates **Protein  Kinase C (PKC)**, and IP<sub>3</sub> triggers the release of calcium from the smooth ER, which fully activates PKC. This PKC can then go on to perform myriad tasks (e.g. opening TRPV1 channels in BK signalling). 
+
+![PLC Signalling](https://github.com/Delequesce/ext-memory/blob/master/Images/PLCSignalling.jpg)   
 
 #### Gap Junctions
 Gap junctions are formed through a cylindrical arrangement of 12 **connexin** monomers (6 per side) to make a **connexon**, and can dilate or constrict to open or close. They generally remain open however, which allows free flow of ions and other molecules between neighboring cells. They are found throughout cardiac myocytes. 
+
+#### Regulation
+
+Antagonist molecules may impede normal channel function either through **competitive** or **non-competitive** binding.
+* Competitive: Antagonist binds to same site as agonist, blocking binding and normal function.
+* Non-competitive: Antagosist binds to an alternate site and regulates through **allosteric regulation**. Non-competitive antagonists can also technically bind to the active site, but act to reduce the maximum response of the channel rather than just inhibit it (meaning no amount of agonist can counter the effect of a non-competitive antagonist). 
+
