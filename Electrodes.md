@@ -1,0 +1,6 @@
+## Amperometric Transducers
+
+#### Polarizable and Non-Polarizable 
+Ideally polarizable electrodes are those that have infinite faradaic impedance, and thus transfer charge entirely through capacitive charging. These are good for cathodic stimulation of tissue due to their low formation of potentially dangerous redox products and corrosion. An example of this type of an electrode would be a simple metal with a very low concentration of ions in solution around it (Pt). Electron transfer will be minimal, as there are no platinum ions that can be reduced and deposited on the surface. 
+
+Ideally non-polarizable electrodes are those that have zero faradaic impedance, meaning that all of the charge transfer happens through redox reactions at the surface. This is good for a reference electrode that can maintain its equilibrium potential well in the face of small perturbations. An example of this is the Ag/AgCl electrode. At a constant concentration of chloride ions in solution, the potential of the electrode will remain stable. Silver will be oxidized to allow for AgCl formation at a rate determined by the balance of the concentration gradient of chloride ions and the M-M rate kinetics of the ions and silver chloride. At equilibrium, there will be no net current, with electrons being passed back and forth between the silver and the silver chloride. 
