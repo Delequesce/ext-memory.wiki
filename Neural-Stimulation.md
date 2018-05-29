@@ -29,7 +29,7 @@ In the diagram above, the the reference electrode can be modeled as a purely res
 #### Pulse Shape
 A biphasic pulse is used in order to minimize the net charge injection and to quickly reverse the negative voltage at the electrode surface, which can cause tissue damage due to electron transfer. However, since not all of the charge went towards charging the double layer capacitance and some went into irreversible faradaic reactions, a pulse that is perfectly charge matched will result in a swing to a positive voltage (anode), which will increase corrosion of the electrode. (This is kind of confusing, but basically, when a voltage is set up, electrons flow from the anode to the cathode, effectively oxidizing the anode metal. This then allows formation of oxides or salts on the surface of the electrode, which is what corrosion is. At the cathode, the gain of electrons does not effect the already stable metal deposited on the surface, and instead these electrons build up on the surface to attract the cations in hydrate shells described before). Too large of a counter pulse can also arrest the action potential by hyperpolarizing the membrane. Thus, a delayed or even more spread out (what we use) anodic phase is used. While this limits corrosion and increases effectiveness, it does have the potential to increase tissue damage if the metals chosen form dangerous biproducts.   
 
-<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/PulseTypesChart.png" alt = "Pulse Types Chart" width = "500">
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/PulseTypesChart.png" alt = "Pulse Types Chart" width = "700">
 
 ### Selectivity Considerations
 
