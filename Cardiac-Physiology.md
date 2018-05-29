@@ -163,3 +163,5 @@ There are 3 main ways to affect cardiac output:
 
 ### Autonomic Regulation
 Sympathetic and parasympathetic activity regulates heart rate by increasing or decreasing the rate of spontaneous depolarization (phase 4) of pacemaker action potentials. 
+
+[GPCRs](./Cell-Biology/#g-protein-coupled-receptors)
