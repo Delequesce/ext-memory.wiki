@@ -62,3 +62,24 @@ Antagonist molecules may impede normal channel function either through **competi
 * Competitive: Antagonist binds to same site as agonist, blocking binding and normal function.
 * Non-competitive: Antagosist binds to an alternate site and regulates through **allosteric regulation**. Non-competitive antagonists can also technically bind to the active site, but act to reduce the maximum response of the channel rather than just inhibit it (meaning no amount of agonist can counter the effect of a non-competitive antagonist). 
 
+## Cytoskeleton
+
+### Actin
+Actin exists in either a monomeric globular form (G-Actin) or a filamentous form (F-actin). F-actin is composed of these G-actin subunits in a helical shape. The arrangement of subunits gives it a plus and minus end, which determines how it binds (like to myosin heads for example). Actin monomers add to form an initial nucleus, with additional monomers adding to both ends to form a long strand. The elongation of these strands are limited by the nucleation process. Association and dissociation follows normal rate kinetics, with the free concentration of nearby actin monomers determining the on rate. At the **critical concentration**, the on rate equals the off rate and actin length is dynamically stable. Growth normally occurs more at the (+) end than the (-) due to the presence of a **capping protein** on the (-) end. At lower concentration, subunits will add to the positive end and leave the negative end, resulting in **treadmilling**. 
+
+**Profilin** and **Thymosin** are important molecules involved in actin filament assembly. At rest, most G-actin is bound to thymosin (preventing activity), and profilin is bound to $PIP_2$ on the cell membrane. An extracellular signal will release profilin, which displaces thymosin and ferries G-actin to add to (+) end of F-actin. Profilin then dissociates binds newly released GDP G-actin to phosphorylate it and transfer it to actin. 
+
+**Arp 2/3** is a dimeric protein that mimics the positive end of an actin filament, allowing new actin filaments to grow from it (unidirectional), thereby bypassing the nucleation step. Arp 2/3 can bind to other actin filaments to create branching structures. 
+
+#### Fun Facts
+* Phalloidin is a toxin from the Death Cap Mushroom that stabilizes actin polymers in their filament state, which is deadly after a few days.  
+* Actin forms the basis of nerve growth cone **filopodia** that branch out to reattach growing nerves to other cells. 
+
+### Myosin
+Myosin is a motor protein that consists of a heavy chain (ATP binding) and a light chain (calcium binding, regulatory). The most common form of myosin in skeletal muscle is myosin II. This form consists of two myosin molecules wrapped around each other to form a two-headed thick filament. Many of these thick filaments can then wrap around one another to form long, double ended fibers with many heads. 
+
+#### Fun Facts
+* Myosin also forms the cleavage furrow of dividing cells.
+
+### Integrins
+Transmembrane proteins with an alpha and beta subunit. They have short cytoplasmic tails that bind to the cytoskeleton (focal adhesion, hemidesmosome) and long external portions that attach to the ECM.  
