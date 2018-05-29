@@ -47,8 +47,11 @@ Act on beta receptors (and partially on inhibitory alpha receptors) to trigger t
 * Nitric Oxide: Actually works through a cGMP pathway, which helps to sequester calcium for muscle relaxation. It is made in the endothelial cells and diffuses in to the muscle cells. 
 * Epinephrine
 
-#### Blood Pressure
-The **Mean Arterial Pressure (MAP)** is equal to the cardiac output times the systemic vascular resistance, plus the venous pressure. This comes directly from ohm's law. Since the central venous pressure is close to 0, it is often ignored. [Arterial baroreceptors](./Peripheral-Nervous-System#reflexes) are responsible for regulating this pressure. 
+#### Blood Pressure Regulation
+The **Mean Arterial Pressure (MAP)** is equal to the cardiac output times the systemic vascular resistance, plus the venous pressure. This comes directly from ohm's law. Since the central venous pressure is close to 0, it is often ignored. [Arterial baroreceptors](./Autonomic-Nervous-System#reflexes) are responsible for regulating this pressure. It forms a **pressure buffer system**, which maintains blood pressure within a very narrow range ($\pm 30mmHg$). There are also chemoreceptors around the aortic arch that sense oxygen and carbon dioxide concentrations. However, it only becomes a prominent control mechanism at very low blood pressures. 
+
+##### Bainbridge Reflex
+An increase in blood volume will stretch atrial receptors that act to increase heart rate and thus cardiac output. Increased blood volume will also increase [ANP](./Renal-Physiology#Regulation) to increase urine volume. 
 
 ## Heart Structure
 
