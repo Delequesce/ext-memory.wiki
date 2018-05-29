@@ -117,7 +117,7 @@ If the PR interval is too long, this indicates an AV conduction block.
 #### Setup
 By convention, the right arm serves as the negative node and the left leg serves as the positive node. Lead I runs from RA to LA, Lead II runs from RA to LL, and Lead III runs from LA to LL. Thus, Lead I + Lead III = Lead II.  For a normal QRS-complex, lead II produces the largest vector, as the mean vector is about 59 degrees. Augmented leads are also used at different angles (to form a six-lead system) to allow measurement along every axis spaced 30 degrees apart. By looking at which lead has the largest magnitude signal (either positive or negative), one can determine in what direction the depolarization wave is spreading. 
 
-<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/EKGLeadAngles.png" alt="EKG Lead Angles" width = "800"/>
+<img src="https://github.com/Delequesce/ext-memory/blob/master/Images/EKGLeadAngles.png" alt="EKG Lead Angles" width = "500"/>
 
 When depolarization spreads down the heart, it creates an electric field that can be picked up by electrodes placed across the body. The **instantaneous mean vector** describes the average direction of current flow. Depolarization spreads from endocardium to epicardium. 
 
