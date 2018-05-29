@@ -11,13 +11,13 @@ The fight or flight system, it upregulates blood flow to the muscles, lungs, and
 
 Unlike in the somatic system, autonomic activity is regulated through **pre-ganglionic neurons** (in the spinal cord and brain stem) that send signals to **ganglion cells**, which then project to the target organs. Sympathetic activity is coordinated through the **sympathetic chain**, which is a long chain of **para-vertebral ganglia** just outside the spinal cord. Information travels out from neurons in the spinal cord bundled with the regular nerve root until the **ramus communicantes**, where these fibers project out from the nerve root and synapse on the sympathetic chain. These then integrate information and synapse either directly on the target organ (heart, lungs) or through **prevertebral ganglia** (liver, digestive system, reproductive organs). Unlike the other organs, the adrenal gland does not receive innervation through ganglia, but directly from the spinal neurons. 
 
-Most post-ganglionic sympathetic neurons are adrenergic, meaning they act through norepinephrine. 
+Most post-ganglionic sympathetic neurons are adrenergic (GPCR), meaning they act through norepinephrine. 
 
 ### Parasympathetic Nervous System
 
 In the parasympathetic system, ganglion cells are located just outside the effector organ, instead of in a long chain. For all of the organs besides the digestive and reproductive organs, parasympathetic activity is regulated by cranial nerves, with the Vagus Nerve (Cranial Nerve X) responsible for controlling the remaining organs outside of the face (lungs, heart, pancreas, small intestine). The **solitary nucleus (SN)** is a place in the brainstem that acts as an integrative relay station for functions of the cranial nerve. The pelvic nerve is the only non-cranial nerve in the system, which communicates with the bladder and reproductive systems. 
 
-Almost all of the pre-ganglionic and post-ganglionic parasympathetic neurons are cholinergic, meaning they act through ACh.  
+Almost all of the pre-ganglionic and post-ganglionic parasympathetic neurons are cholinergic, meaning they act through ACh (GPCR).  
 
 ### Reflexes
 
