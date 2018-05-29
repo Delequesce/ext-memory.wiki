@@ -160,3 +160,6 @@ There are 3 main ways to affect cardiac output:
 3. Gene Expression
    * Altered myocardial protein synthesis
    * Days to weeks
+
+### Autonomic Regulation
+Sympathetic and parasympathetic activity regulates heart rate by increasing or decreasing the rate of spontaneous depolarization (phase 4) of pacemaker action potentials. 
