@@ -162,6 +162,6 @@ There are 3 main ways to affect cardiac output:
    * Days to weeks
 
 ### Autonomic Regulation
-Sympathetic and parasympathetic activity regulates heart rate by increasing or decreasing the rate of spontaneous depolarization (phase 4) of pacemaker action potentials. 
+Sympathetic and parasympathetic activity regulates heart rate by increasing or decreasing the rate of spontaneous depolarization (phase 4) of pacemaker action potentials. It does this through a [GPCRs](./Cell-Biology/#g-protein-coupled-receptors) mechanism wherein PKA activation triggers the opening of persistent sodium and T-type calcium channels (sympathetic). Parasympathetic activity is also regulated by a GPCR pathway, in which two g-proteins are activated, one having an excitatory effect on potassium channels and another having an inhibitory effect on T-type calcium channels. 
 
-[GPCRs](./Cell-Biology/#g-protein-coupled-receptors)
+During exercise, both heart rate and arterial pressure increase. This will decrease the time for blood ejection and diastolic filling (lower EDV and preload). The afterload will also increase due to the arterial pressure increase. Inotropy increases during exercise can offset this by allowing for greater contractile force to overcome the increased afterload and quickly eject more blood, lowering ESV to maintain/increase stroke volume. 
