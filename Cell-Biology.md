@@ -48,7 +48,7 @@ Ionotropic
 The general format is that a GPCR has an alpha subunit directly attached, which is in turn attached to beta and gamma subunits bound to the cell membrane's internal surface. At rest, GDP is bound to the alpha subunit, but activation of the GPCR allows for conversion to GTP, which allows dissociation of the alpha subunit for further signalling, although it still remains bound to the membrane. GPCRs are inherently **metabotropic**. 
 
 There are two major GPCR pathways: 
-   1. cAMP Pathway: The activated alpha subunit activates **andenylyl cyclase**, which converts ATP into cAMP. cAMP is a **second messenger** that can regulate activity such as sympathetic output. 
+   1. cAMP Pathway: The activated alpha subunit activates **andenylyl cyclase**, which converts ATP into cAMP. cAMP is a **second messenger** that can regulate activity such as sympathetic output. Notably, it activates **protein kinase A**, 
    2. Phosphotidylinositol: When the receptor is activated by a specific molecule, a conformational change occurs, allowing the GPCR to act as a guanine nucleotide exchange factor and convert the GDP to GTP on the nearby G-protein. This then allows the alpha subunit to activate PLC, which converts membrane-bound **PIP<sub>2</sub>** to **IP<sub>3</sub>** and **Diaglycerol**. The Diaglycerol partially activates **Protein  Kinase C (PKC)**, and IP<sub>3</sub> triggers the release of calcium from the smooth ER, which fully activates PKC. This PKC can then go on to perform myriad tasks (e.g. opening TRPV1 channels in BK signalling). 
 
 ![PLC Signalling](https://github.com/Delequesce/ext-memory/blob/master/Images/PLCSignalling.jpg)   
