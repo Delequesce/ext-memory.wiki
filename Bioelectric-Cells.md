@@ -65,22 +65,3 @@ Chemical synaptic transmission occurs when depolarizing wave reaches the end ter
 3. Must function if applied exogneously
 4. Must have a mechanism for clearance from the synaptic cleft
 
-## Channels 
-
-#### Receptor Types
-
-1. Ligand-Gated: Ionotropic. 
-
-2. G-Protein Coupled: Metabotropic. 
-   1. cAMP Pathway:
-   2. Phosphotidylinositol: When the receptor is activated by a specific molecule, a conformational change occurs, allowing the GPCR to act as a guanine nucleotide exchange factor and convert the GDP to GTP on the nearby G-protein. This then allows the alpha subunit to activate PLC, which converts membrane-bound **PIP<sub>2</sub>** to **IP<sub>3</sub>** and **Diaglycerol**. The Diaglycerol partially activates **Protein  Kinase C (PKC)**, and IP<sub>3</sub> triggers the release of calcium from the smooth ER, which fully activates PKC. This PKC can then go on to perform myriad tasks (e.g. opening TRPV1 channels in BK signalling). 
-
-![PLC Signalling](https://github.com/Delequesce/ext-memory/blob/master/Images/PLCSignalling.jpg)   
-
-#### Regulation
-
-Antagonist molecules may impede normal channel function either through **competitive** or **non-competitive** binding.
-* Competitive: Antagonist binds to same site as agonist, blocking binding and normal function.
-* Non-competitive: Antagosist binds to an alternate site and regulates through **allosteric regulation**. Non-competitive antagonists can also technically bind to the active site, but act to reduce the maximum response of the channel rather than just inhibit it (meaning no amount of agonist can counter the effect of a non-competitive antagonist). 
-
-
