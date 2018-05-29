@@ -26,7 +26,7 @@ Poiseuille's Law describes a blood flow profile for incompressible laminar flow,
 
 <img src="https://github.com/Delequesce/ext-memory/blob/master/Images/PoiseuilleBlood.png" alt="Poiseuilles Law" width = "500"/>
 
-#### Blood Flow Regulation
+### Blood Flow Regulation
 Based on Poiseuille's Law, the major way in which the body regulates blood flow to the various tissues is through changes in vessel diameter, which increases vessel resistance. If the vessel resistance is increased, then blood will be shunted away from that vessel. These changes in smooth muscle contraction are accomplished by autonomic regulation. When there is a decrease in arterial oxygen concentration in a specific vessel, that vessel will dilate to allow increased blood flow and oxygen perfusion to compensate. Metabolic byproducts of working cells can act as vasoconstrictors or vasodilators. 
 * Adenosine: Formed from AMP, which is derived from ATP hydrolysis, vasodilates. 
 * Lactate: Vasodilator, majorly through pH effect. 
@@ -34,6 +34,21 @@ Based on Poiseuille's Law, the major way in which the body regulates blood flow 
 * Potassium: Repeated action potentials will cause an accumulation of extracellular potassium. 
 * C02: Causes vasodilation by rapidly diffusing from parenchymal cells, where it is produced through oxidative metabolism. 
 * Hydrogen ions: Increase due to anaerobic metabolism, which dilates blood vessels. 
+
+##### Vasoconstriction
+Act on alpha receptors to trigger the GPCR IP3 pathway that upregulates protein kinase C and IP3 to enhance contraction and release more calcium from SR stores.
+* Norepinephrine
+* Angiotensin II
+* Endothelin-1  
+
+##### Vasodilation 
+Act on beta receptors (and partially on inhibitory alpha receptors) to trigger the GPCR mediated upregulation of cAMP, which inhibits **Myosin Light Chain Kinase (MLCK)**, which is normally activated by calcium influx. This causes a reduction in smooth muscle contraction. 
+* Adensoine
+* Nitric Oxide: Actually works through a cGMP pathway, which helps to sequester calcium for muscle relaxation. It is made in the endothelial cells and diffuses in to the muscle cells. 
+* Epinephrine
+
+#### Blood Pressure
+The **Mean Arterial Pressure (MAP)** is equal to the cardiac output times the systemic vascular resistance, plus the venous pressure. This comes directly from ohm's law. Since the central venous pressure is close to 0, it is often ignored. [Arterial baroreceptors](./Peripheral-Nervous-System#reflexes) are responsible for regulating this pressure. 
 
 ## Heart Structure
 
