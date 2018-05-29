@@ -81,5 +81,18 @@ Myosin is a motor protein that consists of a heavy chain (ATP binding) and a lig
 #### Fun Facts
 * Myosin also forms the cleavage furrow of dividing cells.
 
+### Intermediate Filaments
+Helical monomers are coiled into dimers, which are then staggered to form tetramers. These long staggered chains are then wrapped around to form a rope-like structure that is extremely strong. They deform more readily than actin filaments, but have a much larger peak stress and resist deformation after a certain amount of stress is applied. 
+
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/FilamentStressStrain.png" alt = "Filament Stress Strain" width = "500">
+
 ### Integrins
-Transmembrane proteins with an alpha and beta subunit. They have short cytoplasmic tails that bind to the cytoskeleton (focal adhesion, hemidesmosome) and long external portions that attach to the ECM.  
+Transmembrane proteins with an alpha and beta subunit. They have short cytoplasmic tails that bind to the cytoskeleton (focal adhesion, hemidesmosome) and long external portions that attach to the ECM. They experience **outside-in signalling**, which makes them function much like a normal transmembrane receptor. 
+
+### Cell Junctions
+
+* Adherens Junctions: Links between cells that connect the actin cytoskeleton
+* Desmosomes: Links between cells that connect the intermediate filament cytoskeleton.
+* Tight Junctions: Seals gap between cells to prevent transport of molecules across it. They are composed of multi-pass **claudins** and **occludins** that interact across the membrane to create a tight seal. 
+* Focal Adhesions: Anchors cell to ECM using actin.
+* Hemidesmosomes: Anchors cell to ECM using intermediate filaments. 
