@@ -73,6 +73,7 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 2. v2: [97, 141, 174] -> [8, 8.7, 10.9, 10.7, 13.9, .2]
    * Same as v1 but done correctly (not sure what issue was). 
    * Two trials each, but the forward and backward cases have second tries that presumably fixed a problem that occurred in the first case. Ignore the other files. 
+   * The forward case performs as expected, the reverse case starts to follow the expected path, but the expected inversion on the tibial contact quickly drops, potentially due to fatigue. Weirdly enough, the addition of the fibular contacts accompany a small rise in plantar flexion in addition to the expected eversion. This is most likely due to the steady rise in plantar flexion from the tibial contact masking the dorsiflexing effect of these contacts. For the synchronous case, plantar flexion remains balanced until the inversion 
 3. Hyst: [97, 141, 174]
    * Hysteresis curves generated using a 2s ramp this time 
    * 1 trial each except for synch case, which had to be redone (try 2) due to some unknown error.
