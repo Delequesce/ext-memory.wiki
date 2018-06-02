@@ -90,3 +90,4 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 ##### Low PW Fib 
 1. v1: [85, 0, 0]
 * A single trial of F2 at low pulse widths was done to check plantar-dorsiflexion switching suggested by twitch data.  
+* The data is very messy, but does suggest (along with the Left PF data) that low pulse widths do cause plantar flexion on the fibular channels. 
