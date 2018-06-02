@@ -1,0 +1,91 @@
+## 4/24/18:
+
+### Binning
+
+For synchronous ramps, there were a total of 10 evenly spaced pulse widths from 0 to the target PW. Total ramp time was 8s with a 2s hold at the end. Finding the start and end times just requires looking at the time graph and marking an appropriate start point. The goal is to get the average moment for each "time step" (i.e. where the pulse widths change). 
+
+For sequential ramps, there was a 1s ramp time for each contact with 2s of holding after each ramp. This equals a total time of 8*(1s+2s) = 24s. The goal here is the same. 
+
+### Analysis
+Once the data is obtained. A 3d plot in moment space can be constructed with the moment data plotted through it parametrically. The idea is to see how the end points of these lines differ, as well as observe the overall trajectory of the moment vector. Markers should be placed to indicate transition vertices. 
+
+## 5/24/18:
+
+Testing took place for vector combination starting with the right leg. Unless stated otherwise, the parameters were as follows:
+
+Current: 0.8mA
+Ramp Time: 2s
+Steps in Ramp: Linspace(0, PW, 10)
+End Hold time: 6s (F and B); 10s (S)
+Stimulator Delay: 10ms
+
+Synchronous case has 2s up and 6s hold for 8s total or 4s up and 8s hold for 12s total
+Forwards and backward cases have 2s up per contact and 6s hold for 12s total or 4s up per contact and 4s hold for 16s total 
+Hysteresis is 
+
+#### Right Leg
+
+Knee Angle: 132 degrees (48 degrees of flexion)
+Ankle Angle: 108 degrees (18 degrees of flexion)
+
+The format is [F7, F2, T8] -> [Ext, Int, Inv, Ev, PF, DF]
+
+##### Plantar Flexion
+1. v1: [0, 44, 255] -> 
+   * Optimization function actuallu returned [44, 0, 255] due to being ordered [F2, F7, T8] in model. This issue was corrected in v6
+   * 3 trials each for forward, reverse, and synchronous
+2. v2: [0, 80, 255]
+   * Observed inversion from real time plots prompted an increase in F7 within the range of primary eversion. Due to the flip discussed in v1 however, this increase was actually on F2. 
+   * 1 trial each for forward, reverse, and synchronous
+3. v3: [0, 20, 255]
+   * Only 1 backward trial was done for some reason, most likely to see if the channel caused plantar flexion at low pulse widths. 
+4. v4: [0, 20, 255]
+   * A 4s ramp time was employed here (and for the remainder of testing) to provide a higher number of points for later analysis. 
+   * 1 trial each for forward, reverse, and synchronous.
+5. v5: [0, 120, 255]
+   * Even more eversion expected here, although the fib channels are still flipped. 
+6. v6: [44, 0, 255]
+   * This was done after it was discovered that the channels were flipped. The synchronous case is labeled v6, but it matches the data for the other two from v5. It is unclear then if this was done at the pulse widths for v5 or v1, but I am pretty sure it was v1.  
+   * This test was done following the other two motions. 
+
+##### Dorsiflexion
+1. v1: [46, 0, 0]
+   * This is what was returned from the optimization, although it should be on F2 and not F7. Since this is only a one contact stimulation pattern, only the forward case was done. 
+   * This also counts as a low pulse width simulation to test if the tetanic data matches the twitch data (plantar-dorsiflexion switch).
+
+
+##### Eversion
+1. v1: [75, 100, 0]
+   * Only the forward case was done since it was discovered here that the contacts were flipped. 
+2. v2: [100, 75, 0]
+   * One trial each for the 3 cases    
+
+#### Left Leg
+
+Knee Angle: 129 degrees (48 degrees of flexion)
+Ankle Angle: 100 degrees (10 degrees of flexion)
+
+The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
+
+##### Plantar Flexion
+1. v1: [97, 141, 174] -> [8, 8.7, 10.9, 10.7, 13.9, .2]
+   * Messed up here so only the forward and backward cases were run.
+2. v2: [97, 141, 174] -> [8, 8.7, 10.9, 10.7, 13.9, .2]
+   * Same as v1 but done correctly (not sure what issue was). 
+   * Two trials each, but the forward and backward cases have second tries that presumably fixed a problem that occurred in the first case. Ignore the other files. 
+3. Hyst: [97, 141, 174]
+   * Hysteresis curves generated using a 2s ramp this time 
+   * 1 trial each except for synch case, which had to be redone (try 2) due to some unknown error.
+   * These trials were done at very end
+
+##### Dorsiflexion
+1. v1: [0, 240, 30] ->
+   * No issues here :), two trials for each case
+
+##### Eversion
+1. v1: [125, 150, 30] ->
+   * Again no issues, 1 trial each 
+
+##### Low PW Fib 
+1. v1: [85, 0, 0]
+* A single trial of F2 at low pulse widths was done to check plantar-dorsiflexion switching suggested by twitch data.  
