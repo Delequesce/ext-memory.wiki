@@ -28,6 +28,8 @@ At rest, the membrane potential exists due to the concentration gradient of mult
 
 ![Ionic Potentials](https://github.com/Delequesce/ext-memory/blob/master/Images/IonicPotentials.PNG)
 
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/RestingPermeability.png" alt = "Resting Permeability" width = "500">
+
 #### Other Conductances
 
 Fast Potassium: has a single activation gate (opens due to hyperpolarization) and a single inactivation gate (closes due to depolarization). Thus, this channel being open in a hyperpolarized cell will act against depolarizing current, meaning that it will take much more time for the membrane to charge up and for threshold to be reached. Once an action potential does eventually fire, then the rate of fire gradually speeds up due to the inactivation gate turning off. This is useful for modulating stimuli that are okay over short time periods, but after a while need to be responded to. Being open at rest, these channels also contribute to the resting membrane potential. It helps to filter out weak, transient stimuli in favor of stronger or more prolonged stimuli, while also allowing for more dynamic control for firing speed. 
