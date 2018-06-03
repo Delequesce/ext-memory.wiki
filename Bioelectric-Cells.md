@@ -14,7 +14,7 @@ This equation is derived from matching ionic flux due to diffusion down a concen
 Relevant Equations:
 * Fick's Law: $j = -D\frac{dC}{dx}$ 
 * Einstein's Relation: $D = \frac{\mu RT}{zF}$
-* Electric Field Flux: $j = =\mu C\nabla \Phi \frac{z_{ion}}{|z_k|}$
+* Electric Field Flux: $j = \mu C\nabla \Phi \frac{z_{ion}}{|z_k|}$
 
 GHK:  
 
