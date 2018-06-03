@@ -9,6 +9,13 @@ Nernst:
 
 ![Nernst Equation](https://latex.codecogs.com/png.latex?E_{ion}&space;=&space;\frac{RT}{zF}ln\bigg(\frac{[ion_{out}]}{[ion_{in}]}\bigg))
 
+This equation is derived from matching ionic flux due to diffusion down a concentration gradient and ionic flux due to an established electric field. The current density at equilibrium is 0, and integrating it over a gradient produces the log equation. 
+
+Relevant Equations:
+* Fick's Law: $j = -D\frac{dC}{dx}$ 
+* Einstein's Relation: $D = \frac{\mu RT}{zF}$
+* Electric Field Flux: $j = =\mu C\nabla \Phi \frac{z_{ion}}{|z_k|}$
+
 GHK:  
 
 ![GHK](https://latex.codecogs.com/png.latex?V_m&space;=&space;\frac{RT}{F}ln\bigg(\frac{\sum&space;P_{ion}[ion_{out}]}{\sum&space;P_{ion}[ion_{in}]}\bigg))
