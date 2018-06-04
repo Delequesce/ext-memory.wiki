@@ -5,6 +5,8 @@ Kirchoff's Voltage Law: Sum of voltages about a loop is 0.
 
 ## DSP
 
+[Very Good Resource](http://www.dspguide.com/pdfbook.htm)
+
 The cutoff frequency of a filter depends on the radial distance between a pole and the origin. Any poles placed along a circle at a certain radius away from the center of the real-imaginary axis will produce the same cutoff frequency. Increasing the cutoff frequency means moving the poles further away from the origin. 
 
 Moving poles closer to the imaginary axis causes the impact of that pole on any given frequency to increase. Thus, the frequency response will spike more at the cutoff frequency, with the amplitude spiking towards infinite if the pole is placed directly on the y-axis. This is why the region of convergence does not allow for poles in the right hand side of the plane or on the y-axis. 
