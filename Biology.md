@@ -28,4 +28,7 @@ Sagittal separates the body into left and right, coronal separates the body into
 ## Skin 
 [[Skin|Skin]]
 
+## Inflammation Response
+When damage occurs to a portion of tissue, blood vessels vasodilate and increase their permeability due to the release of histamine from damaged mast cells in the affected tissue. 
 
+[Helpful Resource](https://www.britannica.com/science/inflammation)
