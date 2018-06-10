@@ -6,7 +6,7 @@ The cell membrane and that of most organelles are composed of a **phospholipid b
 #### Cholesterol
 Cholesterol is a molecule with a polar head group attached to a rigid, steroid ring structure, attached to a nonpolar tail. It makes up anywhere from 0% to 25% of the cell membrane, and serves to stiffen the cell membrane by nestling in between phospholipids.  
 
-![Cholesterol](https://github.com/Delequesce/ext-memory/blob/master/Images/Cholesterol.png)
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/Cholesterol.png" alt = "Cholesterol" width = "500">
 
 Instead of forming bonds with water, insoluble lipids will be surrounded by a hydrous shell. These are denoted **annular lipids**. 
 
@@ -40,7 +40,6 @@ Ion channels will often have a **selectivity filter**, where the proteins that m
 
 ## Channels 
 
-
 #### Ligand-Gated
 Ionotropic
 
@@ -58,6 +57,8 @@ Gap junctions are formed through a cylindrical arrangement of 12 **connexin** mo
 
 #### Voltage Sensitive Channels
 In a voltage sensitive channel such as a fast sodium or potassium channel, the channel is composed of 4, 6 pass transmembrane segments that arrange in a circle to form a pore. One of the alpha helices in sensitive to a particular change in the voltage, which results in a conformational change of that transmembrane segment. When all 4 of the segments have undergone the appropriate conformational change, the channel will be fully open and permit movement of ions through it. The movement of ions is regulated via normal mechanisms as talked about elsewhere (selectivity filter). 
+
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/SodiumChannel.jpg" alt = "Sodium Channel" width = "600">
 
 #### Regulation
 
