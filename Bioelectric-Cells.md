@@ -15,6 +15,9 @@ Relevant Equations:
 * Fick's Law: $j = -D\frac{dC}{dx}$ 
 * Einstein's Relation: $D = \frac{\mu RT}{zF}$
 * Electric Field Flux: $j = \mu C\nabla \Phi \frac{z_{ion}}{|z_k|}$
+* Potential of a half-cell: $E = E_0 + \frac{RT}{zF}ln([X])$
+
+Additionally (and perhaps more simply), the electrical energy is $zFV_{m}$ and the chemical energy is $RT(ln([X_o]) - ln([X_i]))$, which have to balance at the equilibrium potential. 
 
 GHK:  
 
