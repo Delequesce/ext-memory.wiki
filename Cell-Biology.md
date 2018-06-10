@@ -56,6 +56,9 @@ There are two major GPCR pathways:
 #### Gap Junctions
 Gap junctions are formed through a cylindrical arrangement of 12 **connexin** monomers (6 per side) to make a **connexon**, and can dilate or constrict to open or close. They generally remain open however, which allows free flow of ions and other molecules between neighboring cells. They are found throughout cardiac myocytes. 
 
+#### Voltage Sensitive Channels
+In a voltage sensitive channel such as a fast sodium or potassium channel, the channel is composed of 4, 6 pass transmembrane segments that arrange in a circle to form a pore. One of the alpha helices in sensitive to a particular change in the voltage, which results in a conformational change of that transmembrane segment. When all 4 of the segments have undergone the appropriate conformational change, the channel will be fully open and permit movement of ions through it. The movement of ions is regulated via normal mechanisms as talked about elsewhere (selectivity filter). 
+
 #### Regulation
 
 Antagonist molecules may impede normal channel function either through **competitive** or **non-competitive** binding.
