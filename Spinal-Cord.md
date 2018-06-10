@@ -16,5 +16,7 @@ The **Dorsal Root Ganglion (DRG)**, which is where the sensory nerve cell bodies
 2. Arachnoid-Highly Vasculated
 3. Pia Mater-Directly on spinal cord
 
+The meninges also form around the nerve fascicles as they leave the spinal column to form the various tissue layers within the nerve.
+
 #### Central Pattern Generators
 Basic cyclic tasks are controlled by coordination of motor units in a certain pattern across spinal sections, but not much else is known. 
