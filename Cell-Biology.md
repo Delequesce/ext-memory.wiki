@@ -6,7 +6,7 @@ The cell membrane and that of most organelles are composed of a **phospholipid b
 #### Cholesterol
 Cholesterol is a molecule with a polar head group attached to a rigid, steroid ring structure, attached to a nonpolar tail. It makes up anywhere from 0% to 25% of the cell membrane, and serves to stiffen the cell membrane by nestling in between phospholipids.  
 
-<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/Cholesterol.png" alt = "Cholesterol" width = "500">
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/Cholesterol.png" alt = "Cholesterol" width = "300">
 
 Instead of forming bonds with water, insoluble lipids will be surrounded by a hydrous shell. These are denoted **annular lipids**. 
 
@@ -50,7 +50,7 @@ There are two major GPCR pathways:
    1. cAMP Pathway: The activated alpha subunit activates **andenylyl cyclase**, which converts ATP into cAMP. cAMP is a **second messenger** that can regulate activity such as sympathetic output. Notably, it activates **protein kinase A**, 
    2. Phosphotidylinositol: When the receptor is activated by a specific molecule, a conformational change occurs, allowing the GPCR to act as a guanine nucleotide exchange factor and convert the GDP to GTP on the nearby G-protein. This then allows the alpha subunit to activate PLC, which converts membrane-bound **PIP<sub>2</sub>** to **IP<sub>3</sub>** and **Diaglycerol**. The Diaglycerol partially activates **Protein  Kinase C (PKC)**, and IP<sub>3</sub> triggers the release of calcium from the smooth ER, which fully activates PKC. This PKC can then go on to perform myriad tasks (e.g. opening TRPV1 channels in BK signalling). 
 
-![PLC Signalling](https://github.com/Delequesce/ext-memory/blob/master/Images/PLCSignalling.jpg)   
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/PLCSignalling.jpg" alt = "PLC Signalling" width = "700">
 
 #### Gap Junctions
 Gap junctions are formed through a cylindrical arrangement of 12 **connexin** monomers (6 per side) to make a **connexon**, and can dilate or constrict to open or close. They generally remain open however, which allows free flow of ions and other molecules between neighboring cells. They are found throughout cardiac myocytes. 
@@ -88,7 +88,7 @@ Myosin is a motor protein that consists of a heavy chain (ATP binding) and a lig
 ### Intermediate Filaments
 Helical monomers are coiled into dimers, which are then staggered to form tetramers. These long staggered chains are then wrapped around to form a rope-like structure that is extremely strong. They deform more readily than actin filaments, but have a much larger peak stress and resist deformation after a certain amount of stress is applied. 
 
-<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/FilamentStressStrain.png" alt = "Filament Stress Strain" width = "500">
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/FilamentStressStrain.png" alt = "Filament Stress Strain" width = "300">
 
 ### Integrins
 Transmembrane proteins with an alpha and beta subunit. They have short cytoplasmic tails that bind to the cytoskeleton (focal adhesion, hemidesmosome) and long external portions that attach to the ECM. They experience **outside-in signalling**, which makes them function much like a normal transmembrane receptor. 
