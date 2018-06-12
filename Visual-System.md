@@ -5,11 +5,11 @@
 
 In the dark, sodium channels on the rod outer membrane are open, allowing sodium to flow in and depolarize the cell. (This is important for setting the cell at a more moderate level for greater range). When light hits the rhodopsin protein, it triggers a second messenger cascade whereby the rate of conversion of cGMP to GMP is increased. Since cGMP is crucial for keeping the sodium channels open, this conversion causes less sodium to flow into the rod, which reduces glutamate output at the end terminus. Additionally, calcium can flow through the sodium channel, which in the dark, acts to increase the sensitivity of rhodopsin and elements of the cascade to respond more strongly to small amounts of incoming light. When the channel is closed in bright light, this calcium flow is stopped and the sensitivity goes down. 
 
-![Rod Second Messenger Cascade](https://github.com/Delequesce/ext-memory/blob/master/Images/RodSMCascade.png)
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/RodSMCascade.png" alt = "Rod Second Messenger Cascade" width = "500">
 
 These structures are located at the very back of the retina, which keeps them close to the blood supply. There is also a darkly pigmented layer right behind them to prevent back-scattering. 
 
-![Rods Cones Chart](https://github.com/Delequesce/ext-memory/blob/master/Images/RodsvConesChart.png)
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/RodsvConesChart.png" alt = "Rods Cones Chart" width = "900">
 
 ![Rods and Cones](https://github.com/Delequesce/ext-memory/blob/master/Images/RodsCones.png)
 
