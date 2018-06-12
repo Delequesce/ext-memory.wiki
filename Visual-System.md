@@ -9,7 +9,7 @@ In the dark, sodium channels on the rod outer membrane are open, allowing sodium
 
 These structures are located at the very back of the retina, which keeps them close to the blood supply. There is also a darkly pigmented layer right behind them to prevent back-scattering. 
 
-<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/RodsvConesChart.png" alt = "Rods Cones Chart" width = "900">
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/RodsvConesChart.png" alt = "Rods Cones Chart" width = "1000">
 
 ![Rods and Cones](https://github.com/Delequesce/ext-memory/blob/master/Images/RodsCones.png)
 
