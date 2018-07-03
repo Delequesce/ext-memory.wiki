@@ -106,3 +106,4 @@ Electronics Part Links:
 * [INA 826 Instrumentation Amp](http://www.ti.com/lit/ds/symlink/ina826.pdf)
 * [LTC 1440 Comparator](https://github.com/Delequesce/ext-memory/blob/master/Documents/LTC1440.pdf)
 * [TLE 2426 Rail Splitter](http://www.ti.com/lit/ds/symlink/tle2426.pdf)
+* [Potential Push Putton](https://www.mouser.com/ProductDetail/ALPS/SKHHAKA010?qs=seHrhfPpLDyPUsCTaeDTPQ%3D%3D&gclid=EAIaIQobChMI142Z9pGB3AIVjIbACh3TbAoxEAQYAiABEgKptfD_BwE)
