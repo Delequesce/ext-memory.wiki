@@ -8,4 +8,4 @@
 
 # Project Lancer
 
-# Workout Tracker 
+# [[Workout Tracker | Workout Tracker]] 
