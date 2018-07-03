@@ -1,4 +1,6 @@
 [[To Do List| To Do List]]
+[[Paper Notes  | Paper Notes]]
+
 
 ## 4/24/18:
 
