@@ -1,9 +1,7 @@
-# [Project Lancer](https://github.com/ryry0/project-lancer/wiki)
-
-# [Workout Tracker](https://github.com/Delequesce/WorkoutTracker/wiki/Workout-Tracker)
-
 * [[Biology|Biology]]
 * [[Circuits|Circuits]]
 * [[Neural Stimulation|Neural Stimulation]]
 * [[Research Notes | Research Notes]]
 * [[To Do List]]
+* [Project Lancer](https://github.com/ryry0/project-lancer/wiki)
+* [Workout Tracker](https://github.com/Delequesce/WorkoutTracker/wiki/Workout-Tracker)
