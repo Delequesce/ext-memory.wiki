@@ -4,6 +4,9 @@
 * Read Selected Papers
 * Schedule Committee Meeting
 * Complete Tasks for Kristen
+  * Finish CITI Training
+  * Update SOP and get signed
+  * Schedule ARF Training 
 * Ask Kristen for Convolution Code
 
 # [Project Lancer](https://github.com/ryry0/project-lancer/wiki)
