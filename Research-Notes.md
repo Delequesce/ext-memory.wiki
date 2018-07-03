@@ -94,3 +94,4 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 
 ### Processing
 In general, data was binned for each trial before averaging across multiple trials. 
+
