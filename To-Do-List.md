@@ -5,3 +5,7 @@
 * Schedule Committee Meeting
 * Complete Tasks for Kristen
 * Ask Kristen for Convolution Code
+
+# Project Lancer
+
+# Workout Tracker 
