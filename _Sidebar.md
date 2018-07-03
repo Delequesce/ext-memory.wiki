@@ -1,4 +1,4 @@
-[[Project Hub|Project Hub]]
+[[Home|Home]]
 1. [[Biology|Biology]]
    1. [[Cell Biology| Cell Biology]]
    1. [[Central Nervous System|Central Nervous System]]
