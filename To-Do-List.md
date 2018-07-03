@@ -6,6 +6,6 @@
 * Complete Tasks for Kristen
 * Ask Kristen for Convolution Code
 
-# Project Lancer
+# [Project Lancer](https://github.com/ryry0/project-lancer/wiki)
 
 # [Workout Tracker](https://github.com/Delequesce/WorkoutTracker/wiki/Workout-Tracker)
