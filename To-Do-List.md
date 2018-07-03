@@ -1,4 +1,4 @@
-# Currently Open Tasks
+# Research
 * Complete Vector Steering Analysis from May
 * Work on Ultiboard Design 
 * Read Selected Papers
