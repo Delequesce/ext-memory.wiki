@@ -99,3 +99,10 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 ### Processing
 In general, data was binned for each trial before averaging across multiple trials. 
 
+## Circuit Design
+
+### 7/3/18
+Electronics Part Links:
+* [INA 826 Instrumentation Amp](http://www.ti.com/lit/ds/symlink/ina826.pdf)
+* [LTC 1440 Comparator](https://github.com/Delequesce/ext-memory/blob/Master/Documents/LTC1440.pdf)
+
