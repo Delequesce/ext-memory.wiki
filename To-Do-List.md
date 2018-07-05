@@ -4,10 +4,12 @@
 * Read Selected Papers
 * Schedule Committee Meeting
 * Complete Tasks for Kristen
-  * Finish CITI Training
   * Update SOP and get signed
   * Schedule ARF Training 
-* Ask Kristen for Convolution Code
+* PS05 Testing
+  * Send Ron a test plan
+  * Update Simulink Code for Overlap Testing
+  * Ask Kristen for Convolution Code
 
 # [Project Lancer](https://github.com/ryry0/project-lancer/wiki)
 
