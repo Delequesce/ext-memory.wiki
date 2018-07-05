@@ -7,7 +7,6 @@
   * Update SOP and get signed
   * Schedule ARF Training 
 * PS05 Testing
-  * Send Ron a test plan
   * Update Simulink Code for Overlap Testing
   * Ask Kristen for Convolution Code
 
