@@ -1,6 +1,8 @@
 # Research
 * Complete Vector Steering Analysis from May
 * Work on Ultiboard Design 
+  * Add On-Off dual position switch
+  * Add stand-off holes for switching gain resistors
 * Read Selected Papers
 * Schedule Committee Meeting
 * Complete Tasks for Kristen
