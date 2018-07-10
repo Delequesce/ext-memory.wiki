@@ -99,6 +99,24 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 ### Processing
 In general, data was binned for each trial before averaging across multiple trials. 
 
+## Deconvolution Experiments
+
+### 7/9/18
+Left:
+Knee angle: 135
+Ankle: 105
+
+Notes:
+1. Short ramp indicates 1s up 1s down. Normal was set to 3/3. This was only for the first set.
+2. Left tetanic overlap was done twice because data on xPC was not saved the first time. 
+
+Right:
+Knee angle: 135
+Ankle: 101
+
+Notes: 
+1. No issues
+
 ## Circuit Design
 
 ### 7/3/18
