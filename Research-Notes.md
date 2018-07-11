@@ -126,3 +126,4 @@ Electronics Part Links:
 * [TLE 2426 Rail Splitter](http://www.ti.com/lit/ds/symlink/tle2426.pdf)
 * [Potential Push Putton](https://www.mouser.com/ProductDetail/ALPS/SKHHAKA010?qs=seHrhfPpLDyPUsCTaeDTPQ%3D%3D&gclid=EAIaIQobChMI142Z9pGB3AIVjIbACh3TbAoxEAQYAiABEgKptfD_BwE)
 * [LED Green](https://www.mouser.com/ProductDetail/Lumex/SSL-LX20333GD?qs=27ZMVBraLV5y9fdUeD7OLw%3D%3D)
+* Gain Resistors should be around 200 ohm for ~250 Gain
