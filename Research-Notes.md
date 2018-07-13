@@ -127,3 +127,4 @@ Electronics Part Links:
 * [Potential Push Putton](https://www.mouser.com/ProductDetail/ALPS/SKHHAKA010?qs=seHrhfPpLDyPUsCTaeDTPQ%3D%3D&gclid=EAIaIQobChMI142Z9pGB3AIVjIbACh3TbAoxEAQYAiABEgKptfD_BwE)
 * [LED Green](https://www.mouser.com/ProductDetail/Lumex/SSL-LX20333GD?qs=27ZMVBraLV5y9fdUeD7OLw%3D%3D)
 * Gain Resistors should be around 200 ohm for ~250 Gain
+* [Capacitor](https://www.mouser.com/ProductDetail/Murata-Electronics/GCM21BR72A104KA37L?qs=sGAEpiMZZMs0AnBnWHyRQL5pa%2fOmIg5ic%2fS0Aajeqas%3d)
