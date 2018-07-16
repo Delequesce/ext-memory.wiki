@@ -43,7 +43,7 @@ The format is [F7, F2, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 ##### Plantar Flexion
 1. v1: [0, 44, 255] ->  [3.12, 1.83, 4.50, 3.07, 11.76, 5.27]
    * Optimization function actually returned [44, 0, 255] due to being ordered [F2, F7, T8] in model. This issue was corrected in v6
-   * 3 trials each for forward, reverse, and synchronous
+   * 3 trials each for forward, reverse, and synchronous (All trials averaged after binning for final plot, with the exception of Forward Trial 3, which was extremely noisy, potentially due to a motion artifact). 
 2. v2: [0, 80, 255]
    * Observed inversion from real time plots prompted an increase in F7 within the range of primary eversion. Due to the flip discussed in v1 however, this increase was actually on F2. 
    * 1 trial each for forward, reverse, and synchronous
