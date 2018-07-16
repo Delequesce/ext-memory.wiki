@@ -90,7 +90,7 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
    * These trials were done at very end
 
 ##### Dorsiflexion
-1. v1: [0, 240, 30] ->
+1. v1: [0, 240, 30] -> [8.12, 0.35, 0.75, 7.66, 0.16, 8.74]
    * No issues here :)
 
 ##### Eversion
