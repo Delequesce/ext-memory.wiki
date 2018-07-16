@@ -2,18 +2,20 @@
 [[Paper Notes  | Paper Notes]]  
 [Circuit Design](#circuit-design)
 
-## 4/24/18:
+## Vector Steering
 
-### Binning
+### 4/24/18:
+
+#### Binning
 
 For synchronous ramps, there were a total of 10 evenly spaced pulse widths from 0 to the target PW. Total ramp time was 8s with a 2s hold at the end. Finding the start and end times just requires looking at the time graph and marking an appropriate start point. The goal is to get the average moment for each "time step" (i.e. where the pulse widths change). 
 
 For sequential ramps, there was a 1s ramp time for each contact with 2s of holding after each ramp. This equals a total time of 8*(1s+2s) = 24s. The goal here is the same. 
 
-### Analysis
+#### Analysis
 Once the data is obtained. A 3d plot in moment space can be constructed with the moment data plotted through it parametrically. The idea is to see how the end points of these lines differ, as well as observe the overall trajectory of the moment vector. Markers should be placed to indicate transition vertices. 
 
-## 5/24/18:
+### 5/24/18:
 
 Testing took place for vector combination starting with the right leg. Unless stated otherwise, the parameters were as follows:
 
