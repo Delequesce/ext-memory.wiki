@@ -94,7 +94,7 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
    * No issues here :)
 
 ##### Eversion
-1. v1: [125, 150, 30] ->
+1. v1: [125, 150, 30] -> [10.11, 0.34, 0.75, 12.52, 0.16, 2.36]
    * Again no issues, 1 trial each 
 
 ##### Low PW Fib 
