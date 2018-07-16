@@ -41,7 +41,7 @@ Ankle Angle: 108 degrees (18 degrees of flexion)
 The format is [F7, F2, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 
 ##### Plantar Flexion
-1. v1: [0, 44, 255] -> 
+1. v1: [0, 44, 255] ->  [3.12, 1.83, 4.50, 3.07, 11.76, 5.27]
    * Optimization function actuallu returned [44, 0, 255] due to being ordered [F2, F7, T8] in model. This issue was corrected in v6
    * 3 trials each for forward, reverse, and synchronous
 2. v2: [0, 80, 255]
