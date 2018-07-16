@@ -2,7 +2,7 @@
 [[Paper Notes  | Paper Notes]]  
 
 ## Table of Contents
-[Vector Steering](#vector-steering) 
+[Vector Steering](#vector-steering)  
 [Deconvolution](#deconvolution-experiments)  
 [Circuit Design](#circuit-design)
 
