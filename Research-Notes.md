@@ -1,6 +1,6 @@
 [[To Do List| To Do List]]  
-[[Paper Notes  | Paper Notes]]
-
+[[Paper Notes  | Paper Notes]]  
+[Circuit Design](#circuit-design)
 
 ## 4/24/18:
 
