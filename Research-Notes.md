@@ -17,11 +17,11 @@ Once the data is obtained. A 3d plot in moment space can be constructed with the
 
 Testing took place for vector combination starting with the right leg. Unless stated otherwise, the parameters were as follows:
 
-*Current: 0.8mA  
-*Ramp Time: 2s  
-*Steps in Ramp: Linspace(0, PW, 10)  
-*End Hold time: 6s (F and B); 10s (S)
-*Stimulator Delay: 10ms
+* Current: 0.8mA  
+* Ramp Time: 2s  
+* Steps in Ramp: Linspace(0, PW, 10)  
+* End Hold time: 6s (F and B); 10s (S)
+* Stimulator Delay: 10ms
 
 Synchronous case has 2s up and 6s hold for 8s total or 4s up and 8s hold for 12s total
 Forwards and backward cases have 2s up per contact and 6s hold for 12s total or 4s up per contact and 4s hold for 16s total 
