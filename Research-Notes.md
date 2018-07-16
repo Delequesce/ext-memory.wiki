@@ -1,5 +1,7 @@
 [[To Do List| To Do List]]  
 [[Paper Notes  | Paper Notes]]  
+
+[Deconvolution](#deconvolution-experiments)
 [Circuit Design](#circuit-design)
 
 ## Vector Steering
