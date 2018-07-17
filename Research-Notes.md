@@ -52,6 +52,7 @@ The format is [F7, F2, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 4. v4: [0, 20, 255] -> [0.00, 1.83, 4.50, 0.03, 11.76, 0.00]
    * A 4s ramp time was employed here (and for the remainder of testing) to provide a higher number of points for later analysis. 
    * 1 trial each for forward, reverse, and synchronous.
+   * Data looks strange, as there is a large amount of dorsiflexion and eversion despite being mainly a tibial trial. This indicates some kind of reflexive activity, which can be seen at the very beginning of the trials (backward and synch). 
 5. v5: [0, 120, 255]
    * Even more eversion expected here, although the fib channels are still flipped. 
 6. v6: [44, 0, 255] ->  [3.58, 1.83, 4.50, 4.43, 11.76, 0.00]
