@@ -47,14 +47,14 @@ The format is [F7, F2, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 2. v2: [0, 80, 255] -> [9.22, 1.83, 4.50, 10.44, 11.76, 8.96]
    * Observed inversion from real time plots prompted an increase in F7 within the range of primary eversion. Due to the flip discussed in v1 however, this increase was actually on F2. 
    * 1 trial each for forward, reverse, and synchronous
-3. v3: [0, 20, 255]
+3. v3: [0, 20, 255] -> [0.00, 1.83, 4.50, 0.03, 11.76, 0.00]
    * Only 1 backward trial was done for some reason, most likely to see if the channel caused plantar flexion at low pulse widths. 
-4. v4: [0, 20, 255]
+4. v4: [0, 20, 255] -> [0.00, 1.83, 4.50, 0.03, 11.76, 0.00]
    * A 4s ramp time was employed here (and for the remainder of testing) to provide a higher number of points for later analysis. 
    * 1 trial each for forward, reverse, and synchronous.
 5. v5: [0, 120, 255]
    * Even more eversion expected here, although the fib channels are still flipped. 
-6. v6: [44, 0, 255]
+6. v6: [44, 0, 255] ->  [3.58, 1.83, 4.50, 4.43, 11.76, 0.00]
    * This was done after it was discovered that the channels were flipped. The synchronous case is labeled v6, but it matches the data for the other two from v5. It is unclear then if this was done at the pulse widths for v5 or v1, but I am pretty sure it was v1.  
    * This test was done following the other two motions. 
 
