@@ -4,4 +4,4 @@
 * [[Neural Stimulation|Neural Stimulation]]
 * [[Research Notes | Research Notes]]
 * [[To Do List| To Do List]]
-* [[Weekly Times| Weekly Times]]
+* [[Weekly Times]]
