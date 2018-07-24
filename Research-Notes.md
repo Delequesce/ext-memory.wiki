@@ -136,3 +136,17 @@ Electronics Part Links:
 * [LED Green](https://www.mouser.com/ProductDetail/Lumex/SSL-LX20333GD?qs=27ZMVBraLV5y9fdUeD7OLw%3D%3D)
 * Gain Resistors should be around 200 ohm for ~250 Gain
 * [Capacitor](https://www.mouser.com/ProductDetail/Murata-Electronics/GCM21BR72A104KA37L?qs=sGAEpiMZZMs0AnBnWHyRQL5pa%2fOmIg5ic%2fS0Aajeqas%3d)
+
+Mechanical Design Specs:
+* Touchproof Connectors
+  * Hole Diameter: 3/8" 
+  * Pair Separation: 3/5"  
+* 25 pin D-Connector
+  * Screw Hole Diameter: 
+  * Cutout Dimensions:
+* Rocker Switch
+  * Cutout Dimensions: 
+* Push Button Switch
+  * Cutout Dimensions:
+* LED
+  * Hole Diameter
