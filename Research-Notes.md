@@ -139,14 +139,17 @@ Electronics Part Links:
 
 Mechanical Design Specs:
 * Touchproof Connectors
-  * Hole Diameter: 3/8" 
+  * Hole Diameter: 230 mil x 292 mil
+  * Top Diameter: 370 mil
+  * Plastic Depth: 482 mil  
   * Pair Separation: 3/5"  
 * 25 pin D-Connector
-  * Screw Hole Diameter: 
-  * Cutout Dimensions:
+  * Screw Hole: #4 
+  * Screw Hole Distance: 
+  * Cutout Dimensions: 422 mil x 1623 mil  
 * Rocker Switch
-  * Cutout Dimensions: 
+  * Cutout Dimensions: 15 mm x 21 mm (13 x 18.6)
 * Push Button Switch
-  * Cutout Dimensions:
+  * Cutout Dimensions: 6 mm x 6 mm 
 * LED
-  * Hole Diameter
+  * Hole Diameter: 
