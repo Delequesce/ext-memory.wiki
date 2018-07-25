@@ -6,6 +6,6 @@ Links:
 ## Grammar
 
 #### Particles
-* は: Topic particle
-* も: Inclusive particle
-* が: Identifier particle
+* は: Topic particle, can be thought of as saying "on the topic of"
+* も: Inclusive particle, can only be used for similar states (both positive and negative).
+* が: Identifier particle, always answers a silent question, can be thought of as saying "the one"
