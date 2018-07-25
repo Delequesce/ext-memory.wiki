@@ -1,8 +1,8 @@
 ### 7/23/18
 
-* Work: 2:00, 5:00
-* Japanese:
-* Projects:
-* Gym:
-* Games/Movies: 
+* Work: 7:00
+* Japanese: 0:30
+* Projects: 0:00
+* Gym: 3:00
+* Games/Movies: 0:00
 
