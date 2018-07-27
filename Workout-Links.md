@@ -1,0 +1,1 @@
+[Muscle Fiber Type Compositions](https://www.strengthandconditioningresearch.com/hypertrophy/muscle-fiber-type/#3)
