@@ -125,6 +125,9 @@ Ankle: 101
 Notes: 
 1. No issues
 
+### 7/30/18
+To get a better idea of how the input recruitment curves will affect the actual resultant moment vectors, I decided to find pre-saturation cutoff points for each contact in 3d space. This was done by plotting the second derivative of the RCs against each other and finding the last maxes/mins (where the graph would start to enter the saturation region). The lowest PW minimum of the 3 plots was chosen as the cutoff.  
+
 ## Circuit Design
 
 ### 7/3/18
