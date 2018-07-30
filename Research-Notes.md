@@ -128,6 +128,12 @@ Notes:
 ### 7/30/18
 To get a better idea of how the input recruitment curves will affect the actual resultant moment vectors, I decided to find pre-saturation cutoff points for each contact in 3d space. This was done by plotting the third derivative of the RCs against each other and finding the peaks (where the graph would start to enter the saturation region, point of maximal acceleration towards a different direction). The lowest PW minimum of the 3 plots was chosen as the cutoff.
 
+Rerun Optimization: 
+* Left:
+  * PF: PW = [9, 139, 78] -> [4.20, 4.90, 2.90, 5.40, 9.40, 0.10]
+
+>> 
+
 ## Circuit Design
 
 ### 7/3/18
