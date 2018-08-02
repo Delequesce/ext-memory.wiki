@@ -131,8 +131,8 @@ To get a better idea of how the input recruitment curves will affect the actual 
 Rerun Optimization: 
 * Left:
   * PF: PW = [9, 139, 78] -> [4.20, 4.90, 2.90, 5.40, 9.40, 0.10]
-
->> 
+* Right:
+  * PF: PW = [28, 10, 32] -> [1.10, 0.20, 1.40, 1.40, 4.70, 0.00]
 
 ## Circuit Design
 
