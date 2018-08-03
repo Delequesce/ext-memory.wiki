@@ -155,7 +155,7 @@ Mechanical Design Specs:
 * 25 pin D-Connector
   * Screw Hole: #4 
   * Screw Hole Distance: 
-  * Cutout Dimensions: 422 mil x 1623 mil  
+  * Cutout Dimensions: 433 mil x 1623 mil  
 * Rocker Switch
   * Cutout Dimensions: 15 mm x 21 mm (13 x 18.6)
 * Push Button Switch
