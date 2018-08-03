@@ -162,3 +162,18 @@ Mechanical Design Specs:
   * Cutout Dimensions: 6 mm x 6 mm 
 * LED
   * Hole Diameter: 
+
+## Upper Sciatic Intraoperative
+
+Muscles to Instrument: (Max Isometric Forces)
+* Ankle Muscles
+  * PL
+  * TA
+  * MG-1113N (strongest of two gastrocs, lateral is 488N)  
+  * Soleus 
+* Hamstrings 
+  * SM-1030N
+  * BF Long-717N
+  * Posterior Adductor-440N (ST is only-328N)
+  * BF Short-402N
+  
