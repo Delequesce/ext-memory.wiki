@@ -134,6 +134,17 @@ Rerun Optimization:
 * Right:
   * PF: PW = [28, 10, 32] -> [1.10, 0.20, 1.40, 1.40, 4.70, 0.00]
 
+### 8/15/18
+IST-04 was tested with 3s ramps, two per contact, with 30 evenly spaced pulse width points and 10s between the end of one ramp and the beginning of the next. The results of each ramp were averaged and plotted in 3D moment space. 
+
+Left:
+Knee: 134
+Ankle: 103
+Right:
+Knee: 137
+Ankle: 105
+
+
 ## Circuit Design
 
 ### 7/3/18
