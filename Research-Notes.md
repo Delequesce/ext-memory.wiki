@@ -107,24 +107,6 @@ The format is [F2, F8, T8] -> [Ext, Int, Inv, Ev, PF, DF]
 ### Processing
 In general, data was binned for each trial before averaging across multiple trials. 
 
-## Deconvolution Experiments
-
-### 7/9/18
-Left:
-Knee angle: 135
-Ankle: 105
-
-Notes:
-1. Short ramp indicates 1s up 1s down. Normal was set to 3/3. This was only for the first set.
-2. Left tetanic overlap was done twice because data on xPC was not saved the first time. 
-
-Right:
-Knee angle: 135
-Ankle: 101
-
-Notes: 
-1. No issues
-
 ### 7/30/18
 To get a better idea of how the input recruitment curves will affect the actual resultant moment vectors, I decided to find pre-saturation cutoff points for each contact in 3d space. This was done by plotting the third derivative of the RCs against each other and finding the peaks (where the graph would start to enter the saturation region, point of maximal acceleration towards a different direction). The lowest PW minimum of the 3 plots was chosen as the cutoff.
 
@@ -144,6 +126,23 @@ Right:
 Knee: 137
 Ankle: 105
 
+## Deconvolution Experiments
+
+### 7/9/18
+Left:
+Knee angle: 135
+Ankle: 105
+
+Notes:
+1. Short ramp indicates 1s up 1s down. Normal was set to 3/3. This was only for the first set.
+2. Left tetanic overlap was done twice because data on xPC was not saved the first time. 
+
+Right:
+Knee angle: 135
+Ankle: 101
+
+Notes: 
+1. No issues
 
 ## Circuit Design
 
