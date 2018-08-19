@@ -119,12 +119,12 @@ Rerun Optimization:
 ### 8/15/18
 IST-04 was tested with 3s ramps, two per contact, with 30 evenly spaced pulse width points and 10s between the end of one ramp and the beginning of the next. The results of each ramp were averaged and plotted in 3D moment space. 
 
-Left:
-Knee: 134
-Ankle: 103
-Right:
-Knee: 137
-Ankle: 105
+Left:  
+Knee: 134  
+Ankle: 103  
+Right:  
+Knee: 137  
+Ankle: 105  
 
 ## Deconvolution Experiments
 
