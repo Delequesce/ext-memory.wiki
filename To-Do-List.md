@@ -8,6 +8,7 @@
 * Add Error Bars to Plots (where available)
 * Scale Moments by Body Weight 
 * Work on Real-time 3D controller
+* Edit code to start steering at threshold and adjust ramp times 
 
 ### Deconvolution
 * Finish analyzing data for non-overlap case
