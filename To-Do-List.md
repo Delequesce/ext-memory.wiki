@@ -1,7 +1,7 @@
 # Research
 
 ### Moment Transducer
-* Talk to Aiden
+* Get Code and Files Together
 * Put Documents on S:/ Drive
 
 ### Vector Steering
