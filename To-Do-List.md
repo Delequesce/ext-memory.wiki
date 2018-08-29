@@ -1,11 +1,24 @@
 # Research
-* Complete Vector Steering Analysis from May
-* Read Selected Papers
+
+### Moment Transducer
+* Talk to Aiden
+* Put Documents on S:/ Drive
+
+### Vector Steering
+* Add Error Bars to Plots (where available)
+* Scale Moments by Body Weight 
+* Work on Real-time 3D controller
+
+### Deconvolution
+* Finish analyzing data for non-overlap case
+
+### Intraoperative
+* Update/Test code
+* Assemble and Test Preamp 
+* Review instrumentation sites
+
+### Administrative/Other
 * Schedule Committee Meeting
-* Complete Tasks for Kristen
-  * Update SOP and get signed
-  * Schedule ARF Training 
-
-# [Project Lancer](https://github.com/ryry0/project-lancer/wiki)
-
-# [Workout Tracker](https://github.com/Delequesce/WorkoutTracker/wiki/Workout-Tracker)
+* Talk to Dr. Ansari about ANA registration
+* Get Dr. Yu to sign petition
+* Read Papers
