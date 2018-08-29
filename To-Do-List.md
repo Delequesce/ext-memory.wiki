@@ -18,6 +18,7 @@
 * Assemble and Test Preamp 
 * Review instrumentation sites
 * Update Consent Forms
+* Get gear ready and sterilized
 
 ### Administrative/Other
 * Schedule Committee Meeting
