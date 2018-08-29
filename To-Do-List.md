@@ -17,9 +17,11 @@
 * Update/Test code
 * Assemble and Test Preamp 
 * Review instrumentation sites
+* Update Consent Forms
 
 ### Administrative/Other
 * Schedule Committee Meeting
 * Talk to Dr. Ansari about ANA registration
+* Complete Metro Training/Background Check
 * Get Dr. Yu to sign petition
 * Read Papers
