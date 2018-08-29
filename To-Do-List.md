@@ -1,7 +1,7 @@
 # Research
 
 ### Moment Transducer
-* Get Code and Files Together
+* Get Code and Files Together for Tuesday
 * Put Documents on S:/ Drive
 
 ### Vector Steering
