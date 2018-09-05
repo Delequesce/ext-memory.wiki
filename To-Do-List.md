@@ -1,7 +1,6 @@
 # Research
 
 ### Moment Transducer
-* Get Code and Files Together for Tuesday
 * Put Documents on S:/ Drive
 
 ### Vector Steering
@@ -25,4 +24,5 @@
 * Talk to Dr. Ansari about ANA registration
 * Complete Metro Training/Background Check
 * Get Dr. Yu to sign petition
-* Read Papers
+* Complete T32 Requirements
+* Book Flight for BMES
