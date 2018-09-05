@@ -173,6 +173,19 @@ Mechanical Design Specs:
 * LED
   * Hole Diameter: 
 
+Order of Assembly:
+0. Make Cutout for Ground Connection. 
+1. Solder Flexible lengths of wire to the ends of the push button (just the two connected terminals) and the LED (order matters). 
+2. Carefully apply super glue around the edge of the LED and button inserts to fix to top box.
+3. Insert Connectors at all corners (loose)
+4.  Solder wires to the board and fix board to connectors.
+5. Place remaining connectors and solder once all are affixed.
+6. Slide switch into slot (with wires attached) and then solder to board. 
+7. Slide D connector into slot and then solder to board. 
+8. Solder batter connector to board and then attach to battery. 
+9. Screw nuts onto four outer screws about half way and then line the outside of the nuts with a small amount of glue. Close the box and let sit until glue dries. 
+
+
 ## Upper Sciatic Intraoperative
 
 Muscles to Instrument: (Max Isometric Forces)
