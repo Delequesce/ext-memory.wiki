@@ -14,7 +14,7 @@
 
 ### Intraoperative
 * Update/Test code
-* Assemble and Test Preamp 
+* Test Preamp 
 * Review instrumentation sites
 * Update Consent Forms
 * Get gear ready and sterilized
@@ -24,5 +24,4 @@
 * Talk to Dr. Ansari about ANA registration
 * Complete Metro Training/Background Check
 * Get Dr. Yu to sign petition
-* Complete T32 Requirements
 * Book Flight for BMES
