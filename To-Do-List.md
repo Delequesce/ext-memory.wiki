@@ -15,9 +15,7 @@
 ### Intraoperative
 * Update/Test code
 * Test Preamp 
-* Review instrumentation sites
 * Update Consent Forms
-* Get gear ready and sterilized
 
 ### Neurology
 * ANA Poster 
