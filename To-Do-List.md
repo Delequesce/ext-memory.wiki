@@ -19,9 +19,13 @@
 * Update Consent Forms
 * Get gear ready and sterilized
 
+### Neurology
+* ANA Poster 
+
 ### Administrative/Other
 * Schedule Committee Meeting
-* Talk to Dr. Ansari about ANA registration
+* ANA registration
 * Complete Metro Training/Background Check
 * Get Dr. Yu to sign petition
-* Book Flight for BMES
+
+
