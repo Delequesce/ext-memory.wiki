@@ -17,6 +17,9 @@
 * Test Preamp 
 * Update Consent Forms
 
+### Upper Sciatic Modelling
+* Choose and learn software 
+
 ### Neurology
 * ANA Poster 
 
