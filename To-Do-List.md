@@ -25,7 +25,6 @@
 
 ### Administrative/Other
 * Schedule Committee Meeting
-* ANA registration
 * Complete Metro Training/Background Check
 * Get Dr. Yu to sign petition
 
