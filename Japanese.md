@@ -4,6 +4,7 @@ Links:
 * [Google Translate](https://www.google.com/search?q=google+translate&rlz=1C1CHBD_enUS797US797&oq=google+tra&aqs=chrome.0.0j69i57j0l4.3040j0j1&sourceid=chrome&ie=UTF-8)
 * [Radical List](https://en.wikipedia.org/wiki/List_of_kanji_radicals_by_frequency)
 * [Radical Explanations](https://www.tofugu.com/japanese/kanji-radicals-mnemonic-method/)
+* [Awesome Anki Styling](https://medshamim.com/med/how-to-design-beautiful-anki-cards)
 ## Grammar
 
 #### Particles
