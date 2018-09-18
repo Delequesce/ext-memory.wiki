@@ -23,3 +23,5 @@ KKT conditions are written out for any kind of primal-dual method as follows:
 The two main methods for solving these kinds of problems violate/solve for one of the conditions. The **simplex** method holds true the first 3 and solves the 4th, whereas the interior point method holds 1, 2, 4 and solves 3.  
  
 The simplex method has $2^n$ worst case operations, whereas the interior point method can be solved in polynomial time. 
+
+For the interior point method, $x_is_i = \tau$ and $\tau$ is slowly decreased at each iteration to move the current $x^*$ estimator towards the edges of the feasible set. 
