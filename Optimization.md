@@ -1,6 +1,6 @@
 ## Interior Point Method
 
-[Helpful Video](https://www.youtube.com/watch?v=zm4mfr-QT1E)
+[Helpful Video](https://www.youtube.com/watch?v=zm4mfr-QT1E)  
 [Primal Dual Lecture](https://www.youtube.com/watch?v=rSN5UvP0weE)
 
 #### Slack Variables
