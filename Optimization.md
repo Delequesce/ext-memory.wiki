@@ -20,4 +20,6 @@ KKT conditions are written out for any kind of primal-dual method as follows:
 3. Complementary Slackness: $x_is_i = 0$
 4. Non-negativity: $x_i, s_i \geq 0$
 
-The two main methods for solving these kinds of problems violate/solve for one of the conditions. The **simplex** method holds true the first 3 and solves the 4th, whereas the interior point method holds 1, 2, 4 and solves 3. 
+The two main methods for solving these kinds of problems violate/solve for one of the conditions. The **simplex** method holds true the first 3 and solves the 4th, whereas the interior point method holds 1, 2, 4 and solves 3.  
+ 
+The simplex method has 2^n worst case operations, whereas the interior point method can be solved in polynomial time. 
