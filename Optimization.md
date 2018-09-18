@@ -30,4 +30,4 @@ For the interior point method, $x_is_i = \tau$ and $\tau$ is slowly decreased at
 1. Short Path Following
    * Generates a point in the N2 neighborhood and then uses a short newton step to try to hit a point on the central path (with a decreased $\mu (s, x) = \frac{s^Tx}{n}$)
 2. Long Step Algorithm
-   * Same as short step, but allows for $N_{-\infty}$ points and uses an optimal line search to pick a point. 
+   * Same as short step, but allows for $N_{-\infty}$ points and uses an optimal line search to pick a point. It is theoretically slower, but in practice works better than the short step.  
