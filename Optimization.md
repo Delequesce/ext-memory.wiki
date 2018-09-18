@@ -1,7 +1,7 @@
 ## Interior Point Method
 
 [Helpful Video](https://www.youtube.com/watch?v=zm4mfr-QT1E)
-
+[Primal Dual Lecture](https://www.youtube.com/watch?v=rSN5UvP0weE)
 
 #### Slack Variables
 An optimization problem must first be converted to standard form via the use of **slack variables**. This can be added to the inequality equations to form standard equality equations. $s \geq 0$ as well. 
