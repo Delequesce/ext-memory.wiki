@@ -27,5 +27,7 @@ The simplex method has $2^n$ worst case operations, whereas the interior point m
 For the interior point method, $x_is_i = \tau$ and $\tau$ is slowly decreased at each iteration to move the current $x^*$ estimator towards the edges of the feasible set. In reality, an N2 norm neighborhood describes how close to the central path the different x and s values must be (i.e., how close their product is to $\tau$). 
 
 #### ALgorithms
-1. Short Path Follwing
-   * Generates a point in the N2 neighborhood and then uses a short newton step to try to hit a point on the central path (with a decreased $\mu (s, x) = \frac{s^Tx}{n}$
+1. Short Path Following
+   * Generates a point in the N2 neighborhood and then uses a short newton step to try to hit a point on the central path (with a decreased $\mu (s, x) = \frac{s^Tx}{n}$)
+2. Long Step Algorithm
+   * Same as short step, but allows for $N_{-\infty}$ points and uses an optimal line search to pick a point. 
