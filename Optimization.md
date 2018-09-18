@@ -24,4 +24,8 @@ The two main methods for solving these kinds of problems violate/solve for one o
  
 The simplex method has $2^n$ worst case operations, whereas the interior point method can be solved in polynomial time. 
 
-For the interior point method, $x_is_i = \tau$ and $\tau$ is slowly decreased at each iteration to move the current $x^*$ estimator towards the edges of the feasible set. 
+For the interior point method, $x_is_i = \tau$ and $\tau$ is slowly decreased at each iteration to move the current $x^*$ estimator towards the edges of the feasible set. In reality, an N2 norm neighborhood describes how close to the central path the different x and s values must be (i.e., how close their product is to $\tau$). 
+
+#### ALgorithms
+1. Short Path Follwing
+   * Generates a point in the N2 neighborhood and then uses a short newton step to try to hit a point on the central path (with a decreased $\mu (s, x) = \frac{s^Tx}{n}$
