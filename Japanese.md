@@ -14,7 +14,7 @@ Links:
 * も: Inclusive particle, can only be used for similar states (both positive and negative). It goes after the second noun.
 * が: Identifier particle, always answers a silent question, can be thought of as saying "the one"
 
-#### States of being
+#### States of Being
 * だ-declarative
 * じゃない-negative
 * だった-past
@@ -35,3 +35,6 @@ The phrase あまり-not really/very can be put in front of an adjective in the 
 Na adjectives that end in hirigana i. 
 * きれい-pretty/clean
 * 嫌い-dislikable
+Other:
+* いい-good. Conjugation derived from old form よい. Otherwise conjugated like a normal i-adjective. 
+* かっこいい-cool. Same as above since it is a portmanteau of sorts. 
