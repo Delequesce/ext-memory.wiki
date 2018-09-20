@@ -38,3 +38,11 @@ Na adjectives that end in hirigana i.
 Other:
 * いい-good. Conjugation derived from old form よい. Otherwise conjugated like a normal i-adjective. 
 * かっこいい-cool. Same as above since it is a portmanteau of sorts. 
+
+#### Verbs
+Verbs either are classified as u-verbs or ru-verbs:
+* ru-verbs: Always end in る. If the vowel preceding it is an i or e sound, it is most likely a る verb.
+* u-verbs: End in a u sound, which includes る. If the vowel preceding is an a, o, or u sound, it is most likely a u-verb.
+
+##### Exceptions
+* 
