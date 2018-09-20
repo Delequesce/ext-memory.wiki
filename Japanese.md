@@ -19,5 +19,7 @@ Links:
   * な-na: Have to have na between the adjective and the modified noun. If they end in an i sound, it is always in Kanji, except for a few cases (see below). 
   * い-i: Can be used normally, end in an i sound.
 
+Notes: You can even use whole adjective phrases (e.g "who likes fish") as modifiers (E.g. "Person who likes fish")
+
 ##### Special Cases
 * きれい-pretty/clean: Na adjective that ends in hirigana i. 
