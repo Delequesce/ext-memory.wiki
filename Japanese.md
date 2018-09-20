@@ -11,7 +11,7 @@ Links:
 
 #### Particles
 * は: Topic particle, can be thought of as saying "on the topic of"
-* も: Inclusive particle, can only be used for similar states (both positive and negative).
+* も: Inclusive particle, can only be used for similar states (both positive and negative). It goes after the second noun.
 * が: Identifier particle, always answers a silent question, can be thought of as saying "the one"
 
 #### Adjectives
