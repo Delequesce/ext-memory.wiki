@@ -14,12 +14,24 @@ Links:
 * も: Inclusive particle, can only be used for similar states (both positive and negative). It goes after the second noun.
 * が: Identifier particle, always answers a silent question, can be thought of as saying "the one"
 
+#### States of being
+* だ-declarative
+* じゃない-negative
+* だった-past
+* じゃなかった-past negative
+
 #### Adjectives
 * There are two types of adjectives: 
   * な-na: Have to have na between the adjective and the modified noun. If they end in an i sound, it is always in Kanji, except for a few cases (see below). 
-  * い-i: Can be used normally, end in an i sound.
+  * い-i: Can be used normally, end in an i sound. You cannot use the declarative だ with i-adjectives. 
 
 Notes: You can even use whole adjective phrases (e.g "who likes fish") as modifiers (E.g. "Person who likes fish")
 
+The phrase あまり-not really/very can be put in front of an adjective in the negative to modify it further. 
+* 値段が高いレストランはあまり好きじゃない  
+-Don’t like high price restaurants very much.
+
 ##### Special Cases
-* きれい-pretty/clean: Na adjective that ends in hirigana i. 
+Na adjectives that end in hirigana i. 
+* きれい-pretty/clean
+* 嫌い-dislikable
