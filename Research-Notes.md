@@ -146,8 +146,9 @@ Notes:
 1. No issues
 
 ### Vector Controller
-[BNC-2110 Manual](http://www.ni.com/pdf/manuals/372121f.pdf)
+[BNC-2110 Manual](http://www.ni.com/pdf/manuals/372121f.pdf)  
 [NI-6251 Manual](http://www.ni.com/pdf/manuals/375213c.pdf)
+[Floating Points](http://www.toves.org/books/float/#s2)
 
 ## Circuit Design
 
