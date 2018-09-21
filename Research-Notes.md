@@ -5,6 +5,7 @@
 [Vector Steering](#vector-steering)  
 [Deconvolution](#deconvolution-experiments)  
 [Circuit Design](#circuit-design)
+[Vector Controller](#vector-controller]
 
 ## Vector Steering
 
@@ -144,6 +145,10 @@ Ankle: 101
 Notes: 
 1. No issues
 
+### Vector Controller
+[BNC-2110 Manual](http://www.ni.com/pdf/manuals/372121f.pdf)
+[NI-6251 Manual](http://www.ni.com/pdf/manuals/375213c.pdf)
+
 ## Circuit Design
 
 ### 7/3/18
@@ -184,7 +189,6 @@ Order of Assembly:
 7. Slide D connector into slot and then solder to board. 
 8. Solder batter connector to board and then attach to battery. 
 9. Screw nuts onto four outer screws about half way and then line the outside of the nuts with a small amount of glue. Close the box and let sit until glue dries. 
-
 
 ## Upper Sciatic Intraoperative
 
