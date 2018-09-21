@@ -4,7 +4,7 @@
 ## Table of Contents
 [Vector Steering](#vector-steering)  
 [Deconvolution](#deconvolution-experiments)  
-[Circuit Design](#circuit-design)
+[Circuit Design](#circuit-design)  
 [Vector Controller](#vector-controller]
 
 ## Vector Steering
