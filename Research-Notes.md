@@ -5,7 +5,7 @@
 [Vector Steering](#vector-steering)  
 [Deconvolution](#deconvolution-experiments)  
 [Circuit Design](#circuit-design)  
-[Vector Controller](#vector-controller]
+[Vector Controller](#vector-controller)
 
 ## Vector Steering
 
