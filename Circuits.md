@@ -12,6 +12,12 @@ For recording, non-differential signals often need to be isolated to prevent **g
 
 ## DSP
 
+#### Complex Division
+Division in the frequency domain (where signals are complex numbers), must be done through complex division. 
+![Complex Divison](https://github.com/Delequesce/ext-memory/blob/master/Images/ComplexDivision.PNG)
+
+#### Filters
+
 [Very Good Resource](http://www.dspguide.com/pdfbook.htm)
 
 The cutoff frequency of a filter depends on the radial distance between a pole and the origin. Any poles placed along a circle at a certain radius away from the center of the real-imaginary axis will produce the same cutoff frequency. Increasing the cutoff frequency means moving the poles further away from the origin. 
