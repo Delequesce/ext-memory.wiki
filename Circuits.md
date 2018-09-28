@@ -14,7 +14,7 @@ For recording, non-differential signals often need to be isolated to prevent **g
 
 #### Complex Division
 Division in the frequency domain (where signals are complex numbers), must be done through complex division. 
-![Complex Divison](https://github.com/Delequesce/ext-memory/blob/master/Images/ComplexDivision.PNG)
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/ComplexDivision.PNG" width = "500">
 
 #### Filters
 
