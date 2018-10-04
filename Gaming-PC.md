@@ -10,3 +10,6 @@
 ### Overclocking
 * [msi afterburner](https://www.msi.com/page/afterburner)
 * [Guide](https://lifehacker.com/how-to-overclock-your-video-card-and-boost-your-gaming-30799346)
+
+### Everything
+[Amazing Reference](http://www.logicalincrements.com/)
