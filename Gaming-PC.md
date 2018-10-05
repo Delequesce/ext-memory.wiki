@@ -12,7 +12,7 @@
 * [Guide](https://lifehacker.com/how-to-overclock-your-video-card-and-boost-your-gaming-30799346)
 
 ### Everything
-[Amazing Reference](http://www.logicalincrements.com/)
+[Amazing Reference](http://www.logicalincrements.com/)  
 [Bottleneck Calculator](https://thebottlenecker.com/calculator)
 
 Graphics Card: GTX 1070 or 1070Ti ($380/$430).  
