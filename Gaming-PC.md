@@ -15,7 +15,7 @@
 [Amazing Reference](http://www.logicalincrements.com/)
 
 Graphics Card: GTX 1070 or 1070Ti ($380/$430).  
-Processor: RS 2600 ($160).  
+Processor: RS 2600-3.3GHz, 6/12 cores ($160).  
 RAM: 8GH DDR4 ($70).  
 Motherboard: ($90).  
 HDD: 1TB ($38).  
