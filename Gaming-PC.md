@@ -13,6 +13,7 @@
 
 ### Everything
 [Amazing Reference](http://www.logicalincrements.com/)
+[Bottleneck Calculator](https://thebottlenecker.com/calculator)
 
 Graphics Card: GTX 1070 or 1070Ti ($380/$430).  
 Processor: RS 2600-3.3GHz, 6/12 cores ($160).  
