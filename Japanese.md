@@ -6,7 +6,8 @@ Links:
 * [Radical List](https://en.wikipedia.org/wiki/List_of_kanji_radicals_by_frequency)
 * [Radical Explanations](https://www.tofugu.com/japanese/kanji-radicals-mnemonic-method/)
 * [Awesome Anki Styling](https://medshamim.com/med/how-to-design-beautiful-anki-cards)
-* [Chinese but good for radicals](https://dictionary.writtenchinese.com/worddetail/qin/19958/1/1)
+* [Chinese but good for radicals](https://dictionary.writtenchinese.com/worddetail/qin/19958/1/1)  
+* [Sentences](https://iknow.jp/courses/566921)
 ## Grammar
 
 #### Particles
