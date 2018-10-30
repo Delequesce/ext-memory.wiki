@@ -1,11 +1,15 @@
 In closed loop control, the output of the **plant** is fed back through some sort of **sensor** and compared with a **reference signal** to generate an **error signal**. This error signal is then run through a control to generate the input to the plant.   
 
 ### Root Locus
+[Root Locus Video](https://www.youtube.com/watch?v=eTVddYCeiKI&index=22&list=PLUMWjy5jgHK1NC52DXXrriwihVrYZKqjk)  
+
 The **root locus method** is a technique for understanding the effect of a changing parameter in the transfer function on the system behavior. In the s-plane, the **damping ratio** is constant for lines radiating from the origin to the left (counter clockwise), $\zeta = cos(\phi)$. You can think of a transfer function for a spring mass damper system: $\frac{1}{s^2 + bs + 1}$, where $b$ is your damping coefficient. Increasing b from 0 to 2 will move the poles of the system from $\pm j$ to a $-1, -1$, from the imaginary to the real axis. It will do so around a constant radius curve, which represents the changing damping ratio. Normal rlocus plots will show the effect of changing system feedback gain on the poles and damping. In order to test any parameter's effects, you have to rewrite the characteristic equation: 
 
 For $G(s) = \frac{1}{s^3 + 4s^2 + ks + 1}$:  
 
 $s^3 + 4s^2 + ks + 1 = s^3 + 4s^2 + 1 + ks = 1 + k\frac{s}{s^3 + 4s^2 + 1}$, where you now have a new $G(s)$ for the closed loop feedback gain equation: $\frac{G(s)}{1+kG(s)}$ 
+
+The closed loop poles will travel to the zeros of G(s) as k increases from 0 to infinity. If a pole doesn't have a zero, it goes to infinity, if there are too many zeros, the pole comes from infinity. 
 
 The Damping Ratio describes how rapidly oscillations in a perturbed system decay. 
 
