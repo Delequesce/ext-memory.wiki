@@ -11,7 +11,7 @@ $s^3 + 4s^2 + ks + 1 = s^3 + 4s^2 + 1 + ks = 1 + k\frac{s}{s^3 + 4s^2 + 1}$, whe
 
 The closed loop poles will travel to the zeros of G(s) as k increases from 0 to infinity. If a pole doesn't have a zero, it goes to infinity, if there are too many zeros, the pole comes from infinity. 
 
-The Damping Ratio $\zeta$ describes how rapidly oscillations in a perturbed system decay. It is the same as the $\zeta$ that determines if a system is underdamped, critically damped, etc. Critical Damping means that the poles lie on the real axis (i.e. no imaginary poles, damping ration = 1). 
+The Damping Ratio $\zeta$ describes how rapidly oscillations in a perturbed system decay. It is the same as the $\zeta$ that determines if a system is underdamped, critically damped, etc. Critical Damping means that the poles lie on the real axis (i.e. no imaginary poles, damping ratio = 1). The damping ratio can be easily converted from a percent overshoot ($PO$) with this equation: $\zeta = \frac{|\ln(\frac{PO}{100})|}{\sqrt{\pi^2 + \ln^2(\frac{PO}{100})}}$. Note that the natural frequency $\omega$ does not impact the percent overshoot.  
 
 ## PID Control 
 
