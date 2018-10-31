@@ -18,7 +18,11 @@ Equation of second order system: $\frac{\omega_n^2}{s^2 + 2\zeta \omega_n + \ome
 ### Nyquist Stability
 A transfer function provides a mapping from the s plane to another plane (w). When you take a closed contour of points in the s domain, it also forms a closed contour in the w domain. The point in the w-domain has magnitude proportional to the magnitude of the zeros divided by the magnitude of the poles, and phase equal to the phase of the zeros minus the phase of the poles. Thus, when you map a contour around a set of poles and zeroes, you can tell the distribution of poles and zeros within based on the number of clockwise (zeros) or counterclockwise (poles) turns around the origin. 
 
-This can be done for the entire right half plane in order to determine stability. Because the contour from infinity on the imaginary axis to infinity on the real axis maps to a single point, one only has to map the imaginary (s = jw) axis. 
+This can be done for the entire right half plane in order to determine stability. Because the contour from infinity on the imaginary axis to infinity on the real axis maps to a single point, one only has to map the imaginary ($s = j\omega$) axis. To do this, you really only need 4 points:
+1. Where $\omega = 0$
+2. Where $\omega = \infty$
+3. Real axis intercept in w-plane
+4. Imaginary axis intercept in w-plane 
 
 Note: All physically realizable systems are either **strictly proper** (higher order denominator than numerator) or **proper** (same). A not proper system cannot be appropriately mapped to the w plane in the same manner. 
 
