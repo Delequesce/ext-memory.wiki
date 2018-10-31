@@ -13,7 +13,14 @@ The closed loop poles will travel to the zeros of G(s) as k increases from 0 to 
 
 The Damping Ratio $\zeta$ describes how rapidly oscillations in a perturbed system decay. It is the same as the $\zeta$ that determines if a system is underdamped, critically damped, etc. Critical Damping means that the poles lie on the real axis (i.e. no imaginary poles, damping ratio = 1). The damping ratio can be easily converted from a percent overshoot ($PO$) with this equation: $\zeta = \frac{|\ln(\frac{PO}{100})|}{\sqrt{\pi^2 + \ln^2(\frac{PO}{100})}}$. Note that the natural frequency $\omega_0$ does not impact the percent overshoot. It only moves the poles farther from the origin along a straight line. 
 
-Equation of second order system: $\frac{\omega_n^2}{s^2 + 2\zeta \omega_n + \omega_n^2}$ 
+Equation of second order system: $\frac{\omega_n^2}{s^2 + 2\zeta \omega_n + \omega_n^2}$ The design requirements presented here only really work for a second order system (partially why we divide things into second-order sections (SOS)). 
+
+### Nyquist Stability
+A transfer function provides a mapping from the s plane to another plane (w). When you take a closed contour of points in the s domain, it also forms a closed contour in the w domain. The point in the w-domain has magnitude proportional to the magnitude of the zeros divided by the magnitude of the poles, and phase equal to the phase of the zeros minus the phase of the poles. Thus, when you map a contour around a set of poles and zeroes, you can tell the distribution of poles and zeros within based on the number of clockwise (zeros) or counterclockwise (poles) turns around the origin. 
+
+This can be done for the entire right half plane in order to determine stability. Because the contour from infinity on the imaginary axis to infinity on the real axis maps to a single point, one only has to map the imaginary (s = jw) axis. 
+
+Note: All physically realizable systems are either **strictly proper** (higher order denominator than numerator) or **proper** (same). A not proper system cannot be appropriately mapped to the w plane in the same manner. 
 
 ## PID Control 
 
