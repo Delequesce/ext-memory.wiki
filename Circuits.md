@@ -16,6 +16,10 @@ For recording, non-differential signals often need to be isolated to prevent **g
 Division in the frequency domain (where signals are complex numbers), must be done through complex division. 
 <img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/ComplexDivision.PNG" width = "500">
 
+#### Second Order Systems
+
+[Helpful Equations](https://www.egr.msu.edu/classes/me451/jchoi/2007/handouts/ME451_S07_lecture17.pdf)
+
 #### Filters
 
 [Very Good Resource](http://www.dspguide.com/pdfbook.htm)
