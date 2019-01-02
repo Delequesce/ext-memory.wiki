@@ -8,9 +8,12 @@ When p and n type semiconductors are placed next to one another, a large gradien
 
 When an extrinsic electric field is applied across the junction to oppose the built in potential, this is known as putting the material in **forward bias** This means that the positive terminal would be connected to the p side and the negative terminal would be connected to the n side. This allows holes and electrons to continue to flow. If the junction is **reverse-biased**, the built-in potential is reinforced and current doesn't flow. This forms a basic diode that only allows current in one direction. 
 
-### PIN Diode
+#### PIN Diode
 A pn diode with an intrinsic region in between the p and n sides. This creates a much larger depletion region between the two sides across the intrinsic layer. In forward bias, holes and electrons will move from the p and n regions to the i region. Not all of them will recombine however, and there will be a finite amount of stored charge. This charge is proportional to the forward bias current: $Q =I_f\tau$, where $\tau$ is the recombination time. The resistance of the region is inversely proportional to charge and thus bias current, meaning that RF attenuation can be controlled via changing the DC bias. At low frequencies, it acts similar to a PN diode, except at frequencies below the transit time frequency $f_\tau = \frac{1300}{W^2}$. 
 
-In reverse bias, the PIN diode acts as a parallel plate capacitor described by $C = \frac{\epsilon A}{W}$. This is because reverse bias depletes the i region of carriers, and the recombined areas of charge on the p and n sides are sufficiently far away due to the large i region. 
+In reverse bias, the PIN diode acts as a parallel plate capacitor described by $C = \frac{\epsilon A}{W}$. This is because reverse bias depletes the i region of carriers, and the recombined areas of charge on the p and n sides are sufficiently far away due to the large i region. PIN diodes are often used for microwave or RF switching circuits, which switch much faster than RF relays.
 
  [PIN Diode Fundamentals](https://www.microsemi.com/document-portal/doc_view/134814-micronote-701-pin-diode-fundamentals)
+
+#### Step Recovery Diode
+This is a modification of the PIN diode where the doping level is decreased as the junction is approached, forming a more gradual intrinsic layer. This is done to reduce switching time due to the reduced amount of stored charge in forward bias. 
