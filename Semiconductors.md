@@ -25,3 +25,4 @@ This is a modification of the PIN diode where the doping level is decreased as t
 #### Bipolar Junction Transistor (BJT)
 This is composed of either an npn or pnp structure, with a small base current in the middle region that affects the current moving from one side to the other (emitter to collector). The emitter current $I_E = I_C + I_B = I_B+\beta I_B$. 
 
+<img src = "https://github.com/Delequesce/ext-memory/blob/Master/Images/BJT.png" width = "400">
