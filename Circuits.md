@@ -1,3 +1,5 @@
+* [Semiconductors](#semiconductors)
+
 ## Basics
 
 Kirchhoff's Current Law: Sum of currents at a node is 0.  
