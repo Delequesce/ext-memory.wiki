@@ -23,6 +23,8 @@ This is a modification of the PIN diode where the doping level is decreased as t
 ## Transistors
 [Tranistor Basics](http://hyperphysics.phy-astr.gsu.edu/hbase/Solids/trans.html#c1)
 #### Bipolar Junction Transistor (BJT)
-This is composed of either an npn or pnp structure, with a small base current in the middle region that affects the current moving from one side to the other (emitter to collector). The emitter current $I_E = I_C + I_B = I_B+\beta I_B$. 
+This is composed of either an npn or pnp structure, with a small base current in the middle region that affects the current moving from one side to the other (emitter to collector). The emitter current $I_E = I_C + I_B = I_B+\beta I_B$. When the gate voltage surpasses 0.6V, electrons will flow across the depletion region into the base p region and back around to the n region. However, the lightly doped p region does not conduct much current. When the collector-emitter voltage is increased, electrons will then flow across the base through the collector, and the extra electrons provided by the collector will amplify the voltage by a large amount. The collector region generally has a very high positive voltage, which facilitates current flow when on and no current flow when off. 
+
+[Electron Flow Video](https://www.youtube.com/watch?v=jVyyHfsAfyA)
 
 <img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/BJT.png" width = "600">
