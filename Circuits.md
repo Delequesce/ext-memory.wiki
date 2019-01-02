@@ -10,6 +10,9 @@ For recording, non-differential signals often need to be isolated to prevent **g
 
 [Helpful Resource](https://electronics.stackexchange.com/questions/96354/ground-loop-for-balanced-connection)
 
+### Parasitic Capacitance
+Two conductors or electrical components close together and with different voltages may form a capacitor, which can cause an unwanted feedback pathway at high frequencies. 
+
 ## DSP
 
 #### Complex Division
