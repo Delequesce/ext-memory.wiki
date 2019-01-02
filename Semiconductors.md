@@ -13,4 +13,4 @@ A pn diode with an intrinsic region in between the p and n sides. This creates a
 
 In reverse bias, the PIN diode acts as a parallel plate capacitor described by $C = \frac{\epsilon A}{W}$. This is because reverse bias depletes the i region of carriers, and the recombined areas of charge on the p and n sides are sufficiently far away due to the large i region. 
 
- 
+ [PIN Diode Fundamentals](https://www.microsemi.com/document-portal/doc_view/134814-micronote-701-pin-diode-fundamentals)
