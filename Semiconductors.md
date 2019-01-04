@@ -10,6 +10,15 @@ When p and n type semiconductors are placed next to one another, a large gradien
 
 When an extrinsic electric field is applied across the junction to oppose the built in potential, this is known as putting the material in **forward bias** This means that the positive terminal would be connected to the p side and the negative terminal would be connected to the n side. This allows holes and electrons to continue to flow, as they are energized and neutralize the ionic field due to **ionic screening**, which is simply the reduction of an electric field due to the movement of charge carriers within it. This means the depletion region gets thinner. If the junction is **reverse-biased**, the built-in potential is reinforced and current doesn't flow. This means that the depletion region gets thicker. This forms a basic diode that only allows current in one direction. 
 
+##### Equations
+* $N_A$ and $N_D$: Hole and Electron carrier concentrations, on the order of $10^{22} electrons/m^3$
+* $n_i$: Intrinsic silicon carrier concentration,  
+* Built in potential: $\Phi_0 = V_T ln(\frac{N_A N_D}{n_i^2})$
+* Depletion Region Width: $x_n = [\frac{2K_s\epsilon_0 (\Phi_0 + V_R)}{q} \frac{N_A}{N_D(N_A+N_D)}]^{\small{1/2}}$, if doping is not the same between sides, the depletion region will extend into the more lightly doped side. If there is a huge difference, $\frac{x_n}{x_p} \cong \frac{N_A}{N_D}$.
+* Small-signal depletion capacitance: $C_j = \frac{C_{j0}}{\sqrt{1+\frac{V_R}{\Phi_0}}}$, where $C_{j0} = \sqrt{\frac{qK_s\epsilon_0 N_D}{2\Phi_0}}$. Note that this is found by taking the depletion region area and multiplying by $qN_D$ to find the total stored charge. Then, it is differentiated with respect to the reverse bias voltage $V_R$. Immobile charge can then be found by $Q = 2C_{j0}\Phi_{0}\sqrt{1+\frac{V_R}{\Phi_0}}$.
+
+
+
 #### PIN Diode
 A pn diode with an intrinsic region in between the p and n sides. This creates a much larger depletion region between the two sides across the intrinsic layer. In forward bias, holes and electrons will move from the p and n regions to the i region. Not all of them will recombine however, and there will be a finite amount of stored charge. This charge is proportional to the forward bias current: $Q =I_f\tau$, where $\tau$ is the recombination time. The resistance of the region is inversely proportional to charge and thus bias current, meaning that RF attenuation can be controlled via changing the DC bias. At low frequencies, it acts similar to a PN diode, except at frequencies below the transit time frequency $f_\tau = \frac{1300}{W^2}$. 
 
