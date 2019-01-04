@@ -30,3 +30,5 @@ This is composed of either an npn or pnp structure, with a small base current in
 <img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/BJT.png" width = "600">
 
 Carrier concentration in the base decreases linearly from emitter to collector. The collector current is produced by the minority carrier (electrons) in the base being swept across the depletion region due to the electric field there. Since the minority carrier concentration in the base $n_p(0) = n_{p0}exp\frac{V_{BE}}{V_T}$ and $I_C = qAD_n\frac{n_p(0)}{W_B}$, the amplitude of the collector current is exponentially determined by the base-emitter voltage, which is generally around 0.6V or 0.7V.  
+
+The base current is composed of two components, the movement of holes from the base to the emitter, and the movement of electrons from the emitter to the base. Since the base is lightly doped relative to the emitter, the emitter electron current dominates. Electrons move from emitter to base, and a small amount recombine with holes in the base, which are then replenished by holes from the base lead (base current). The rest of the electrons move through the collector (collector current). 
