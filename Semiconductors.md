@@ -127,6 +127,8 @@ This process is also self-aligned, allowing the production of very small, high f
 
 ## CMOS Layout and Design Rules
 
+Many dimensions in a layout mask are defined in terms of $\lambda$, which is equal to half of the gate length L. For example, to prevent shorting of the source contact and gate poly junctions (which would short the gate and source to produce an always off transistor), the two masks must be placed at least $2\lambda$ away from one another. This is due to the worst-case alignment of two masks being $1.5\lambda$, which is basically the tolerance of error when designing and producing masks and physical CMOS devices. Another failure is when the gate poly doesn't fully cross the active region, which results in a short circuit between the drain and source due to the implant of junctions in all non-masked regions. Additionally, a non-catastrophic failure can occur when the contacts due not fully overlap the active region. This can be avoided by making the active region envelop the contacts by at least $1\lambda$ on each side. 
+
 
 
 
