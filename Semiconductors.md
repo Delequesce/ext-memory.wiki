@@ -57,5 +57,20 @@ There are 3 regions of activity in a BJT. These regions are **cutoff**, **forwar
 
 Charge storage in the active region can be modeled by the [diffusion capacitance](#pn-diodes), where $C_d = \tau_b\frac{I_C}{V_T}$. In saturation, charge storage is $Q_s = \tau_s(I_B - \frac{I_C}{\beta})$, which can be simplified to $Q_s = \tau_sI_B$ because the **overdrive current** $I_B - \frac{I_C}{\beta}$ is basically just equal to the flow of holes from the base to the collector. $\tau_s$ is essentially equal to the **epitaxial region** transit time, which is the lightly doped $n^-$ region between the base and the collector. The time it takes for the majority charge to be removed and current across the BJT to shut off is $t_s = \tau_s\frac{I_B}{I_{BR}}$, where $I_{BR}$ is the reverse base current as the transistor is removing charge, and it is generally much higher than the forward base current. *Because of the drastic increase in stored charge in saturation mode, a BJT should never be used in saturation for high switching applications.* 
 
+##### Small Signal Modelling
+[Small Signal Models](https://www.allaboutcircuits.com/technical-articles/bjts-after-biasing-the-small-signal-model/)
+
+* Pi-model:
+  * The transconductance $g_m = \frac{I_C}{V_T}$, where $V_T = \frac{kT}{q}$ and is usually around 26mV at room temperature (300K). 
+  * $r_\pi = \frac{V_T}{I_B}$ and accounts for the base-emitter voltage change as a function of the base current.
+  * $r_o = \frac{V_A}{I_C}$ models the influence of collector voltage on collector current.
+  * $g_mr_o$ is generally constant within the 2,000 to 8,000 range and sets the upper limit on voltage gain for the transistor. 
+* T-model:
+  * $r_e = \frac{\alpha}{g_m}$
+
+*BJT's can have a gain that is orders of magnitude higher than a MOSFET.*
+
+The speed at which a BJT's current gain drops to unity when the small signal collector is grounded is the **speed** of the transistor $f_t$. This frequency is given by $f_t = \frac{g_m}{2\pi C_{be} + C_{cb}}$ and indicates the upper limit on transistor frequency usage. This is normally specified for a given resistor at a particular bias current. 
+
 #### CMOS Transistors
 A **Complementary Metal Oxide Semiconductor** transistor is distinguished by having a separation between the gate and the base region by way of a thick band of silicon dioxide. This creates a capacitance between the gate and the source. When the gate-source voltage $V_{GS}$ is above a certain level called the **threshold voltage** $V_{Th}$, electrons begin to collect underneath the dioxide layer. This forms a conducting channel called the **inversion channel** which will allow current to flow from the drain to the source when $V_{DS}$ is positive. The amount of stored charge is proportional to $V_{eff} = V_GS - V_{Th}$ such that the current in the **triode** or linear region is $I_D = \mu_nC_{ox}(\frac{W}{L})[(V_{eff}V_{DS}-\frac{V_{DS}^2}{2}]$ and in the saturation region is equal to $I_D = \mu_nC_{ox}(\frac{W}{L})V_{eff}^2[1+\lambda (V_{DS} - V_{eff})]$, where the $\lambda$ models the increase in channel conductance as the channel gets shortened by an increase in $V_{DS}$ beyond the saturation or **pinch-off point** and is known as **channel-length modulation**. 
