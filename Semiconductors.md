@@ -77,6 +77,8 @@ A **Complementary Metal Oxide Semiconductor** transistor is distinguished by hav
 
 ## Fabrication
 
+### CMOS
+
 #### Wafer Construction
 Metallurgic-grade silicon is created in an electrode arc furnace, but is too impure for electronics use. A silicon gas is reduced and precipitated onto singe-crystal silicon to increase the purity. Unfortunately, the resulting structure is poly-crystalline, so it has to be melted and cooled while a single-crystalline ingot is slowly extruded. To form the lightly doped substrate, heavily doped silicon is added to the melt before extraction of the ingot, which allows diffusion through the ingot, forming a lightly doped resultant ingots. These ingots are then sliced into wafers, and often **epitaxial** layers will be grown on top. Standard doping might be around $ 2 x 10^{21}$ and the resistivity would be $10\text{ - }20\Omega \cdot cm$. 
 
@@ -98,7 +100,7 @@ The **field oxide** ($SiO_2$) is grown in either a wet or a dry process.
 The photoresist is usually removed before the field oxide growth, but the silicon nitride remains. The field oxide usually expands to be much thicker. 
 
 #### Gate-oxide and Gate Formation
-The silicon nitride and thin layers of silicon dioxide in non-implant regions is removed and the gate oxide is grown in a dry-process. Donors are then implanted to adjust the transistor threshold voltages. To form the polysilicon gate, the wafer is heated and silane ($SiH_4$) gas is flowed over it. At high temperatures, this deposits single-crystal silicon, but at lower temperatures ($650 ^{\circ}C$, a non-crystalline **polysilicon** will be deposited. It is often then implanted with arsenic ions to increase conductivity. Finally, a positive photoresist masking and etching procedure will be used to remove the polysilicon in regions other than the gate. 
+The silicon nitride and thin layers of silicon dioxide in non-implant regions is removed and the gate oxide is grown in a dry-process. Donors are then implanted to adjust the transistor threshold voltages. To form the polysilicon gate, the wafer is heated and silane ($SiH_4$) gas is flowed over it. At high temperatures, this deposits single-crystal silicon, but at lower temperatures ($650 \text{ } ^{\circ}C)$, a non-crystalline **polysilicon** will be deposited. It is often then implanted with arsenic ions to increase conductivity. Finally, a positive photoresist masking and etching procedure will be used to remove the polysilicon in regions other than the gate. 
 
 #### Junction Implantation and Final Connection Steps
 Photoresist is used to protect areas other than the junctions, and the junctions of high doping are ion implanted. Because of the thick silicon dioxide on one side and the protected gate region on the other (**self-aligned**), the two junctions bounded, and very little overlaps with the gate (reducing parasitic capacitance). 
@@ -110,8 +112,20 @@ At this stage is when the aforementioned annealing process takes place, which br
 #### Variations
 * Occasionally, two wells (one for p and one for n channel transistors) are used to optimally dope each one. This is called a **twin-tub process**. 
 
+### BJT
 
+The BJT is produced through similar steps to the CMOS. 
+1. A $p^-$ substrate is implanted with $n^+$ regions where the transistors will be located. 
+2. An $n^-$ epitaxial layer is then grown on top. 
+3. The surface is etched to allow the field oxide to extend deeper into the epitaxial region for isolation.
+4. The $n^+$ collector region is implanted, which extends into the $n^+$ region underneath the epitaxial layer. 
+5. Heavily doped polysilicon is placed over the emitter, base, and collector regions. The base poly is highly doped to allow for high temperature diffusion of ions into the base to form the $p^+$ base region. 
+6. Silicon dioxide is overlayed, which forms a spacer between the base and emitter poly, allowing them to be very close for minimal base resistance. 
+7. The base is $p^-$ implanted and then the $n^+$ emitter polysilicon is implanted. The subsequent annealing process allows for diffusion of this into the base region to form the $n^+$ true emitter region. 
 
+This process is also self-aligned, allowing the production of very small, high frequency BJTs.
+
+## CMOS Layout and Design Rules
 
 
 
