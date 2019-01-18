@@ -129,6 +129,8 @@ This process is also self-aligned, allowing the production of very small, high f
 
 Many dimensions in a layout mask are defined in terms of $\lambda$, which is equal to half of the gate length L. For example, to prevent shorting of the source contact and gate poly junctions (which would short the gate and source to produce an always off transistor), the two masks must be placed at least $2\lambda$ away from one another. This is due to the worst-case alignment of two masks being $1.5\lambda$, which is basically the tolerance of error when designing and producing masks and physical CMOS devices. Another failure is when the gate poly doesn't fully cross the active region, which results in a short circuit between the drain and source due to the implant of junctions in all non-masked regions. Additionally, a non-catastrophic failure can occur when the contacts due not fully overlap the active region. This can be avoided by making the active region envelop the contacts by at least $1\lambda$ on each side. 
 
+When determining the areas and perimeters of junctions, you don't count the gate side. Thus for shared junctions, the  perimeter is usually much smaller for a given area, which lowers the capacitance. Additionally, you divide the area and perimeter between the two transistors, meaning that the junction effectively has half of the normal capacitance (kind of). 
 
+To find the threshold voltage of a given mosfet, you can simple step the gate source voltage while keeping the drain source voltage at a low level. The point at which the current passes 100nA is a good approximation of the threshold. 
 
 
