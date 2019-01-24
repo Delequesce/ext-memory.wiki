@@ -12,19 +12,22 @@
    * width of a strand of spider silk
 4. nm in length
    * Diameter of a DNA double helix
-   * Length of a sucrose molecular lattice
+   * Length of a sucrose molecule
    * Diameter of a carbon nanotube
 5. $cm^3$ in volume
    * One gram of water
-   * 
+   * A six-sided die
+   * A sugar cube
 6. $mm^3$ in volume
-   * 
-   * 
+   * A poppy seed
+   * A mustard seed
+   * A particle of regular grind coffee
 7. $\mu m^3$ in volume
-   * E. Coli Bacterium
-   * 
+   * An E. Coli Bacterium
+   * A human mitochondrial cell
+   * A grain of clay
 8. $nm^3$ in volume
-   * 40 uranium atoms
+   * 1 hemoglobin protein
    * 12 molecules of water
    * 10 potassium atoms
 9. The smallest length visible to the human eye is about 0.1mm. 
