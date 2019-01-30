@@ -5,6 +5,15 @@
 Kirchhoff's Current Law: Sum of currents at a node is 0.  
 Kirchoff's Voltage Law: Sum of voltages about a loop is 0. 
 
+#### Optocoupler
+An optocoupler is an isolation circuit in which an LED is run along-side a photo-sensing circuit allows for power transfer.
+
+#### Flyback Converter
+<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/FlybackConverter.PNG" width = "500">
+A flyback converter is an isolation circuit in which a transformer is linked to a diode and RC circuit. In the on state, the diode becomes reverse biased and the capacitor provides the current to the load during discharge. In the off state, the diode is forward biased and provides the load current an capacitor charge. 
+
+
+
 ### Isolation
 Isolation refers to the separation between the voltage generating portion of a circuit and the actual current drive across a load. In neural stimulation, this is necessary to prevent large current draw to ground through the patient. In other words, we want to current to have to flow from the high point of the stimulator to the low point, forcing it to go through a high impedance cable/circuit and return to the low point. Because this low point is different from ground, a short in the connection to ground will not pass current, as the stimulating voltage is not referenced to ground, and thus the current has no reason to flow to ground; it has to flow into the low end of the stimulator. 
 
