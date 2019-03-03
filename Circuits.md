@@ -27,6 +27,9 @@ For recording, non-differential signals often need to be isolated to prevent **g
 ### Parasitic Capacitance
 Two conductors or electrical components close together and with different voltages may form a capacitor, which can cause an unwanted feedback pathway at high frequencies. 
 
+#### Quality Factor
+The quality factor is basically equal to $Q = \frac{1}{2\zeta}$. It describes the height of the peak of the frequency response of a system with respect the the bandwidth, as demonstrated by $Q = \frac{f_0}{f_{3DB}}$. Thus, if Q is high, there is a very sharp peak and minimal energy losses at the center frequency, with a sharp roll-off. It also described the level of resistance or damping in a system, similar to friction in a pendulum system that would limit sustained oscillation given an initial step input. 
+
 ## DSP
 
 #### Complex Division
