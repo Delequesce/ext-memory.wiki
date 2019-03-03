@@ -17,6 +17,10 @@ Inductors are generally composed of a loop of wire wrapped around a metallic cor
 
 Transformers operate on similar principles to act as ac converters. In general, $\frac{N_p}{N_s} = \frac{V_p}{V_s}$. 
 
+
+#### Quality Factor
+The quality factor is basically equal to $Q = \frac{1}{2\zeta}$. It describes the height of the peak of the frequency response of a system with respect the the bandwidth, as demonstrated by $Q = \frac{f_0}{f_{3DB}}$. Thus, if Q is high, there is a very sharp peak and minimal energy losses at the center frequency, with a sharp roll-off. It also described the level of resistance or damping in a system, similar to friction in a pendulum system that would limit sustained oscillation given an initial step input. 
+
 ### Isolation
 Isolation refers to the separation between the voltage generating portion of a circuit and the actual current drive across a load. In neural stimulation, this is necessary to prevent large current draw to ground through the patient. In other words, we want to current to have to flow from the high point of the stimulator to the low point, forcing it to go through a high impedance cable/circuit and return to the low point. Because this low point is different from ground, a short in the connection to ground will not pass current, as the stimulating voltage is not referenced to ground, and thus the current has no reason to flow to ground; it has to flow into the low end of the stimulator. 
 
@@ -26,9 +30,6 @@ For recording, non-differential signals often need to be isolated to prevent **g
 
 ### Parasitic Capacitance
 Two conductors or electrical components close together and with different voltages may form a capacitor, which can cause an unwanted feedback pathway at high frequencies. 
-
-#### Quality Factor
-The quality factor is basically equal to $Q = \frac{1}{2\zeta}$. It describes the height of the peak of the frequency response of a system with respect the the bandwidth, as demonstrated by $Q = \frac{f_0}{f_{3DB}}$. Thus, if Q is high, there is a very sharp peak and minimal energy losses at the center frequency, with a sharp roll-off. It also described the level of resistance or damping in a system, similar to friction in a pendulum system that would limit sustained oscillation given an initial step input. 
 
 ## DSP
 
