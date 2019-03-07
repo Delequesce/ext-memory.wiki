@@ -133,4 +133,8 @@ When determining the areas and perimeters of junctions, you don't count the gate
 
 To find the threshold voltage of a given mosfet, you can simple step the gate source voltage while keeping the drain source voltage at a low level. The point at which the current passes 100nA is a good approximation of the threshold. 
 
+## Uses
+
+#### Class A amplifier
+In this configuration, the output current flows for the entire input cycle, and produces an amplified copy of the input. It is made using a common emitter amplifier circuit that is biased at the Q point, generally half way between the supply voltage and ground. It produces nice, undistorted outputs, but is relatively inefficient (30-40%) due to the large quiescent bias current which dissipates much of the power as heat. 
 
