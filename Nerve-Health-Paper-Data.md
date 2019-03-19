@@ -8,7 +8,6 @@
 6. Frame by frame of subject's foot walking. 
 7. Find way to mention full system, don't need full figure and don't focus on it. 
 8. Add real picture of C-FINE to cartoon image and revise caption. 
-9. Find place for last discussion paragraph or delete. 
 
 ### References
 1. Freeberg, M. J., Stone, M. A., Triolo, R. J., & Tyler, D. J. (2017). The design of and chronic tissue response to a composite nerve electrode with patterned stiffness. Journal of neural engineering, 14(3), 036022.
