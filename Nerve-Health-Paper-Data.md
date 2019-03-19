@@ -3,6 +3,7 @@
 2. Add Figure 2 Exposure site image
 3. Delete part A in Biodex Figure
 4. Reference expected charge thresholds and changes in results paragraph (Schiefer, Polasek, Freeberg). 
+5. Frame by frame of subject's foot walking. 
 
 ### References
 1. Freeberg, M. J., Stone, M. A., Triolo, R. J., & Tyler, D. J. (2017). The design of and chronic tissue response to a composite nerve electrode with patterned stiffness. Journal of neural engineering, 14(3), 036022.
