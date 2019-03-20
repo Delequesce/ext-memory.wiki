@@ -1,5 +1,5 @@
 ### To-Do
-1. Mike (surgical info, cannon connectors, Pt-Ir)
+1. Mike (surgical info, cannon connectors, Pt-Ir) -Status:Waiting on Reply
 2. Add Figure 2 Exposure site image
 3. Delete part A in Biodex Figure
 4. Reference expected charge thresholds and changes in results paragraph (Schiefer, Polasek, Freeberg). 
