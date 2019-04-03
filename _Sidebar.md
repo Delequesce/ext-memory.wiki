@@ -12,5 +12,3 @@
    5. [[Axonal Modeling| Axonal Modeling]]
 2. [[Circuits|Circuits]]
 3. [[Neural Stimulation | Neural Stimulation]]
-4. [[Research Notes | Research Notes]]
-5. [[To Do List| To Do List]]
