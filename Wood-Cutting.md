@@ -1,1 +1,0 @@
-[Guide](https://docs.google.com/document/d/12297TCIi0TwcCic7O0yYIIBjpXxup2QoJO1anKECZtY/view#heading=h.ontkadmdc3pc)
