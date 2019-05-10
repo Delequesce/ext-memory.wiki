@@ -140,3 +140,4 @@ To find the threshold voltage of a given mosfet, you can simple step the gate so
 #### Class A amplifier
 In this configuration, the output current flows for the entire input cycle, and produces an amplified copy of the input. It is made using a common emitter amplifier circuit that is biased at the Q point, generally half way between the supply voltage and ground. It produces nice, undistorted outputs, but is relatively inefficient (30-40%) due to the large quiescent bias current which dissipates much of the power as heat. 
 
+[Rules for picking values](http://www.learnabout-electronics.org/Amplifiers/amplifiers21.php)
