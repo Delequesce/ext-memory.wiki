@@ -1,1 +1,0 @@
-[Helpful Tutorial on A, B, and AB](https://www.electronics-tutorials.ws/amplifier/class-ab-amplifier.html)
