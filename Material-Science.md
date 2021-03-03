@@ -1,4 +1,0 @@
-#### Silicone
-Silicone (such as Polydimethylsiloxane, PDMS) is a material widely used in biological implants due to its high biocompatibility and biostability. Despite having a polar backbone, the methyl groups on the side make it highly hydrophobic, as well as shield it from forming strong intermolecular interactions. Because of this, water films form easily on the surface, which further shields it from interactions with other cells. Silicones are also extremely flexible due to the low rotational energy about the $Me_2-Si-O$ bond, which also aids biocompatibility due to  The low density of the molecules within silicone allow for high solubility and diffusion of gases through it. The presence of *organic* side groups provides high biocompatibility, while the inorganic backbone provides increased thermal stability. 
-
-<img src = "https://github.com/Delequesce/ext-memory/blob/master/Images/Silicone.png" alt = "Silicone" width = "500">
